@@ -3,7 +3,7 @@
   "id": "ic2",
   "name": "ic2.1",
   "description": "Unofficial industrial technology port for Minecraft 26.4. Imports recipes, layouts and resources from a local IC2 2.8.222 JAR.",
-  "version": "2.8.222+26.4.17",
+  "version": "2.8.222+26.4.18",
   "environment": "*",
   "entrypoints": {
     "main": [
