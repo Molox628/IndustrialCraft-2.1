@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="tools/ic2-banner.svg" width="100%" alt="ic2.1 для Minecraft Java 26.4. Генератор, накопитель и дробитель на фоне заводов и ветряков.">
+  <img src="tools/ic2-banner.svg" width="100%" alt="IndustrialCraft 2.1 для Minecraft Java 26.4. Генератор, накопитель и дробитель на фоне заводов и ветряков.">
 </p>
 
 <p align="center">
-  <strong>Неофициальный порт IndustrialCraft² Experimental 2.8.222 для Minecraft Java 26.4</strong><br>
+  <strong>IndustrialCraft 2.1</strong> — неофициальный порт IC² Experimental 2.8.222 для Minecraft Java 26.4<br>
   От первой капли живицы до ядерного реактора и репликации алмазов.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Molox628/ic2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-fabric.jar"><img alt="Скачать JAR для Fabric" src="https://img.shields.io/badge/%E2%86%93%20JAR-Fabric-ffb744?style=for-the-badge&amp;labelColor=182941"></a>
+  <a href="https://github.com/Molox628/IndustrialCraft-2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-fabric.jar"><img alt="Скачать JAR для Fabric" src="https://img.shields.io/badge/%E2%86%93%20JAR-Fabric-ffb744?style=for-the-badge&amp;labelColor=182941"></a>
   &nbsp;
-  <a href="https://github.com/Molox628/ic2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-neoforge.jar"><img alt="Скачать JAR для NeoForge" src="https://img.shields.io/badge/%E2%86%93%20JAR-NeoForge-52e0d5?style=for-the-badge&amp;labelColor=182941"></a>
+  <a href="https://github.com/Molox628/IndustrialCraft-2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-neoforge.jar"><img alt="Скачать JAR для NeoForge" src="https://img.shields.io/badge/%E2%86%93%20JAR-NeoForge-52e0d5?style=for-the-badge&amp;labelColor=182941"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Molox628/ic2.1/releases/tag/v2.8.222%2B26.4.17">Тестовый выпуск 26.4.17</a> ·
+  <a href="https://github.com/Molox628/IndustrialCraft-2.1/releases/tag/v2.8.222%2B26.4.17">Тестовый выпуск 26.4.17</a> ·
   <a href="#установка">Установка</a> ·
   <a href="FRESH_START.md">Первые машины</a> ·
   <a href="CHANGELOG.md">Изменения</a> ·
@@ -27,8 +27,8 @@
 
 | Скачать мод | Проверенный загрузчик | Зависимости |
 | --- | --- | --- |
-| [**Fabric** · 2,75 МБ](https://github.com/Molox628/ic2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-fabric.jar) | Fabric Loader 0.20.1 | [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) 0.169.4+26.4 и [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) 23.2.3 для Fabric |
-| [**NeoForge** · 2,69 МБ](https://github.com/Molox628/ic2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-neoforge.jar) | NeoForge 26.4.0.34-beta | [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) 23.2.3 для NeoForge |
+| [**Fabric** · 2,75 МБ](https://github.com/Molox628/IndustrialCraft-2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-fabric.jar) | Fabric Loader 0.20.1 | [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) 0.169.4+26.4 и [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) 23.2.3 для Fabric |
+| [**NeoForge** · 2,69 МБ](https://github.com/Molox628/IndustrialCraft-2.1/releases/download/v2.8.222%2B26.4.17/ic2-26.4-neoforge.jar) | NeoForge 26.4.0.34-beta | [Architectury API](https://www.curseforge.com/minecraft/mc-mods/architectury-api) 23.2.3 для NeoForge |
 
 > [!IMPORTANT]
 > **Для первого запуска нужен оригинальный IC² 2.8.222.** Из него порт получает текстуры, звуки, переводы, рецепты и раскладки меню. Поместите оригинал в `ic2/import`. **Не кладите его в `mods`.**
@@ -107,7 +107,7 @@
 
 На Fabric и NeoForge проверены 430 сеток крафта и 105 вариантов. В 96 меню совпали размеры окон, порядок и координаты 4 457 видимых слотов. Шрифт и системные элементы остались от Minecraft 26.4. Внешний вид загрузчика чанков и трансформаторов отличается от 1.12.2.
 
-[План проверки](PARITY_PLAN.md) · [Реестры](COVERAGE.tsv) · [Сообщить о проблеме](https://github.com/Molox628/ic2.1/issues/new)
+[План проверки](PARITY_PLAN.md) · [Реестры](COVERAGE.tsv) · [Сообщить о проблеме](https://github.com/Molox628/IndustrialCraft-2.1/issues/new)
 
 <details>
 <summary><strong>Управление, параметры машин и проверки прошлых версий</strong></summary>
@@ -135,7 +135,7 @@
 
 ## Сборка
 
-[![Статус сборки Fabric и NeoForge](https://github.com/Molox628/ic2.1/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Molox628/ic2.1/actions/workflows/verify.yml)
+[![Статус сборки Fabric и NeoForge](https://github.com/Molox628/IndustrialCraft-2.1/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Molox628/IndustrialCraft-2.1/actions/workflows/verify.yml)
 
 Для сборки нужны JDK 25, Python 3.9 или новее и доступ к зависимостям. Задайте `JAVA_HOME` и выполните из корня проекта
 
@@ -243,4 +243,4 @@ python3 -B tools/audit_java.py --original "$IC2_REFERENCE_JAVA" --json build/rep
 
 ---
 
-Оригинальный IndustrialCraft² принадлежит [IC² Dev Team](https://forum.industrial-craft.net/thread/9843-mc-1-7-ic%C2%B2-v-2-1-x-2-2-x-experimental/). Проект ic2.1 неофициальный. Не включайте оригинальный JAR и локальный кэш в распространяемые сборки. [Происхождение материалов и статус распространения](NOTICE.md).
+Оригинальный IndustrialCraft² принадлежит [IC² Dev Team](https://forum.industrial-craft.net/thread/9843-mc-1-7-ic%C2%B2-v-2-1-x-2-2-x-experimental/). Проект IndustrialCraft 2.1 неофициальный. Не включайте оригинальный JAR и локальный кэш в распространяемые сборки. [Происхождение материалов и статус распространения](NOTICE.md).
