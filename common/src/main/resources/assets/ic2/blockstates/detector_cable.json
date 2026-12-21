@@ -1,0 +1,138 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "ic2:block/detector_cable"
+      },
+      "when": {
+        "lit": "false"
+      }
+    },
+    {
+      "when": {
+        "lit": "false",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_arm"
+      }
+    },
+    {
+      "when": {
+        "lit": "false",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lit": "false",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lit": "false",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "lit": "false",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "lit": "false",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_arm",
+        "x": 90
+      }
+    },
+    {
+      "apply": {
+        "model": "ic2:block/detector_cable_active"
+      },
+      "when": {
+        "lit": "true"
+      }
+    },
+    {
+      "when": {
+        "lit": "true",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_active_arm"
+      }
+    },
+    {
+      "when": {
+        "lit": "true",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_active_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "lit": "true",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_active_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "lit": "true",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_active_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "lit": "true",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_active_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "lit": "true",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/detector_cable_active_arm",
+        "x": 90
+      }
+    }
+  ]
+}

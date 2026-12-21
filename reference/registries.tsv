@@ -1,0 +1,813 @@
+BLOCKS	ic2:air
+BLOCKS	ic2:biogas
+BLOCKS	ic2:biomass
+BLOCKS	ic2:construction_foam
+BLOCKS	ic2:coolant
+BLOCKS	ic2:creosote
+BLOCKS	ic2:distilled_water
+BLOCKS	ic2:dynamite
+BLOCKS	ic2:fence
+BLOCKS	ic2:foam
+BLOCKS	ic2:glass
+BLOCKS	ic2:heavy_water
+BLOCKS	ic2:hot_coolant
+BLOCKS	ic2:hot_water
+BLOCKS	ic2:hydrogen
+BLOCKS	ic2:leaves
+BLOCKS	ic2:milk
+BLOCKS	ic2:mining_pipe
+BLOCKS	ic2:oxygen
+BLOCKS	ic2:pahoehoe_lava
+BLOCKS	ic2:refractory_bricks
+BLOCKS	ic2:reinforced_door
+BLOCKS	ic2:resource
+BLOCKS	ic2:rubber_wood
+BLOCKS	ic2:sapling
+BLOCKS	ic2:scaffold
+BLOCKS	ic2:sheet
+BLOCKS	ic2:steam
+BLOCKS	ic2:superheated_steam
+BLOCKS	ic2:te
+BLOCKS	ic2:uu_matter
+BLOCKS	ic2:wall
+BLOCKS	ic2:weed_ex
+CROPS	ic2:acacia_sapling
+CROPS	ic2:aurelia
+CROPS	ic2:beetroots
+CROPS	ic2:birch_sapling
+CROPS	ic2:blackthorn
+CROPS	ic2:blazereed
+CROPS	ic2:bobs_yer_uncle_ranks_berries
+CROPS	ic2:brown_mushroom
+CROPS	ic2:carrots
+CROPS	ic2:cocoa
+CROPS	ic2:coffee
+CROPS	ic2:corium
+CROPS	ic2:corpse_plant
+CROPS	ic2:creeper_weed
+CROPS	ic2:cyazint
+CROPS	ic2:cyprium
+CROPS	ic2:dandelion
+CROPS	ic2:dark_oak_sapling
+CROPS	ic2:diareed
+CROPS	ic2:eatingplant
+CROPS	ic2:egg_plant
+CROPS	ic2:ender_blossom
+CROPS	ic2:ferru
+CROPS	ic2:flax
+CROPS	ic2:hops
+CROPS	ic2:jungle_sapling
+CROPS	ic2:meat_rose
+CROPS	ic2:melon
+CROPS	ic2:milk_wart
+CROPS	ic2:nether_wart
+CROPS	ic2:oak_sapling
+CROPS	ic2:oil_berries
+CROPS	ic2:plumbiscus
+CROPS	ic2:potato
+CROPS	ic2:pumpkin
+CROPS	ic2:red_mushroom
+CROPS	ic2:redwheat
+CROPS	ic2:reed
+CROPS	ic2:rose
+CROPS	ic2:shining
+CROPS	ic2:slime_plant
+CROPS	ic2:spidernip
+CROPS	ic2:spruce_sapling
+CROPS	ic2:stagnium
+CROPS	ic2:stickreed
+CROPS	ic2:tearstalks
+CROPS	ic2:terra_wart
+CROPS	ic2:tulip
+CROPS	ic2:venomilia
+CROPS	ic2:weed
+CROPS	ic2:wheat
+CROPS	ic2:withereed
+ENTITIES	ic2:carbon_boat
+ENTITIES	ic2:dynamite
+ENTITIES	ic2:electric_boat
+ENTITIES	ic2:fireproof_item
+ENTITIES	ic2:itnt
+ENTITIES	ic2:mining_laser
+ENTITIES	ic2:nuke
+ENTITIES	ic2:particle
+ENTITIES	ic2:rubber_boat
+ENTITIES	ic2:sticky_dynamite
+ITEMS	ic2:advanced_batpack
+ITEMS	ic2:advanced_charging_re_battery
+ITEMS	ic2:advanced_heat_exchanger
+ITEMS	ic2:advanced_heat_vent
+ITEMS	ic2:advanced_re_battery
+ITEMS	ic2:advanced_scanner
+ITEMS	ic2:air
+ITEMS	ic2:alloy_chestplate
+ITEMS	ic2:barrel
+ITEMS	ic2:batpack
+ITEMS	ic2:biogas
+ITEMS	ic2:biomass
+ITEMS	ic2:block_cutting_blade
+ITEMS	ic2:boat
+ITEMS	ic2:booze_mug
+ITEMS	ic2:bronze_axe
+ITEMS	ic2:bronze_boots
+ITEMS	ic2:bronze_chestplate
+ITEMS	ic2:bronze_helmet
+ITEMS	ic2:bronze_hoe
+ITEMS	ic2:bronze_leggings
+ITEMS	ic2:bronze_pickaxe
+ITEMS	ic2:bronze_shovel
+ITEMS	ic2:bronze_sword
+ITEMS	ic2:cable
+ITEMS	ic2:casing
+ITEMS	ic2:cell
+ITEMS	ic2:cf_pack
+ITEMS	ic2:chainsaw
+ITEMS	ic2:charging_energy_crystal
+ITEMS	ic2:charging_lapotron_crystal
+ITEMS	ic2:charging_re_battery
+ITEMS	ic2:coke
+ITEMS	ic2:component_heat_exchanger
+ITEMS	ic2:component_heat_vent
+ITEMS	ic2:construction_foam
+ITEMS	ic2:containment_box
+ITEMS	ic2:containment_plating
+ITEMS	ic2:coolant
+ITEMS	ic2:cover
+ITEMS	ic2:crafting
+ITEMS	ic2:creosote
+ITEMS	ic2:crop_res
+ITEMS	ic2:crop_seed_bag
+ITEMS	ic2:crop_stick
+ITEMS	ic2:cropnalyzer
+ITEMS	ic2:crowbar
+ITEMS	ic2:crushed
+ITEMS	ic2:crystal_memory
+ITEMS	ic2:cutter
+ITEMS	ic2:debug_item
+ITEMS	ic2:depleted_isotope_fuel_rod
+ITEMS	ic2:diamond_drill
+ITEMS	ic2:distilled_water
+ITEMS	ic2:drill
+ITEMS	ic2:dual_mox_fuel_rod
+ITEMS	ic2:dual_uranium_fuel_rod
+ITEMS	ic2:dust
+ITEMS	ic2:dynamite
+ITEMS	ic2:dynamite_sticky
+ITEMS	ic2:electric_hoe
+ITEMS	ic2:electric_treetap
+ITEMS	ic2:electric_wrench
+ITEMS	ic2:energy_crystal
+ITEMS	ic2:energy_pack
+ITEMS	ic2:fence
+ITEMS	ic2:filled_fuel_can
+ITEMS	ic2:filled_tin_can
+ITEMS	ic2:fluid_cell
+ITEMS	ic2:foam
+ITEMS	ic2:foam_sprayer
+ITEMS	ic2:forge_hammer
+ITEMS	ic2:frequency_transmitter
+ITEMS	ic2:glass
+ITEMS	ic2:hazmat_chestplate
+ITEMS	ic2:hazmat_helmet
+ITEMS	ic2:hazmat_leggings
+ITEMS	ic2:heat_exchanger
+ITEMS	ic2:heat_plating
+ITEMS	ic2:heat_storage
+ITEMS	ic2:heat_vent
+ITEMS	ic2:heatpack
+ITEMS	ic2:heavy_water
+ITEMS	ic2:hex_heat_storage
+ITEMS	ic2:hot_coolant
+ITEMS	ic2:hot_water
+ITEMS	ic2:hydrogen
+ITEMS	ic2:ingot
+ITEMS	ic2:iodine_tablet
+ITEMS	ic2:iridium_drill
+ITEMS	ic2:iridium_reflector
+ITEMS	ic2:jetpack
+ITEMS	ic2:jetpack_electric
+ITEMS	ic2:lapotron_crystal
+ITEMS	ic2:lappack
+ITEMS	ic2:leaves
+ITEMS	ic2:lithium_fuel_rod
+ITEMS	ic2:lzh_condensator
+ITEMS	ic2:meter
+ITEMS	ic2:milk
+ITEMS	ic2:mining_laser
+ITEMS	ic2:mining_pipe
+ITEMS	ic2:misc_resource
+ITEMS	ic2:mox_fuel_rod
+ITEMS	ic2:mug
+ITEMS	ic2:nano_boots
+ITEMS	ic2:nano_chestplate
+ITEMS	ic2:nano_helmet
+ITEMS	ic2:nano_leggings
+ITEMS	ic2:nano_saber
+ITEMS	ic2:neutron_reflector
+ITEMS	ic2:nightvision_goggles
+ITEMS	ic2:nuclear
+ITEMS	ic2:obscurator
+ITEMS	ic2:overclocked_heat_vent
+ITEMS	ic2:oxygen
+ITEMS	ic2:pahoehoe_lava
+ITEMS	ic2:painter
+ITEMS	ic2:pipe
+ITEMS	ic2:plate
+ITEMS	ic2:plating
+ITEMS	ic2:purified
+ITEMS	ic2:quad_mox_fuel_rod
+ITEMS	ic2:quad_uranium_fuel_rod
+ITEMS	ic2:quantum_boots
+ITEMS	ic2:quantum_chestplate
+ITEMS	ic2:quantum_helmet
+ITEMS	ic2:quantum_leggings
+ITEMS	ic2:re_battery
+ITEMS	ic2:reactor_heat_exchanger
+ITEMS	ic2:reactor_heat_vent
+ITEMS	ic2:refractory_bricks
+ITEMS	ic2:reinforced_door
+ITEMS	ic2:remote
+ITEMS	ic2:resource
+ITEMS	ic2:rotor_bronze
+ITEMS	ic2:rotor_carbon
+ITEMS	ic2:rotor_iron
+ITEMS	ic2:rotor_steel
+ITEMS	ic2:rotor_wood
+ITEMS	ic2:rsh_condensator
+ITEMS	ic2:rubber_boots
+ITEMS	ic2:rubber_wood
+ITEMS	ic2:sapling
+ITEMS	ic2:scaffold
+ITEMS	ic2:scanner
+ITEMS	ic2:sheet
+ITEMS	ic2:single_use_battery
+ITEMS	ic2:solar_helmet
+ITEMS	ic2:static_boots
+ITEMS	ic2:steam
+ITEMS	ic2:superheated_steam
+ITEMS	ic2:te
+ITEMS	ic2:terra_wart
+ITEMS	ic2:tfbp
+ITEMS	ic2:thick_neutron_reflector
+ITEMS	ic2:tool_box
+ITEMS	ic2:treetap
+ITEMS	ic2:tri_heat_storage
+ITEMS	ic2:upgrade
+ITEMS	ic2:upgrade_kit
+ITEMS	ic2:uranium_fuel_rod
+ITEMS	ic2:uu_matter
+ITEMS	ic2:wall
+ITEMS	ic2:weed_ex
+ITEMS	ic2:weeding_trowel
+ITEMS	ic2:wind_meter
+ITEMS	ic2:wrench
+ITEMS	ic2:wrench_new
+RECIPES	ic2:0
+RECIPES	ic2:1
+RECIPES	ic2:10
+RECIPES	ic2:100
+RECIPES	ic2:101
+RECIPES	ic2:102
+RECIPES	ic2:103
+RECIPES	ic2:104
+RECIPES	ic2:105
+RECIPES	ic2:106
+RECIPES	ic2:107
+RECIPES	ic2:108
+RECIPES	ic2:109
+RECIPES	ic2:11
+RECIPES	ic2:110
+RECIPES	ic2:111
+RECIPES	ic2:112
+RECIPES	ic2:113
+RECIPES	ic2:114
+RECIPES	ic2:115
+RECIPES	ic2:116
+RECIPES	ic2:117
+RECIPES	ic2:118
+RECIPES	ic2:119
+RECIPES	ic2:12
+RECIPES	ic2:120
+RECIPES	ic2:121
+RECIPES	ic2:122
+RECIPES	ic2:123
+RECIPES	ic2:124
+RECIPES	ic2:125
+RECIPES	ic2:126
+RECIPES	ic2:127
+RECIPES	ic2:128
+RECIPES	ic2:129
+RECIPES	ic2:13
+RECIPES	ic2:130
+RECIPES	ic2:131
+RECIPES	ic2:132
+RECIPES	ic2:133
+RECIPES	ic2:134
+RECIPES	ic2:135
+RECIPES	ic2:136
+RECIPES	ic2:137
+RECIPES	ic2:138
+RECIPES	ic2:139
+RECIPES	ic2:14
+RECIPES	ic2:140
+RECIPES	ic2:141
+RECIPES	ic2:142
+RECIPES	ic2:143
+RECIPES	ic2:144
+RECIPES	ic2:145
+RECIPES	ic2:146
+RECIPES	ic2:147
+RECIPES	ic2:148
+RECIPES	ic2:149
+RECIPES	ic2:15
+RECIPES	ic2:150
+RECIPES	ic2:151
+RECIPES	ic2:152
+RECIPES	ic2:153
+RECIPES	ic2:154
+RECIPES	ic2:155
+RECIPES	ic2:156
+RECIPES	ic2:157
+RECIPES	ic2:158
+RECIPES	ic2:159
+RECIPES	ic2:16
+RECIPES	ic2:160
+RECIPES	ic2:161
+RECIPES	ic2:162
+RECIPES	ic2:163
+RECIPES	ic2:164
+RECIPES	ic2:165
+RECIPES	ic2:166
+RECIPES	ic2:167
+RECIPES	ic2:168
+RECIPES	ic2:169
+RECIPES	ic2:17
+RECIPES	ic2:170
+RECIPES	ic2:171
+RECIPES	ic2:172
+RECIPES	ic2:173
+RECIPES	ic2:174
+RECIPES	ic2:175
+RECIPES	ic2:176
+RECIPES	ic2:177
+RECIPES	ic2:178
+RECIPES	ic2:179
+RECIPES	ic2:18
+RECIPES	ic2:180
+RECIPES	ic2:181
+RECIPES	ic2:182
+RECIPES	ic2:183
+RECIPES	ic2:184
+RECIPES	ic2:185
+RECIPES	ic2:186
+RECIPES	ic2:187
+RECIPES	ic2:188
+RECIPES	ic2:189
+RECIPES	ic2:19
+RECIPES	ic2:190
+RECIPES	ic2:191
+RECIPES	ic2:192
+RECIPES	ic2:193
+RECIPES	ic2:194
+RECIPES	ic2:195
+RECIPES	ic2:196
+RECIPES	ic2:197
+RECIPES	ic2:198
+RECIPES	ic2:199
+RECIPES	ic2:2
+RECIPES	ic2:20
+RECIPES	ic2:200
+RECIPES	ic2:201
+RECIPES	ic2:202
+RECIPES	ic2:203
+RECIPES	ic2:204
+RECIPES	ic2:205
+RECIPES	ic2:206
+RECIPES	ic2:207
+RECIPES	ic2:208
+RECIPES	ic2:209
+RECIPES	ic2:21
+RECIPES	ic2:210
+RECIPES	ic2:211
+RECIPES	ic2:212
+RECIPES	ic2:213
+RECIPES	ic2:214
+RECIPES	ic2:215
+RECIPES	ic2:216
+RECIPES	ic2:217
+RECIPES	ic2:218
+RECIPES	ic2:219
+RECIPES	ic2:22
+RECIPES	ic2:220
+RECIPES	ic2:221
+RECIPES	ic2:222
+RECIPES	ic2:223
+RECIPES	ic2:224
+RECIPES	ic2:225
+RECIPES	ic2:226
+RECIPES	ic2:227
+RECIPES	ic2:228
+RECIPES	ic2:229
+RECIPES	ic2:23
+RECIPES	ic2:230
+RECIPES	ic2:231
+RECIPES	ic2:232
+RECIPES	ic2:233
+RECIPES	ic2:234
+RECIPES	ic2:235
+RECIPES	ic2:236
+RECIPES	ic2:237
+RECIPES	ic2:238
+RECIPES	ic2:239
+RECIPES	ic2:24
+RECIPES	ic2:240
+RECIPES	ic2:241
+RECIPES	ic2:242
+RECIPES	ic2:243
+RECIPES	ic2:244
+RECIPES	ic2:245
+RECIPES	ic2:246
+RECIPES	ic2:247
+RECIPES	ic2:248
+RECIPES	ic2:249
+RECIPES	ic2:25
+RECIPES	ic2:250
+RECIPES	ic2:251
+RECIPES	ic2:252
+RECIPES	ic2:253
+RECIPES	ic2:254
+RECIPES	ic2:255
+RECIPES	ic2:256
+RECIPES	ic2:257
+RECIPES	ic2:258
+RECIPES	ic2:259
+RECIPES	ic2:26
+RECIPES	ic2:260
+RECIPES	ic2:261
+RECIPES	ic2:262
+RECIPES	ic2:263
+RECIPES	ic2:264
+RECIPES	ic2:265
+RECIPES	ic2:266
+RECIPES	ic2:267
+RECIPES	ic2:268
+RECIPES	ic2:269
+RECIPES	ic2:27
+RECIPES	ic2:270
+RECIPES	ic2:271
+RECIPES	ic2:272
+RECIPES	ic2:273
+RECIPES	ic2:274
+RECIPES	ic2:275
+RECIPES	ic2:276
+RECIPES	ic2:277
+RECIPES	ic2:278
+RECIPES	ic2:279
+RECIPES	ic2:28
+RECIPES	ic2:280
+RECIPES	ic2:281
+RECIPES	ic2:282
+RECIPES	ic2:283
+RECIPES	ic2:284
+RECIPES	ic2:285
+RECIPES	ic2:286
+RECIPES	ic2:287
+RECIPES	ic2:288
+RECIPES	ic2:289
+RECIPES	ic2:29
+RECIPES	ic2:290
+RECIPES	ic2:291
+RECIPES	ic2:292
+RECIPES	ic2:293
+RECIPES	ic2:294
+RECIPES	ic2:295
+RECIPES	ic2:296
+RECIPES	ic2:297
+RECIPES	ic2:298
+RECIPES	ic2:299
+RECIPES	ic2:3
+RECIPES	ic2:30
+RECIPES	ic2:300
+RECIPES	ic2:301
+RECIPES	ic2:302
+RECIPES	ic2:303
+RECIPES	ic2:304
+RECIPES	ic2:305
+RECIPES	ic2:306
+RECIPES	ic2:307
+RECIPES	ic2:308
+RECIPES	ic2:309
+RECIPES	ic2:31
+RECIPES	ic2:310
+RECIPES	ic2:311
+RECIPES	ic2:312
+RECIPES	ic2:313
+RECIPES	ic2:314
+RECIPES	ic2:315
+RECIPES	ic2:316
+RECIPES	ic2:317
+RECIPES	ic2:318
+RECIPES	ic2:319
+RECIPES	ic2:32
+RECIPES	ic2:320
+RECIPES	ic2:321
+RECIPES	ic2:322
+RECIPES	ic2:323
+RECIPES	ic2:324
+RECIPES	ic2:325
+RECIPES	ic2:326
+RECIPES	ic2:327
+RECIPES	ic2:328
+RECIPES	ic2:329
+RECIPES	ic2:33
+RECIPES	ic2:330
+RECIPES	ic2:331
+RECIPES	ic2:332
+RECIPES	ic2:333
+RECIPES	ic2:334
+RECIPES	ic2:335
+RECIPES	ic2:336
+RECIPES	ic2:337
+RECIPES	ic2:338
+RECIPES	ic2:339
+RECIPES	ic2:34
+RECIPES	ic2:340
+RECIPES	ic2:341
+RECIPES	ic2:342
+RECIPES	ic2:343
+RECIPES	ic2:344
+RECIPES	ic2:345
+RECIPES	ic2:346
+RECIPES	ic2:347
+RECIPES	ic2:348
+RECIPES	ic2:349
+RECIPES	ic2:35
+RECIPES	ic2:350
+RECIPES	ic2:351
+RECIPES	ic2:352
+RECIPES	ic2:353
+RECIPES	ic2:354
+RECIPES	ic2:355
+RECIPES	ic2:356
+RECIPES	ic2:357
+RECIPES	ic2:358
+RECIPES	ic2:359
+RECIPES	ic2:36
+RECIPES	ic2:360
+RECIPES	ic2:361
+RECIPES	ic2:362
+RECIPES	ic2:363
+RECIPES	ic2:364
+RECIPES	ic2:365
+RECIPES	ic2:366
+RECIPES	ic2:367
+RECIPES	ic2:368
+RECIPES	ic2:369
+RECIPES	ic2:37
+RECIPES	ic2:370
+RECIPES	ic2:371
+RECIPES	ic2:372
+RECIPES	ic2:373
+RECIPES	ic2:374
+RECIPES	ic2:375
+RECIPES	ic2:376
+RECIPES	ic2:377
+RECIPES	ic2:378
+RECIPES	ic2:379
+RECIPES	ic2:38
+RECIPES	ic2:380
+RECIPES	ic2:381
+RECIPES	ic2:382
+RECIPES	ic2:383
+RECIPES	ic2:384
+RECIPES	ic2:385
+RECIPES	ic2:386
+RECIPES	ic2:387
+RECIPES	ic2:388
+RECIPES	ic2:389
+RECIPES	ic2:39
+RECIPES	ic2:390
+RECIPES	ic2:391
+RECIPES	ic2:392
+RECIPES	ic2:393
+RECIPES	ic2:394
+RECIPES	ic2:395
+RECIPES	ic2:396
+RECIPES	ic2:397
+RECIPES	ic2:398
+RECIPES	ic2:399
+RECIPES	ic2:4
+RECIPES	ic2:40
+RECIPES	ic2:400
+RECIPES	ic2:401
+RECIPES	ic2:402
+RECIPES	ic2:403
+RECIPES	ic2:404
+RECIPES	ic2:405
+RECIPES	ic2:406
+RECIPES	ic2:407
+RECIPES	ic2:408
+RECIPES	ic2:409
+RECIPES	ic2:41
+RECIPES	ic2:410
+RECIPES	ic2:411
+RECIPES	ic2:412
+RECIPES	ic2:413
+RECIPES	ic2:414
+RECIPES	ic2:415
+RECIPES	ic2:416
+RECIPES	ic2:417
+RECIPES	ic2:418
+RECIPES	ic2:419
+RECIPES	ic2:42
+RECIPES	ic2:420
+RECIPES	ic2:421
+RECIPES	ic2:422
+RECIPES	ic2:423
+RECIPES	ic2:424
+RECIPES	ic2:425
+RECIPES	ic2:426
+RECIPES	ic2:427
+RECIPES	ic2:428
+RECIPES	ic2:429
+RECIPES	ic2:43
+RECIPES	ic2:430
+RECIPES	ic2:431
+RECIPES	ic2:432
+RECIPES	ic2:433
+RECIPES	ic2:434
+RECIPES	ic2:44
+RECIPES	ic2:45
+RECIPES	ic2:46
+RECIPES	ic2:47
+RECIPES	ic2:48
+RECIPES	ic2:49
+RECIPES	ic2:5
+RECIPES	ic2:50
+RECIPES	ic2:51
+RECIPES	ic2:52
+RECIPES	ic2:53
+RECIPES	ic2:54
+RECIPES	ic2:55
+RECIPES	ic2:56
+RECIPES	ic2:57
+RECIPES	ic2:58
+RECIPES	ic2:59
+RECIPES	ic2:6
+RECIPES	ic2:60
+RECIPES	ic2:61
+RECIPES	ic2:62
+RECIPES	ic2:63
+RECIPES	ic2:64
+RECIPES	ic2:65
+RECIPES	ic2:66
+RECIPES	ic2:67
+RECIPES	ic2:68
+RECIPES	ic2:69
+RECIPES	ic2:7
+RECIPES	ic2:70
+RECIPES	ic2:71
+RECIPES	ic2:72
+RECIPES	ic2:73
+RECIPES	ic2:74
+RECIPES	ic2:75
+RECIPES	ic2:76
+RECIPES	ic2:77
+RECIPES	ic2:78
+RECIPES	ic2:79
+RECIPES	ic2:8
+RECIPES	ic2:80
+RECIPES	ic2:81
+RECIPES	ic2:82
+RECIPES	ic2:83
+RECIPES	ic2:84
+RECIPES	ic2:85
+RECIPES	ic2:86
+RECIPES	ic2:87
+RECIPES	ic2:88
+RECIPES	ic2:89
+RECIPES	ic2:9
+RECIPES	ic2:90
+RECIPES	ic2:91
+RECIPES	ic2:92
+RECIPES	ic2:93
+RECIPES	ic2:94
+RECIPES	ic2:95
+RECIPES	ic2:96
+RECIPES	ic2:97
+RECIPES	ic2:98
+RECIPES	ic2:99
+TE_BLOCKS	advanced_miner	57
+TE_BLOCKS	barrel	-1
+TE_BLOCKS	batbox	72
+TE_BLOCKS	batch_crafter	89
+TE_BLOCKS	blast_furnace	50
+TE_BLOCKS	block_cutter	51
+TE_BLOCKS	bronze_storage_box	113
+TE_BLOCKS	bronze_tank	131
+TE_BLOCKS	cable	-1
+TE_BLOCKS	canner	42
+TE_BLOCKS	centrifuge	52
+TE_BLOCKS	cesu	73
+TE_BLOCKS	chargepad_batbox	68
+TE_BLOCKS	chargepad_cesu	69
+TE_BLOCKS	chargepad_mfe	70
+TE_BLOCKS	chargepad_mfsu	71
+TE_BLOCKS	chunk_loader	82
+TE_BLOCKS	coke_kiln	100
+TE_BLOCKS	coke_kiln_grate	102
+TE_BLOCKS	coke_kiln_hatch	101
+TE_BLOCKS	compressor	43
+TE_BLOCKS	condenser	27
+TE_BLOCKS	creative_generator	86
+TE_BLOCKS	crop	-1
+TE_BLOCKS	crop_harvester	58
+TE_BLOCKS	cropmatron	59
+TE_BLOCKS	detector_cable	-1
+TE_BLOCKS	electric_furnace	44
+TE_BLOCKS	electric_heat_generator	12
+TE_BLOCKS	electric_kinetic_generator	16
+TE_BLOCKS	electrolyzer	76
+TE_BLOCKS	energy_o_mat	65
+TE_BLOCKS	ev_transformer	80
+TE_BLOCKS	extractor	45
+TE_BLOCKS	fermenter	53
+TE_BLOCKS	fluid_bottler	28
+TE_BLOCKS	fluid_distributor	29
+TE_BLOCKS	fluid_heat_generator	13
+TE_BLOCKS	fluid_pipe	-1
+TE_BLOCKS	fluid_regulator	30
+TE_BLOCKS	generator	3
+TE_BLOCKS	geo_generator	4
+TE_BLOCKS	hv_transformer	79
+TE_BLOCKS	induction_furnace	54
+TE_BLOCKS	industrial_workbench	88
+TE_BLOCKS	invalid	0
+TE_BLOCKS	iridium_storage_box	115
+TE_BLOCKS	iridium_tank	134
+TE_BLOCKS	iron_furnace	46
+TE_BLOCKS	iron_storage_box	112
+TE_BLOCKS	iron_tank	132
+TE_BLOCKS	item_buffer	35
+TE_BLOCKS	item_buffer_2	83
+TE_BLOCKS	itnt	1
+TE_BLOCKS	kinetic_generator	5
+TE_BLOCKS	liquid_heat_exchanger	31
+TE_BLOCKS	luminator_flat	36
+TE_BLOCKS	lv_transformer	77
+TE_BLOCKS	macerator	47
+TE_BLOCKS	magnetizer	37
+TE_BLOCKS	manual_kinetic_generator	17
+TE_BLOCKS	mass_fabricator	92
+TE_BLOCKS	matter_generator	61
+TE_BLOCKS	metal_former	55
+TE_BLOCKS	mfe	74
+TE_BLOCKS	mfsu	75
+TE_BLOCKS	miner	60
+TE_BLOCKS	mv_transformer	78
+TE_BLOCKS	nuclear_reactor	22
+TE_BLOCKS	nuke	2
+TE_BLOCKS	ore_washing_plant	56
+TE_BLOCKS	pattern_storage	62
+TE_BLOCKS	personal_chest	66
+TE_BLOCKS	pump	32
+TE_BLOCKS	rci_lzh	85
+TE_BLOCKS	rci_rsh	84
+TE_BLOCKS	reactor_access_hatch	23
+TE_BLOCKS	reactor_chamber	24
+TE_BLOCKS	reactor_fluid_port	25
+TE_BLOCKS	reactor_redstone_port	26
+TE_BLOCKS	recycler	48
+TE_BLOCKS	replicator	63
+TE_BLOCKS	rt_generator	6
+TE_BLOCKS	rt_heat_generator	14
+TE_BLOCKS	scanner	64
+TE_BLOCKS	semifluid_generator	7
+TE_BLOCKS	solar_distiller	33
+TE_BLOCKS	solar_generator	8
+TE_BLOCKS	solid_canner	49
+TE_BLOCKS	solid_heat_generator	15
+TE_BLOCKS	sorting_machine	38
+TE_BLOCKS	splitter_cable	-1
+TE_BLOCKS	steam_generator	34
+TE_BLOCKS	steam_kinetic_generator	18
+TE_BLOCKS	steam_repressurizer	87
+TE_BLOCKS	steel_storage_box	114
+TE_BLOCKS	steel_tank	133
+TE_BLOCKS	stirling_generator	9
+TE_BLOCKS	stirling_kinetic_generator	19
+TE_BLOCKS	tank	81
+TE_BLOCKS	teleporter	39
+TE_BLOCKS	terraformer	40
+TE_BLOCKS	tesla_coil	41
+TE_BLOCKS	trade_o_mat	67
+TE_BLOCKS	trading_terminal	94
+TE_BLOCKS	uu_assembly_bench	93
+TE_BLOCKS	wall	-1
+TE_BLOCKS	water_generator	10
+TE_BLOCKS	water_kinetic_generator	20
+TE_BLOCKS	weighted_fluid_distributor	90
+TE_BLOCKS	weighted_item_distributor	91
+TE_BLOCKS	wind_generator	11
+TE_BLOCKS	wind_kinetic_generator	21
+TE_BLOCKS	wooden_storage_box	111

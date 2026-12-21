@@ -1,0 +1,1076 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "color": "black"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable"
+      }
+    },
+    {
+      "when": {
+        "color": "black",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "black",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "black",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "black",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "black",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "black",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/insulated_copper_cable_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "blue"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue"
+      }
+    },
+    {
+      "when": {
+        "color": "blue",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "blue",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "blue",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "blue",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "blue",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "blue",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_blue_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "brown"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown"
+      }
+    },
+    {
+      "when": {
+        "color": "brown",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "brown",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "brown",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "brown",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "brown",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "brown",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_brown_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "cyan"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan"
+      }
+    },
+    {
+      "when": {
+        "color": "cyan",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "cyan",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "cyan",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "cyan",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "cyan",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "cyan",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_cyan_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "gray"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray"
+      }
+    },
+    {
+      "when": {
+        "color": "gray",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "gray",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "gray",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "gray",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "gray",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "gray",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_gray_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "green"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green"
+      }
+    },
+    {
+      "when": {
+        "color": "green",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "green",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "green",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "green",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "green",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "green",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_green_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue"
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "light_blue",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_blue_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray"
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "light_gray",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_light_gray_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "lime"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime"
+      }
+    },
+    {
+      "when": {
+        "color": "lime",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "lime",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "lime",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "lime",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "lime",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "lime",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_lime_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "magenta"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta"
+      }
+    },
+    {
+      "when": {
+        "color": "magenta",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "magenta",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "magenta",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "magenta",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "magenta",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "magenta",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_magenta_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "orange"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange"
+      }
+    },
+    {
+      "when": {
+        "color": "orange",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "orange",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "orange",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "orange",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "orange",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "orange",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_orange_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "pink"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink"
+      }
+    },
+    {
+      "when": {
+        "color": "pink",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "pink",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "pink",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "pink",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "pink",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "pink",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_pink_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "purple"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple"
+      }
+    },
+    {
+      "when": {
+        "color": "purple",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "purple",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "purple",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "purple",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "purple",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "purple",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_purple_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "red"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red"
+      }
+    },
+    {
+      "when": {
+        "color": "red",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "red",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "red",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "red",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "red",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "red",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_red_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "white"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white"
+      }
+    },
+    {
+      "when": {
+        "color": "white",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "white",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "white",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "white",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "white",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "white",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_white_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "color": "yellow"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow"
+      }
+    },
+    {
+      "when": {
+        "color": "yellow",
+        "north": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow_arm"
+      }
+    },
+    {
+      "when": {
+        "color": "yellow",
+        "east": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow_arm",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "color": "yellow",
+        "south": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow_arm",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "color": "yellow",
+        "west": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow_arm",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "color": "yellow",
+        "up": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow_arm",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "color": "yellow",
+        "down": "true"
+      },
+      "apply": {
+        "model": "ic2:block/paint/insulated_copper_cable_yellow_arm",
+        "x": 90
+      }
+    }
+  ]
+}

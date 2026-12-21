@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/reactor/rci_lzh_sides",
+    "down": "ic2:block/reactor/rci_lzh_sides",
+    "up": "ic2:block/reactor/rci_lzh_sides",
+    "north": "ic2:block/reactor/rci_lzh_sides",
+    "east": "ic2:block/reactor/rci_lzh_sides",
+    "south": "ic2:block/reactor/rci_lzh_back",
+    "west": "ic2:block/reactor/rci_lzh_sides"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ic2:block/insulated_copper_cable_arm",
+  "textures": {
+    "wire": "ic2:block/energy/copper_cable_1_yellow",
+    "particle": "ic2:block/energy/copper_cable_1_yellow"
+  }
+}

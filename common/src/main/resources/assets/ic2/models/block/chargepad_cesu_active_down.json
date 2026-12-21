@@ -1,0 +1,12 @@
+{
+  "parent": "ic2:block/chargepad_base",
+  "textures": {
+    "particle": "ic2:block/chargepad_cesu_leftright",
+    "down": "ic2:block/chargepad_cesu_front",
+    "up": "ic2:block/chargepad_cesu_top_active",
+    "north": "ic2:block/chargepad_cesu_back",
+    "east": "ic2:block/chargepad_cesu_leftright",
+    "south": "ic2:block/chargepad_cesu_back",
+    "west": "ic2:block/chargepad_cesu_leftright"
+  }
+}

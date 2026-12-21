@@ -1,0 +1,10 @@
+{
+  "gui.ic2.transformer.up": "Повышение · %s × %s EU → %s × %s EU",
+  "gui.ic2.transformer.down": "Понижение · %s × %s EU → %s × %s EU",
+  "gui.ic2.transformer.ports": "Отмеченная грань %s EU/т · Остальные грани %s EU/т",
+  "gui.ic2.storage.remaining": "Запас %s / %s EU",
+  "gui.ic2.storage.unit": "%s EU/т",
+  "ic2.item.transformer.ratings": "Пониж.:  %s EU/т Повыш.:  %s EU/т",
+  "ic2.item.storage.ratings": "Выход: %s EU/т Ёмкость: %s EU",
+  "ic2.item.storage.stored": "Хранится: %s EU"
+}

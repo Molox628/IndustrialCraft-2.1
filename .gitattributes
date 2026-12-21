@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+# Trailing tabs represent empty fields in parity tables.
+*.tsv whitespace=-blank-at-eol
+*.jar binary
+*.png binary
+*.ogg binary
+*.zip binary

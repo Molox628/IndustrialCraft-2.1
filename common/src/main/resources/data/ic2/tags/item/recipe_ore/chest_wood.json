@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:chest",
+    {
+      "id": "#c:chest_wood",
+      "required": false
+    }
+  ]
+}

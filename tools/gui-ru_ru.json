@@ -1,0 +1,14 @@
+{
+  "gui.ic2.heat": "Нагрев",
+  "gui.ic2.solid_canning": "Консервирование",
+  "gui.ic2.slot.input": "Сырьё",
+  "gui.ic2.slot.fuel": "Топливо",
+  "gui.ic2.slot.discharge": "Разрядка",
+  "gui.ic2.slot.charge": "Зарядка",
+  "gui.ic2.slot.upgrade": "Улучшение",
+  "gui.ic2.slot.cellInput": "Капсула со сжатым воздухом",
+  "gui.ic2.slot.cellOutput": "Пустая тара",
+  "gui.ic2.slot.cell": "Пустая тара",
+  "gui.ic2.slot.fluid": "Ёмкость с водой",
+  "gui.ic2.slot.canInput": "Тара"
+}

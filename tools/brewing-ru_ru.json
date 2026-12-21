@@ -1,0 +1,15 @@
+{
+  "brew.ic2.litres": "Бочка с алкоголем, %s л",
+  "brew.ic2.body.0": "Водянистое",
+  "brew.ic2.body.1": "Прозрачное",
+  "brew.ic2.body.2": "Лёгкое",
+  "brew.ic2.body.4": "Крепкое",
+  "brew.ic2.body.5": "Густое",
+  "brew.ic2.body.6": "Плотное",
+  "brew.ic2.hops.0": "Суп",
+  "brew.ic2.hops.1": "Безалкогольное",
+  "brew.ic2.hops.2": "Белое",
+  "brew.ic2.hops.4": "Тёмное",
+  "brew.ic2.hops.5": "Насыщенное",
+  "brew.ic2.hops.6": "Чёрное"
+}

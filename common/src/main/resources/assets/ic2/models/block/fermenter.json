@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/steam/fermenter_leftright",
+    "down": "ic2:block/steam/fermenter_bottom",
+    "up": "ic2:block/steam/fermenter_top",
+    "north": "ic2:block/steam/fermenter_front",
+    "east": "ic2:block/steam/fermenter_leftright",
+    "south": "ic2:block/steam/fermenter_back",
+    "west": "ic2:block/steam/fermenter_leftright"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

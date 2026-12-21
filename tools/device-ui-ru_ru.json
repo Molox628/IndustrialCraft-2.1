@@ -1,0 +1,11 @@
+{
+  "gui.ic2.device.nonempty_safe": "Перед снятием сейфа заберите все предметы",
+  "gui.ic2.device.terminal_range": "Радиус · %s блоков",
+  "gui.ic2.device.terminal_module": "Модулей дальности · %s · Shift + щелчок для возврата",
+  "gui.ic2.device.chunk": "Чанк %1$s, %2$s · %3$s EU/т",
+  "gui.ic2.device.legacy": "Заберите оставшуюся ёмкость",
+  "gui.ic2.device.electrolyzer_output": "Выходной бак · %s",
+  "gui.ic2.device.electrolyzer_recipe": "40 мВ воды · 32 EU/т · 200 т",
+  "gui.ic2.device.capacity": "%1$s / %2$s мВ",
+  "gui.ic2.device.amount": "%s мВ"
+}

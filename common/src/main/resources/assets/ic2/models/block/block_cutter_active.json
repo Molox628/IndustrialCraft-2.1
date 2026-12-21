@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/block_cutter_bottomtop",
+    "down": "ic2:block/block_cutter_bottomtop",
+    "north": "ic2:block/block_cutter_front_active",
+    "west": "ic2:block/block_cutter_leftright_active",
+    "east": "ic2:block/block_cutter_leftright_active",
+    "south": "ic2:block/block_cutter_back",
+    "particle": "ic2:block/block_cutter_leftright_active"
+  }
+}

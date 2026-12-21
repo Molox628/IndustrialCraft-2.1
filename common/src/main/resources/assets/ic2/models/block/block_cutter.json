@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/block_cutter_bottomtop",
+    "down": "ic2:block/block_cutter_bottomtop",
+    "north": "ic2:block/block_cutter_front",
+    "west": "ic2:block/block_cutter_leftright",
+    "east": "ic2:block/block_cutter_leftright",
+    "south": "ic2:block/block_cutter_back",
+    "particle": "ic2:block/block_cutter_leftright"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

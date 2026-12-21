@@ -1,0 +1,10 @@
+{
+  "gui.ic2.transformer.up": "Step-up · %s × %s EU → %s × %s EU",
+  "gui.ic2.transformer.down": "Step-down · %s × %s EU → %s × %s EU",
+  "gui.ic2.transformer.ports": "Marked face %s EU/t · Other faces %s EU/t",
+  "gui.ic2.storage.remaining": "Stored %s / %s EU",
+  "gui.ic2.storage.unit": "%s EU/t",
+  "ic2.item.transformer.ratings": "Low: %s EU/t High: %s EU/t",
+  "ic2.item.storage.ratings": "Output: %s EU/t Capacity: %s EU",
+  "ic2.item.storage.stored": "Store: %s EU"
+}

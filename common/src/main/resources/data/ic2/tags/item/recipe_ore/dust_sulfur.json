@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:sulfur_dust",
+    {
+      "id": "#c:dusts/sulfur",
+      "required": false
+    }
+  ]
+}

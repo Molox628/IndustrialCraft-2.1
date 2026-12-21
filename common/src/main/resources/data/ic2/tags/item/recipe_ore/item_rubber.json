@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:rubber",
+    {
+      "id": "#c:item_rubber",
+      "required": false
+    }
+  ]
+}

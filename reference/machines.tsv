@@ -1,0 +1,6 @@
+machine	EU/t	duration	capacity	outputCount
+compressor	2	300	1200	1
+extractor	2	300	1200	3
+electric_furnace	3	100	600	1
+recycler	1	45	90	0
+canner	4	200	1600	2

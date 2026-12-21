@@ -1,0 +1,8 @@
+def deps = rootProject.file('.work/deps')
+dependencies {
+    compileOnly files(new File(deps,'minecraft-merged.jar'),new File(deps,'architectury-neoforge-23.2.3.jar'))
+    compileOnly fileTree(rootProject.file('.work/neoforge/libraries')) {
+        include '**/*.jar'
+        exclude 'net/minecraft/server/**', '**/*-fatjar.jar', '**/*-server.jar', '**/*-client.jar'
+    }
+}

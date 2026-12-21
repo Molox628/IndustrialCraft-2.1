@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/item_buffer_2",
+    "east": "ic2:block/item_buffer_2",
+    "south": "ic2:block/item_buffer_2",
+    "west": "ic2:block/item_buffer_2",
+    "up": "ic2:block/item_buffer_2",
+    "down": "ic2:block/item_buffer_2",
+    "particle": "ic2:block/item_buffer_2"
+  }
+}

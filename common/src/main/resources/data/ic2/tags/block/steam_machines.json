@@ -1,0 +1,12 @@
+{
+  "values": [
+    "ic2:steam_generator",
+    "ic2:condenser",
+    "ic2:solar_distiller",
+    "ic2:steam_repressurizer",
+    "ic2:steam_kinetic_generator",
+    "ic2:fluid_heat_generator",
+    "ic2:fermenter",
+    "ic2:semifluid_generator"
+  ]
+}

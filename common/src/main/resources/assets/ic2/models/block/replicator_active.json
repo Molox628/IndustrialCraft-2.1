@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/replicator_top_active",
+    "down": "ic2:block/replicator_bottom",
+    "north": "ic2:block/replicator_front_active",
+    "west": "ic2:block/replicator_right_active",
+    "east": "ic2:block/replicator_left_active",
+    "south": "ic2:block/replicator_back_active",
+    "particle": "ic2:block/replicator_left_active"
+  }
+}

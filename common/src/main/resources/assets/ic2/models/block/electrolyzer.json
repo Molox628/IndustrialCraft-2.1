@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "ic2:block/electrolyzer_sides",
+    "bottom": "ic2:block/electrolyzer_bottom",
+    "top": "ic2:block/electrolyzer_top"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

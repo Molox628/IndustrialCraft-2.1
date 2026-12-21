@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/metal_former_top_active",
+    "down": "ic2:block/metal_former_bottom",
+    "north": "ic2:block/metal_former_front_active",
+    "west": "ic2:block/metal_former_leftrightback",
+    "east": "ic2:block/metal_former_leftrightback",
+    "south": "ic2:block/metal_former_leftrightback",
+    "particle": "ic2:block/metal_former_leftrightback"
+  }
+}

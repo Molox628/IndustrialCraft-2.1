@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/iron_furnace_top",
+    "down": "ic2:block/iron_furnace_bottom",
+    "north": "ic2:block/iron_furnace_front_active",
+    "west": "ic2:block/iron_furnace_leftrightback",
+    "east": "ic2:block/iron_furnace_leftrightback",
+    "south": "ic2:block/iron_furnace_leftrightback",
+    "particle": "ic2:block/iron_furnace_leftrightback"
+  }
+}

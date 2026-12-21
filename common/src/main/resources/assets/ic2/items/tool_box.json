@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "ic2:toolbox_open",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "ic2:item/tool_box_open"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "ic2:item/tool_box"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "values": [
+    "ic2:painter",
+    "ic2:painter_black",
+    "ic2:painter_blue",
+    "ic2:painter_brown",
+    "ic2:painter_cyan",
+    "ic2:painter_gray",
+    "ic2:painter_green",
+    "ic2:painter_light_blue",
+    "ic2:painter_light_gray",
+    "ic2:painter_lime",
+    "ic2:painter_magenta",
+    "ic2:painter_orange",
+    "ic2:painter_pink",
+    "ic2:painter_purple",
+    "ic2:painter_red",
+    "ic2:painter_white",
+    "ic2:painter_yellow"
+  ]
+}

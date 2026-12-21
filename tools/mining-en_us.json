@@ -1,0 +1,15 @@
+{
+  "ic2.miner.filter.0": "Exclude listed drops",
+  "ic2.miner.filter.1": "Mine only listed drops",
+  "ic2.miner.filter.2": "Exclude listed drops · Silk Touch",
+  "ic2.miner.filter.3": "Mine only listed drops · Silk Touch",
+  "gui.ic2.mining.slot.drill": "Mining drill",
+  "gui.ic2.mining.slot.pipe": "Mining pipes or backfill blocks",
+  "gui.ic2.mining.slot.scanner": "OD or OV scanner",
+  "gui.ic2.mining.slot.buffer": "Mined resources",
+  "gui.ic2.mining.slot.filter": "Drop filter",
+  "gui.ic2.mining.slot.input": "Empty bucket or cell",
+  "gui.ic2.mining.slot.output": "Filled container",
+  "gui.ic2.mining.slot.discharge": "Discharge",
+  "gui.ic2.mining.slot.upgrade": "Upgrade"
+}

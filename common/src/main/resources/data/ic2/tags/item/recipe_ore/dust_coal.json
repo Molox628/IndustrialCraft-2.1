@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:coal_dust",
+    {
+      "id": "#c:dusts/coal",
+      "required": false
+    }
+  ]
+}

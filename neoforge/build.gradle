@@ -1,0 +1,23 @@
+plugins { id 'net.neoforged.moddev' version '2.0.151' }
+
+neoForge {
+    version = '26.4.0.34-beta'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods {
+        ic2 {
+            sourceSet sourceSets.main
+            sourceSet project(':common').sourceSets.main
+            sourceSet project(':api').sourceSets.main
+        }
+    }
+}
+dependencies { implementation 'dev.architectury:architectury-neoforge:23.2.3' }
+
+// ModDev's asset downloader defaults to a separate Java 21 installation.
+// Run the downloader with the same JDK that compiles and launches Minecraft.
+tasks.named('downloadAssets') {
+    javaExecutable = javaToolchains.launcherFor(java.toolchain).map { it.executablePath.asFile.absolutePath }
+}

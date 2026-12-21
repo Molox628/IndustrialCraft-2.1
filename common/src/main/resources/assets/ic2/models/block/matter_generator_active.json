@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/matter_generator_top",
+    "down": "ic2:block/matter_generator_bottom",
+    "north": "ic2:block/matter_generator_front_active",
+    "west": "ic2:block/matter_generator_leftrightback",
+    "east": "ic2:block/matter_generator_leftrightback",
+    "south": "ic2:block/matter_generator_leftrightback",
+    "particle": "ic2:block/matter_generator_leftrightback"
+  }
+}

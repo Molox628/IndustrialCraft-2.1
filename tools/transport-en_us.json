@@ -1,0 +1,5 @@
+{
+  "gui.ic2.unlink": "No destination set",
+  "gui.ic2.linked": "Teleporters linked",
+  "gui.ic2.invalid_link": "Select another loaded teleporter"
+}

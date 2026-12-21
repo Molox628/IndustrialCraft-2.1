@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/recycler_top_active",
+    "down": "ic2:block/recycler_bottom",
+    "north": "ic2:block/recycler_front_active",
+    "west": "ic2:block/recycler_leftrightback",
+    "east": "ic2:block/recycler_leftrightback",
+    "south": "ic2:block/recycler_leftrightback",
+    "particle": "ic2:block/recycler_leftrightback"
+  }
+}

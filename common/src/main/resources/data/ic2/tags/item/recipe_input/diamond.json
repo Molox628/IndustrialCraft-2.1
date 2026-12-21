@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:diamond",
+    "ic2:industrial_diamond",
+    {
+      "id": "#c:gems/diamond",
+      "required": false
+    }
+  ]
+}

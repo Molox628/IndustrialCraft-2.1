@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:tiny_uranium_235",
+    {
+      "id": "#c:nuggets/uranium235",
+      "required": false
+    }
+  ]
+}

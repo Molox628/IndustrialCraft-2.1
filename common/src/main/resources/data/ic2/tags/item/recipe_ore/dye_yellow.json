@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:yellow_dye",
+    {
+      "id": "#c:dyes/yellow",
+      "required": false
+    }
+  ]
+}

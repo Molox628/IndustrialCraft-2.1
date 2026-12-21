@@ -1,0 +1,345 @@
+Fluid:water	minecraft:water_bucket	ic2:cell@1
+OreDict:blockBronze	ic2:bronze_block
+OreDict:blockCopper	minecraft:copper_block
+OreDict:blockLead	ic2:lead_block
+OreDict:blockSteel	ic2:steel_block
+OreDict:blockTin	ic2:tin_block
+OreDict:crushedCopper	ic2:crushed_copper
+OreDict:crushedGold	ic2:crushed_gold
+OreDict:crushedIron	ic2:crushed_iron
+OreDict:crushedLead	ic2:crushed_lead
+OreDict:crushedPurifiedCopper	ic2:purified_copper
+OreDict:crushedPurifiedGold	ic2:purified_gold
+OreDict:crushedPurifiedIron	ic2:purified_iron
+OreDict:crushedPurifiedLead	ic2:purified_lead
+OreDict:crushedPurifiedSilver	ic2:purified_silver
+OreDict:crushedPurifiedTin	ic2:purified_tin
+OreDict:crushedPurifiedUranium	ic2:purified_uranium
+OreDict:crushedSilver	ic2:crushed_silver
+OreDict:crushedTin	ic2:crushed_tin
+OreDict:crushedUranium	ic2:crushed_uranium
+OreDict:dustClay	ic2:clay_dust
+OreDict:dustIron	ic2:iron_dust
+OreDict:dustLapis	ic2:lapis_dust
+OreDict:dustObsidian	ic2:obsidian_dust
+OreDict:enderpearl	minecraft:ender_pearl
+OreDict:gemDiamond	minecraft:diamond
+OreDict:gemEmerald	minecraft:emerald
+OreDict:gemIridium	ic2:iridium_ore
+OreDict:ingotBronze	ic2:bronze_ingot
+OreDict:ingotCopper	minecraft:copper_ingot
+OreDict:ingotLead	ic2:lead_ingot
+OreDict:ingotSilver	ic2:silver_ingot
+OreDict:ingotSteel	ic2:steel_ingot
+OreDict:ingotTin	ic2:tin_ingot
+OreDict:itemSlag	ic2:slag
+OreDict:logWood	minecraft:oak_log
+OreDict:nuggetIridium	ic2:iridium_shard
+OreDict:oreCopper	minecraft:copper_ore
+OreDict:oreGold	minecraft:gold_ore
+OreDict:oreIron	minecraft:iron_ore
+OreDict:oreLead	ic2:lead_ore
+OreDict:oreSilver	ic2:silver_ore
+OreDict:oreTin	ic2:tin_ore
+OreDict:oreUranium	ic2:uranium_ore
+OreDict:plankWood	minecraft:oak_planks
+OreDict:plateBronze	ic2:bronze_plate
+OreDict:plateCopper	ic2:copper_plate
+OreDict:plateDenseBronze	ic2:dense_bronze_plate
+OreDict:plateDenseCopper	ic2:dense_copper_plate
+OreDict:plateDenseGold	ic2:dense_gold_plate
+OreDict:plateDenseIron	ic2:dense_iron_plate
+OreDict:plateDenseLapis	ic2:dense_lapis_plate
+OreDict:plateDenseLead	ic2:dense_lead_plate
+OreDict:plateDenseObsidian	ic2:dense_obsidian_plate
+OreDict:plateDenseTin	ic2:dense_tin_plate
+OreDict:plateGold	ic2:gold_plate
+OreDict:plateIron	ic2:iron_plate
+OreDict:plateLapis	ic2:lapis_plate
+OreDict:plateLead	ic2:lead_plate
+OreDict:plateObsidian	ic2:obsidian_plate
+OreDict:plateSteel	ic2:steel_plate
+OreDict:plateTin	ic2:tin_plate
+OreDict:treeLeaves	minecraft:oak_leaves
+OreDict:treeSapling	minecraft:oak_sapling
+OreDict:woodRubber	ic2:rubber_wood
+ic2:cable#type:copper,insulation:0	ic2:copper_cable
+ic2:cable#type:gold,insulation:0	ic2:gold_cable
+ic2:cable#type:iron,insulation:0	ic2:iron_cable
+ic2:cable#type:tin,insulation:0	ic2:tin_cable
+ic2:casing#bronze	ic2:bronze_casing
+ic2:casing#copper	ic2:copper_casing
+ic2:casing#gold	ic2:gold_casing
+ic2:casing#iron	ic2:iron_casing	ic2:casing@3
+ic2:casing#lead	ic2:lead_casing
+ic2:casing#steel	ic2:steel_casing
+ic2:casing#tin	ic2:tin_casing	ic2:casing@6
+ic2:crafting#alloy	ic2:alloy
+ic2:crafting#bio_chaff	ic2:bio_chaff	ic2:crafting@21
+ic2:crafting#bronze_shaft	ic2:bronze_shaft
+ic2:crafting#carbon_mesh	ic2:carbon_mesh	ic2:crafting@14
+ic2:crafting#carbon_plate	ic2:carbon_plate
+ic2:crafting#coal_ball	ic2:coal_ball	ic2:crafting@16
+ic2:crafting#coal_block	ic2:compressed_coal_ball
+ic2:crafting#coal_chunk	ic2:coal_chunk	ic2:crafting@18
+ic2:crafting#coin	ic2:coin
+ic2:crafting#fuel_rod	ic2:fuel_rod	ic2:crafting@9
+ic2:crafting#iron_shaft	ic2:iron_shaft
+ic2:crafting#plant_ball	ic2:plant_ball	ic2:crafting@20
+ic2:crafting#raw_crystal_memory	ic2:raw_crystal_memory	ic2:crafting@27
+ic2:crafting#rubber	ic2:rubber
+ic2:crafting#steel_shaft	ic2:steel_shaft
+ic2:crafting#tin_can	ic2:tin_can	ic2:crafting@10
+ic2:crop_res#bobs_yer_uncle_ranks_berry	ic2:bobs_yer_uncle_ranks_berry	ic2:crop_res@8
+ic2:crop_res#coffee_beans	ic2:coffee_beans	ic2:crop_res@0
+ic2:crop_res#coffee_powder	ic2:coffee_powder
+ic2:crop_res#grin_powder	ic2:grin_powder
+ic2:crop_res#weed	ic2:weed	ic2:crop_res@5
+ic2:crushed#copper	ic2:crushed_copper	ic2:crushed@0
+ic2:crushed#gold	ic2:crushed_gold	ic2:crushed@1
+ic2:crushed#iron	ic2:crushed_iron	ic2:crushed@2
+ic2:crushed#lead	ic2:crushed_lead	ic2:crushed@3
+ic2:crushed#silver	ic2:crushed_silver	ic2:crushed@4
+ic2:crushed#tin	ic2:crushed_tin	ic2:crushed@5
+ic2:crushed#uranium	ic2:crushed_uranium
+ic2:dust#bronze	ic2:bronze_dust	ic2:dust@0
+ic2:dust#clay	ic2:clay_dust
+ic2:dust#coal	ic2:coal_dust
+ic2:dust#coal_fuel	ic2:coal_fuel_dust	ic2:dust@3
+ic2:dust#copper	ic2:copper_dust	ic2:dust@4
+ic2:dust#diamond	ic2:diamond_dust
+ic2:dust#emerald	ic2:emerald_dust
+ic2:dust#ender_eye	ic2:ender_eye_dust
+ic2:dust#ender_pearl	ic2:ender_pearl_dust
+ic2:dust#energium	ic2:energium_dust	ic2:dust@6
+ic2:dust#gold	ic2:gold_dust	ic2:dust@7
+ic2:dust#iron	ic2:iron_dust	ic2:dust@8
+ic2:dust#lapis	ic2:lapis_dust
+ic2:dust#lead	ic2:lead_dust	ic2:dust@10
+ic2:dust#lithium	ic2:lithium_dust
+ic2:dust#netherrack	ic2:netherrack_dust	ic2:dust@30
+ic2:dust#obsidian	ic2:obsidian_dust
+ic2:dust#silicon_dioxide	ic2:silicon_dioxide_dust
+ic2:dust#silver	ic2:silver_dust	ic2:dust@14
+ic2:dust#small_bronze	ic2:small_bronze_dust	ic2:dust@18
+ic2:dust#small_copper	ic2:small_copper_dust	ic2:dust@19
+ic2:dust#small_emerald	ic2:small_emerald_dust
+ic2:dust#small_gold	ic2:small_gold_dust	ic2:dust@20
+ic2:dust#small_iron	ic2:small_iron_dust	ic2:dust@21
+ic2:dust#small_lapis	ic2:small_lapis_dust	ic2:dust@22
+ic2:dust#small_lead	ic2:small_lead_dust	ic2:dust@23
+ic2:dust#small_lithium	ic2:small_lithium_dust	ic2:dust@24
+ic2:dust#small_obsidian	ic2:small_obsidian_dust	ic2:dust@25
+ic2:dust#small_silver	ic2:small_silver_dust	ic2:dust@26
+ic2:dust#small_sulfur	ic2:small_sulfur_dust	ic2:dust@27
+ic2:dust#small_tin	ic2:small_tin_dust	ic2:dust@28
+ic2:dust#stone	ic2:stone_dust
+ic2:dust#sulfur	ic2:sulfur_dust
+ic2:dust#tin	ic2:tin_dust	ic2:dust@17
+ic2:dust#tin_hydrated	ic2:tin_hydrated_dust	ic2:dust@29
+ic2:energy_crystal@*	ic2:energy_crystal
+ic2:energy_crystal@27	ic2:energy_crystal
+ic2:fence#iron	ic2:iron_fence
+ic2:filled_tin_can@*	ic2:filled_tin_can
+ic2:fluid_cell#ic2air	ic2:air_cell	ic2:fluid_cell@0
+ic2:ingot#alloy	ic2:alloy_ingot	ic2:ingot@0
+ic2:ingot#bronze	ic2:bronze_ingot
+ic2:ingot#copper	minecraft:copper_ingot
+ic2:ingot#lead	ic2:lead_ingot
+ic2:ingot#silver	ic2:silver_ingot
+ic2:ingot#steel	ic2:steel_ingot
+ic2:ingot#tin	ic2:tin_ingot
+ic2:misc_resource#iodine	ic2:iodine
+ic2:misc_resource#iridium_ore	ic2:iridium_ore
+ic2:misc_resource#iridium_shard	ic2:iridium_shard
+ic2:misc_resource#lava_sheet	ic2:lava_sheet
+ic2:misc_resource#resin	ic2:resin	ic2:misc_resource@4
+ic2:misc_resource#slag	ic2:slag
+ic2:misc_resource#water_sheet	ic2:water_sheet
+ic2:mug#cold_coffee	ic2:cold_coffee	ic2:mug@1
+ic2:mug#dark_coffee	ic2:dark_coffee
+ic2:nuclear#depleted_dual_mox	ic2:depleted_dual_mox	ic2:nuclear@15
+ic2:nuclear#depleted_dual_uranium	ic2:depleted_dual_uranium	ic2:nuclear@12
+ic2:nuclear#depleted_mox	ic2:depleted_mox	ic2:nuclear@14
+ic2:nuclear#depleted_quad_mox	ic2:depleted_quad_mox	ic2:nuclear@16
+ic2:nuclear#depleted_quad_uranium	ic2:depleted_quad_uranium	ic2:nuclear@13
+ic2:nuclear#depleted_uranium	ic2:depleted_uranium	ic2:nuclear@11
+ic2:nuclear#mox	ic2:mox_pellet	ic2:nuclear@4
+ic2:nuclear#plutonium	ic2:plutonium
+ic2:nuclear#rtg_pellet	ic2:rtg_pellet	ic2:nuclear@10
+ic2:nuclear#small_plutonium	ic2:tiny_plutonium	ic2:nuclear@7
+ic2:nuclear#small_uranium_235	ic2:tiny_uranium_235
+ic2:nuclear#small_uranium_235@9	ic2:legacy_mox_pellet	ic2:nuclear@9
+ic2:nuclear#uranium	ic2:uranium_pellet	ic2:nuclear@0
+ic2:nuclear#uranium_235	ic2:uranium_235
+ic2:nuclear#uranium_238	ic2:uranium_238
+ic2:plate#bronze	ic2:bronze_plate
+ic2:plate#copper	ic2:copper_plate
+ic2:plate#dense_bronze	ic2:dense_bronze_plate
+ic2:plate#dense_copper	ic2:dense_copper_plate
+ic2:plate#dense_gold	ic2:dense_gold_plate
+ic2:plate#dense_iron	ic2:dense_iron_plate
+ic2:plate#dense_lapis	ic2:dense_lapis_plate
+ic2:plate#dense_lead	ic2:dense_lead_plate
+ic2:plate#dense_obsidian	ic2:dense_obsidian_plate
+ic2:plate#dense_steel	ic2:dense_steel_plate
+ic2:plate#dense_tin	ic2:dense_tin_plate
+ic2:plate#gold	ic2:gold_plate
+ic2:plate#iron	ic2:iron_plate
+ic2:plate#lapis	ic2:lapis_plate
+ic2:plate#lead	ic2:lead_plate
+ic2:plate#obsidian	ic2:obsidian_plate
+ic2:plate#steel	ic2:steel_plate
+ic2:plate#tin	ic2:tin_plate
+ic2:purified#copper	ic2:purified_copper	ic2:purified@0
+ic2:purified#gold	ic2:purified_gold	ic2:purified@1
+ic2:purified#iron	ic2:purified_iron	ic2:purified@2
+ic2:purified#lead	ic2:purified_lead	ic2:purified@3
+ic2:purified#silver	ic2:purified_silver	ic2:purified@4
+ic2:purified#tin	ic2:purified_tin	ic2:purified@5
+ic2:purified#uranium	ic2:purified_uranium
+ic2:resource#bronze_block	ic2:bronze_block
+ic2:resource#copper_block	minecraft:copper_block
+ic2:resource#copper_ore	minecraft:copper_ore	ic2:resource@1
+ic2:resource#lead_block	ic2:lead_block
+ic2:resource#lead_ore	ic2:lead_ore	ic2:resource@2
+ic2:resource#silver_block	ic2:silver_block
+ic2:resource#steel_block	ic2:steel_block
+ic2:resource#tin_block	ic2:tin_block
+ic2:resource#tin_ore	ic2:tin_ore	ic2:resource@3
+ic2:resource#uranium_ore	ic2:uranium_ore
+ic2:rubber_wood@*	ic2:rubber_wood
+ic2:sapling	ic2:rubber_sapling
+minecraft:brick_block	minecraft:bricks
+minecraft:cooked_fish	minecraft:cooked_cod
+minecraft:dirt@1	minecraft:coarse_dirt
+minecraft:double_plant	minecraft:sunflower
+minecraft:double_plant@1	minecraft:lilac
+minecraft:double_plant@4	minecraft:rose_bush
+minecraft:double_plant@5	minecraft:peony
+minecraft:dye@0	minecraft:ink_sac
+minecraft:dye@15	minecraft:bone_meal
+minecraft:dye@2	minecraft:green_dye
+minecraft:dye@3	minecraft:cocoa_beans
+minecraft:dye@4	minecraft:lapis_lazuli
+minecraft:fence	minecraft:oak_fence
+minecraft:fish	minecraft:cod
+minecraft:golden_apple@1	minecraft:enchanted_golden_apple
+minecraft:grass	minecraft:grass_block
+minecraft:hardened_clay	minecraft:terracotta
+minecraft:log	minecraft:oak_log
+minecraft:log2	minecraft:acacia_log
+minecraft:log2@1	minecraft:dark_oak_log
+minecraft:log@0	minecraft:oak_log
+minecraft:log@1	minecraft:spruce_log
+minecraft:log@2	minecraft:birch_log
+minecraft:log@3	minecraft:jungle_log
+minecraft:melon	minecraft:melon_slice
+minecraft:nether_brick	minecraft:nether_bricks
+minecraft:netherbrick	minecraft:nether_brick
+minecraft:planks	minecraft:oak_planks
+minecraft:planks@1	minecraft:spruce_planks
+minecraft:planks@2	minecraft:birch_planks
+minecraft:planks@3	minecraft:jungle_planks
+minecraft:planks@4	minecraft:acacia_planks
+minecraft:planks@5	minecraft:dark_oak_planks
+minecraft:prismarine@1	minecraft:prismarine_bricks
+minecraft:prismarine@2	minecraft:dark_prismarine
+minecraft:quartz_block@*	minecraft:quartz_block
+minecraft:record_13	minecraft:music_disc_13
+minecraft:record_cat	minecraft:music_disc_cat
+minecraft:red_flower	minecraft:poppy
+minecraft:red_flower@1	minecraft:blue_orchid
+minecraft:red_flower@2	minecraft:allium
+minecraft:red_flower@3	minecraft:azure_bluet
+minecraft:red_flower@4	minecraft:red_tulip
+minecraft:red_flower@5	minecraft:orange_tulip
+minecraft:red_flower@6	minecraft:white_tulip
+minecraft:red_flower@7	minecraft:pink_tulip
+minecraft:red_flower@8	minecraft:oxeye_daisy
+minecraft:reeds	minecraft:sugar_cane
+minecraft:sand@1	minecraft:red_sand
+minecraft:sandstone@0	minecraft:sandstone
+minecraft:sandstone@1	minecraft:chiseled_sandstone
+minecraft:sandstone@2	minecraft:cut_sandstone
+minecraft:sapling	minecraft:oak_sapling
+minecraft:sapling@1	minecraft:spruce_sapling
+minecraft:sapling@2	minecraft:birch_sapling
+minecraft:sapling@3	minecraft:jungle_sapling
+minecraft:sapling@4	minecraft:acacia_sapling
+minecraft:sapling@5	minecraft:dark_oak_sapling
+minecraft:sign	minecraft:oak_sign
+minecraft:snow	minecraft:snow_block
+minecraft:sponge@1	minecraft:wet_sponge
+minecraft:stained_hardened_clay	minecraft:white_terracotta
+minecraft:stained_hardened_clay@1	minecraft:orange_terracotta
+minecraft:stained_hardened_clay@11	minecraft:blue_terracotta
+minecraft:stained_hardened_clay@12	minecraft:brown_terracotta
+minecraft:stained_hardened_clay@14	minecraft:red_terracotta
+minecraft:stained_hardened_clay@4	minecraft:yellow_terracotta
+minecraft:stained_hardened_clay@8	minecraft:light_gray_terracotta
+minecraft:stone@1	minecraft:granite
+minecraft:stone@3	minecraft:diorite
+minecraft:stone@5	minecraft:andesite
+minecraft:stone_slab	minecraft:smooth_stone_slab
+minecraft:stone_slab@1	minecraft:sandstone_slab
+minecraft:stone_stairs	minecraft:cobblestone_stairs
+minecraft:stonebrick	minecraft:stone_bricks
+minecraft:stonebrick@2	minecraft:cracked_stone_bricks
+minecraft:stonebrick@3	minecraft:chiseled_stone_bricks
+minecraft:tallgrass	minecraft:short_grass
+minecraft:waterlily	minecraft:lily_pad
+minecraft:wooden_door	minecraft:oak_door
+minecraft:wooden_pressure_plate	minecraft:oak_pressure_plate
+minecraft:wool	minecraft:white_wool
+minecraft:wool@*	minecraft:white_wool
+minecraft:wool@0	minecraft:white_wool
+minecraft:wool@15	minecraft:black_wool
+minecraft:yellow_flower	minecraft:dandelion
+field_150346_d	minecraft:dirt
+field_150349_c	minecraft:grass
+field_150351_n	minecraft:gravel
+field_150352_o	minecraft:gold_ore
+field_150366_p	minecraft:iron_ore
+field_150423_aK	minecraft:pumpkin
+field_150424_aL	minecraft:netherrack
+field_150425_aM	minecraft:soul_sand
+field_151008_G	minecraft:feather
+field_151009_A	minecraft:mushroom_stew
+field_151017_I	minecraft:wooden_hoe
+field_151025_P	minecraft:bread
+field_151034_e	minecraft:apple
+field_151038_n	minecraft:wooden_shovel
+field_151039_o	minecraft:wooden_pickaxe
+field_151041_m	minecraft:wooden_sword
+field_151045_i	minecraft:diamond
+field_151055_y	minecraft:stick
+field_151072_bj	minecraft:blaze_rod
+field_151076_bf	minecraft:chicken
+field_151077_bg	minecraft:cooked_chicken
+field_151078_bh	minecraft:rotten_flesh
+field_151079_bi	minecraft:ender_pearl
+field_151082_bd	minecraft:beef
+field_151083_be	minecraft:cooked_beef
+field_151103_aS	minecraft:bone
+field_151105_aU	minecraft:cake
+field_151106_aX	minecraft:cookie
+field_151110_aK	minecraft:egg
+field_151114_aO	minecraft:glowstone_dust
+field_151115_aP	minecraft:fish
+field_151116_aA	minecraft:leather
+field_151123_aH	minecraft:slime_ball
+field_151127_ba	minecraft:melon
+field_151137_ax	minecraft:redstone
+field_151143_au	minecraft:minecart
+field_151147_al	minecraft:porkchop
+field_151155_ap	minecraft:sign
+field_151157_am	minecraft:cooked_porkchop
+field_151158_bO	minecraft:pumpkin_pie
+field_151166_bC	minecraft:emerald
+field_151168_bH	minecraft:baked_potato
+field_151169_ag	minecraft:golden_helmet
+field_151170_bI	minecraft:poisonous_potato
+field_151172_bF	minecraft:carrot
+field_151174_bG	minecraft:potato
+field_179566_aV	minecraft:cooked_fish

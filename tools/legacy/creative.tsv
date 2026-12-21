@@ -1,0 +1,629 @@
+item	meta	count	data
+ic2:te	1	1	
+ic2:te	2	1	
+ic2:te	3	1	
+ic2:te	4	1	
+ic2:te	5	1	
+ic2:te	6	1	
+ic2:te	7	1	
+ic2:te	8	1	
+ic2:te	9	1	
+ic2:te	10	1	
+ic2:te	11	1	
+ic2:te	12	1	
+ic2:te	13	1	
+ic2:te	14	1	
+ic2:te	15	1	
+ic2:te	16	1	
+ic2:te	17	1	
+ic2:te	18	1	
+ic2:te	19	1	
+ic2:te	20	1	
+ic2:te	21	1	
+ic2:te	22	1	
+ic2:te	23	1	
+ic2:te	24	1	
+ic2:te	25	1	
+ic2:te	26	1	
+ic2:te	27	1	
+ic2:te	28	1	
+ic2:te	29	1	
+ic2:te	30	1	
+ic2:te	31	1	
+ic2:te	32	1	
+ic2:te	33	1	
+ic2:te	34	1	
+ic2:te	35	1	
+ic2:te	36	1	
+ic2:te	37	1	
+ic2:te	38	1	
+ic2:te	39	1	
+ic2:te	40	1	
+ic2:te	41	1	
+ic2:te	42	1	
+ic2:te	43	1	
+ic2:te	44	1	
+ic2:te	45	1	
+ic2:te	46	1	
+ic2:te	47	1	
+ic2:te	48	1	
+ic2:te	49	1	
+ic2:te	50	1	
+ic2:te	51	1	
+ic2:te	52	1	
+ic2:te	53	1	
+ic2:te	54	1	
+ic2:te	55	1	
+ic2:te	56	1	
+ic2:te	57	1	
+ic2:te	58	1	
+ic2:te	59	1	
+ic2:te	60	1	
+ic2:te	92	1	
+ic2:te	93	1	
+ic2:te	61	1	
+ic2:te	62	1	
+ic2:te	63	1	
+ic2:te	64	1	
+ic2:te	65	1	
+ic2:te	66	1	
+ic2:te	67	1	
+ic2:te	94	1	
+ic2:te	68	1	
+ic2:te	68	1	{energy:40000.0d}
+ic2:te	69	1	
+ic2:te	69	1	{energy:300000.0d}
+ic2:te	70	1	
+ic2:te	70	1	{energy:4000000.0d}
+ic2:te	71	1	
+ic2:te	71	1	{energy:4.0E7d}
+ic2:te	72	1	
+ic2:te	72	1	{energy:40000.0d}
+ic2:te	73	1	
+ic2:te	73	1	{energy:300000.0d}
+ic2:te	74	1	
+ic2:te	74	1	{energy:4000000.0d}
+ic2:te	75	1	
+ic2:te	75	1	{energy:4.0E7d}
+ic2:te	76	1	
+ic2:te	77	1	
+ic2:te	78	1	
+ic2:te	79	1	
+ic2:te	80	1	
+ic2:te	81	1	
+ic2:te	82	1	
+ic2:te	83	1	
+ic2:te	86	1	
+ic2:te	87	1	
+ic2:te	90	1	
+ic2:te	91	1	
+ic2:te	84	1	
+ic2:te	85	1	
+ic2:te	88	1	
+ic2:te	89	1	
+ic2:te	100	1	
+ic2:te	101	1	
+ic2:te	102	1	
+ic2:te	111	1	
+ic2:te	112	1	
+ic2:te	113	1	
+ic2:te	114	1	
+ic2:te	115	1	
+ic2:te	131	1	
+ic2:te	132	1	
+ic2:te	133	1	
+ic2:te	134	1	
+ic2:resource	0	1	
+ic2:resource	1	1	
+ic2:resource	2	1	
+ic2:resource	3	1	
+ic2:resource	4	1	
+ic2:resource	5	1	
+ic2:resource	6	1	
+ic2:resource	7	1	
+ic2:resource	8	1	
+ic2:resource	9	1	
+ic2:resource	10	1	
+ic2:resource	11	1	
+ic2:resource	12	1	
+ic2:resource	13	1	
+ic2:resource	14	1	
+ic2:resource	15	1	
+ic2:leaves	0	1	
+ic2:rubber_wood	0	1	
+ic2:sapling	0	1	
+ic2:scaffold	0	1	
+ic2:scaffold	1	1	
+ic2:scaffold	2	1	
+ic2:scaffold	3	1	
+ic2:fence	0	1	
+ic2:sheet	0	1	
+ic2:sheet	1	1	
+ic2:sheet	2	1	
+ic2:glass	0	1	
+ic2:foam	0	1	
+ic2:foam	1	1	
+ic2:wall	0	1	
+ic2:wall	1	1	
+ic2:wall	2	1	
+ic2:wall	3	1	
+ic2:wall	4	1	
+ic2:wall	5	1	
+ic2:wall	6	1	
+ic2:wall	7	1	
+ic2:wall	8	1	
+ic2:wall	9	1	
+ic2:wall	10	1	
+ic2:wall	11	1	
+ic2:wall	12	1	
+ic2:wall	13	1	
+ic2:wall	14	1	
+ic2:wall	15	1	
+ic2:mining_pipe	0	1	
+ic2:reinforced_door	0	1	
+ic2:refractory_bricks	0	1	
+ic2:uu_matter	0	1	
+ic2:construction_foam	0	1	
+ic2:coolant	0	1	
+ic2:creosote	0	1	
+ic2:hot_coolant	0	1	
+ic2:pahoehoe_lava	0	1	
+ic2:biomass	0	1	
+ic2:biogas	0	1	
+ic2:distilled_water	0	1	
+ic2:superheated_steam	0	1	
+ic2:steam	0	1	
+ic2:hot_water	0	1	
+ic2:weed_ex	0	1	
+ic2:air	0	1	
+ic2:hydrogen	0	1	
+ic2:oxygen	0	1	
+ic2:heavy_water	0	1	
+ic2:milk	0	1	
+ic2:advanced_batpack	26	1	
+ic2:advanced_batpack	0	1	{charge:600000.0d}
+ic2:alloy_chestplate	0	1	
+ic2:batpack	26	1	
+ic2:batpack	0	1	{charge:60000.0d}
+ic2:bronze_boots	0	1	
+ic2:bronze_chestplate	0	1	
+ic2:bronze_helmet	0	1	
+ic2:bronze_leggings	0	1	
+ic2:cf_pack	1	1	{Fluid:{FluidName:"ic2construction_foam",Amount:80000}}
+ic2:cf_pack	27	1	
+ic2:energy_pack	26	1	
+ic2:energy_pack	0	1	{charge:2000000.0d}
+ic2:hazmat_chestplate	0	1	
+ic2:hazmat_helmet	0	1	
+ic2:hazmat_leggings	0	1	
+ic2:jetpack	1	1	{Fluid:{FluidName:"ic2biogas",Amount:30000}}
+ic2:jetpack	27	1	
+ic2:jetpack_electric	26	1	
+ic2:jetpack_electric	0	1	{charge:30000.0d}
+ic2:nano_boots	26	1	
+ic2:nano_boots	0	1	{charge:1000000.0d}
+ic2:nano_chestplate	26	1	
+ic2:nano_chestplate	0	1	{charge:1000000.0d}
+ic2:nano_helmet	26	1	
+ic2:nano_helmet	0	1	{charge:1000000.0d}
+ic2:nano_leggings	26	1	
+ic2:nano_leggings	0	1	{charge:1000000.0d}
+ic2:nightvision_goggles	26	1	
+ic2:nightvision_goggles	0	1	{charge:200000.0d}
+ic2:quantum_boots	26	1	
+ic2:quantum_boots	0	1	{charge:1.0E7d}
+ic2:quantum_chestplate	26	1	
+ic2:quantum_chestplate	0	1	{charge:1.0E7d}
+ic2:quantum_helmet	26	1	
+ic2:quantum_helmet	0	1	{charge:1.0E7d}
+ic2:quantum_leggings	26	1	
+ic2:quantum_leggings	0	1	{charge:1.0E7d}
+ic2:rubber_boots	0	1	
+ic2:solar_helmet	0	1	
+ic2:static_boots	0	1	
+ic2:boat	0	1	
+ic2:boat	1	1	
+ic2:boat	2	1	
+ic2:boat	3	1	
+ic2:barrel	0	1	
+ic2:mug	0	1	
+ic2:mug	1	1	
+ic2:mug	2	1	
+ic2:mug	3	1	
+ic2:crushed	0	1	
+ic2:crushed	1	1	
+ic2:crushed	2	1	
+ic2:crushed	3	1	
+ic2:crushed	4	1	
+ic2:crushed	5	1	
+ic2:crushed	6	1	
+ic2:purified	0	1	
+ic2:purified	1	1	
+ic2:purified	2	1	
+ic2:purified	3	1	
+ic2:purified	4	1	
+ic2:purified	5	1	
+ic2:purified	6	1	
+ic2:dust	0	1	
+ic2:dust	1	1	
+ic2:dust	2	1	
+ic2:dust	3	1	
+ic2:dust	4	1	
+ic2:dust	5	1	
+ic2:dust	6	1	
+ic2:dust	7	1	
+ic2:dust	8	1	
+ic2:dust	9	1	
+ic2:dust	10	1	
+ic2:dust	11	1	
+ic2:dust	12	1	
+ic2:dust	13	1	
+ic2:dust	14	1	
+ic2:dust	15	1	
+ic2:dust	16	1	
+ic2:dust	17	1	
+ic2:dust	18	1	
+ic2:dust	19	1	
+ic2:dust	20	1	
+ic2:dust	21	1	
+ic2:dust	22	1	
+ic2:dust	23	1	
+ic2:dust	24	1	
+ic2:dust	25	1	
+ic2:dust	26	1	
+ic2:dust	27	1	
+ic2:dust	28	1	
+ic2:dust	29	1	
+ic2:dust	30	1	
+ic2:dust	31	1	
+ic2:dust	32	1	
+ic2:dust	33	1	
+ic2:dust	34	1	
+ic2:dust	35	1	
+ic2:dust	36	1	
+ic2:ingot	0	1	
+ic2:ingot	1	1	
+ic2:ingot	2	1	
+ic2:ingot	3	1	
+ic2:ingot	4	1	
+ic2:ingot	5	1	
+ic2:ingot	6	1	
+ic2:plate	0	1	
+ic2:plate	1	1	
+ic2:plate	2	1	
+ic2:plate	3	1	
+ic2:plate	4	1	
+ic2:plate	5	1	
+ic2:plate	6	1	
+ic2:plate	7	1	
+ic2:plate	8	1	
+ic2:plate	9	1	
+ic2:plate	10	1	
+ic2:plate	11	1	
+ic2:plate	12	1	
+ic2:plate	13	1	
+ic2:plate	14	1	
+ic2:plate	15	1	
+ic2:plate	16	1	
+ic2:plate	17	1	
+ic2:casing	0	1	
+ic2:casing	1	1	
+ic2:casing	2	1	
+ic2:casing	3	1	
+ic2:casing	4	1	
+ic2:casing	5	1	
+ic2:casing	6	1	
+ic2:nuclear	0	1	
+ic2:nuclear	1	1	
+ic2:nuclear	2	1	
+ic2:nuclear	3	1	
+ic2:nuclear	4	1	
+ic2:nuclear	5	1	
+ic2:nuclear	6	1	
+ic2:nuclear	7	1	
+ic2:nuclear	8	1	
+ic2:nuclear	9	1	
+ic2:nuclear	10	1	
+ic2:nuclear	11	1	
+ic2:nuclear	12	1	
+ic2:nuclear	13	1	
+ic2:nuclear	14	1	
+ic2:nuclear	15	1	
+ic2:nuclear	16	1	
+ic2:misc_resource	0	1	
+ic2:misc_resource	1	1	
+ic2:misc_resource	2	1	
+ic2:misc_resource	3	1	
+ic2:misc_resource	4	1	
+ic2:misc_resource	5	1	
+ic2:misc_resource	6	1	
+ic2:misc_resource	7	1	
+ic2:misc_resource	8	1	
+ic2:crafting	0	1	
+ic2:crafting	1	1	
+ic2:crafting	2	1	
+ic2:crafting	3	1	
+ic2:crafting	4	1	
+ic2:crafting	5	1	
+ic2:crafting	6	1	
+ic2:crafting	7	1	
+ic2:crafting	8	1	
+ic2:crafting	9	1	
+ic2:crafting	10	1	
+ic2:crafting	11	1	
+ic2:crafting	12	1	
+ic2:crafting	13	1	
+ic2:crafting	14	1	
+ic2:crafting	15	1	
+ic2:crafting	16	1	
+ic2:crafting	17	1	
+ic2:crafting	18	1	
+ic2:crafting	19	1	
+ic2:crafting	20	1	
+ic2:crafting	21	1	
+ic2:crafting	23	1	
+ic2:crafting	24	1	
+ic2:crafting	25	1	
+ic2:crafting	27	1	
+ic2:crafting	29	1	
+ic2:crafting	30	1	
+ic2:crafting	31	1	
+ic2:crafting	32	1	
+ic2:crafting	33	1	
+ic2:crafting	34	1	
+ic2:crafting	35	1	
+ic2:crafting	36	1	
+ic2:crafting	37	1	
+ic2:crafting	38	1	
+ic2:crafting	41	1	
+ic2:crafting	42	1	
+ic2:block_cutting_blade	0	1	
+ic2:block_cutting_blade	1	1	
+ic2:block_cutting_blade	2	1	
+ic2:upgrade_kit	0	1	
+ic2:crop_stick	0	1	
+ic2:crop_res	0	1	
+ic2:crop_res	1	1	
+ic2:crop_res	2	1	
+ic2:crop_res	3	1	
+ic2:crop_res	4	1	
+ic2:crop_res	5	1	
+ic2:crop_res	6	1	
+ic2:crop_res	7	1	
+ic2:crop_res	8	1	
+ic2:terra_wart	0	1	
+ic2:cropnalyzer	26	1	
+ic2:cropnalyzer	0	1	{charge:100000.0d}
+ic2:re_battery	26	1	
+ic2:re_battery	0	1	{charge:10000.0d}
+ic2:advanced_re_battery	26	1	
+ic2:advanced_re_battery	0	1	{charge:100000.0d}
+ic2:energy_crystal	26	1	
+ic2:energy_crystal	0	1	{charge:1000000.0d}
+ic2:lapotron_crystal	26	1	
+ic2:lapotron_crystal	0	1	{charge:1.0E7d}
+ic2:single_use_battery	0	1	
+ic2:charging_re_battery	26	1	
+ic2:charging_re_battery	0	1	{charge:40000.0d}
+ic2:advanced_charging_re_battery	26	1	
+ic2:advanced_charging_re_battery	0	1	{charge:400000.0d}
+ic2:charging_energy_crystal	26	1	
+ic2:charging_energy_crystal	0	1	{charge:4000000.0d}
+ic2:charging_lapotron_crystal	26	1	
+ic2:charging_lapotron_crystal	0	1	{charge:4.0E7d}
+ic2:heat_storage	0	1	{advDmg:0}
+ic2:tri_heat_storage	0	1	{advDmg:0}
+ic2:hex_heat_storage	0	1	{advDmg:0}
+ic2:plating	0	1	
+ic2:heat_plating	0	1	
+ic2:containment_plating	0	1	
+ic2:heat_exchanger	0	1	{advDmg:0}
+ic2:reactor_heat_exchanger	0	1	{advDmg:0}
+ic2:component_heat_exchanger	0	1	{advDmg:0}
+ic2:advanced_heat_exchanger	0	1	{advDmg:0}
+ic2:heat_vent	0	1	{advDmg:0}
+ic2:reactor_heat_vent	0	1	{advDmg:0}
+ic2:overclocked_heat_vent	0	1	{advDmg:0}
+ic2:component_heat_vent	0	1	
+ic2:advanced_heat_vent	0	1	{advDmg:0}
+ic2:neutron_reflector	0	1	{advDmg:0}
+ic2:thick_neutron_reflector	0	1	{advDmg:0}
+ic2:iridium_reflector	0	1	
+ic2:rsh_condensator	0	1	{advDmg:0}
+ic2:lzh_condensator	0	1	{advDmg:0}
+ic2:uranium_fuel_rod	0	1	{advDmg:0}
+ic2:dual_uranium_fuel_rod	0	1	{advDmg:0}
+ic2:quad_uranium_fuel_rod	0	1	{advDmg:0}
+ic2:mox_fuel_rod	0	1	{advDmg:0}
+ic2:dual_mox_fuel_rod	0	1	{advDmg:0}
+ic2:quad_mox_fuel_rod	0	1	{advDmg:0}
+ic2:lithium_fuel_rod	0	1	{advDmg:0}
+ic2:tfbp	0	1	
+ic2:tfbp	1	1	
+ic2:tfbp	2	1	
+ic2:tfbp	3	1	
+ic2:tfbp	4	1	
+ic2:tfbp	5	1	
+ic2:tfbp	6	1	
+ic2:bronze_axe	0	1	
+ic2:bronze_hoe	0	1	
+ic2:bronze_pickaxe	0	1	
+ic2:bronze_shovel	0	1	
+ic2:bronze_sword	0	1	
+ic2:cutter	0	1	
+ic2:foam_sprayer	0	1	
+ic2:foam_sprayer	0	1	{Fluid:{FluidName:"ic2construction_foam",Amount:8000}}
+ic2:forge_hammer	0	1	
+ic2:frequency_transmitter	0	1	
+ic2:meter	0	1	
+ic2:tool_box	0	1	
+ic2:treetap	0	1	
+ic2:wrench	0	1	
+ic2:wrench_new	0	1	
+ic2:crowbar	0	1	
+ic2:containment_box	0	1	
+ic2:weeding_trowel	0	1	
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"spruce_sapling",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"egg_plant",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"stagnium",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"oak_sapling",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"spidernip",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"redwheat",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"brown_mushroom",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"dandelion",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"beetroots",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"acacia_sapling",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"nether_wart",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"milk_wart",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"melon",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"stickreed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"corpse_plant",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"dark_oak_sapling",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"diareed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"reed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"bobs_yer_uncle_ranks_berries",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"cyprium",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"cocoa",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"ender_blossom",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"blazereed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"shining",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"birch_sapling",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"corium",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"jungle_sapling",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"creeper_weed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"withereed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"slime_plant",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"terra_wart",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"venomilia",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"flax",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"potato",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"eatingplant",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"blackthorn",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"weed",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"wheat",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"carrots",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"ferru",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"meat_rose",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"plumbiscus",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"aurelia",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"oil_berries",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"tulip",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"cyazint",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"coffee",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"red_mushroom",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"rose",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"hops",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"tearstalks",resistance:1b,gain:1b}
+ic2:crop_seed_bag	0	1	{owner:"ic2",scan:4b,growth:1b,id:"pumpkin",resistance:1b,gain:1b}
+ic2:advanced_scanner	26	1	
+ic2:advanced_scanner	0	1	{charge:1000000.0d}
+ic2:chainsaw	26	1	
+ic2:chainsaw	0	1	{charge:30000.0d}
+ic2:diamond_drill	26	1	
+ic2:diamond_drill	0	1	{charge:30000.0d}
+ic2:drill	26	1	
+ic2:drill	0	1	{charge:30000.0d}
+ic2:electric_hoe	26	1	
+ic2:electric_hoe	0	1	{charge:10000.0d}
+ic2:electric_treetap	26	1	
+ic2:electric_treetap	0	1	{charge:10000.0d}
+ic2:electric_wrench	26	1	
+ic2:electric_wrench	0	1	{charge:12000.0d}
+ic2:iridium_drill	26	1	
+ic2:iridium_drill	0	1	{charge:300000.0d}
+ic2:mining_laser	26	1	
+ic2:mining_laser	0	1	{charge:300000.0d}
+ic2:nano_saber	26	1	
+ic2:nano_saber	0	1	{charge:160000.0d}
+ic2:obscurator	26	1	
+ic2:obscurator	0	1	{charge:100000.0d}
+ic2:scanner	26	1	
+ic2:scanner	0	1	{charge:100000.0d}
+ic2:wind_meter	26	1	
+ic2:wind_meter	0	1	{charge:10000.0d}
+ic2:painter	0	1	
+ic2:painter	1	1	
+ic2:painter	2	1	
+ic2:painter	3	1	
+ic2:painter	4	1	
+ic2:painter	5	1	
+ic2:painter	6	1	
+ic2:painter	7	1	
+ic2:painter	8	1	
+ic2:painter	9	1	
+ic2:painter	10	1	
+ic2:painter	11	1	
+ic2:painter	12	1	
+ic2:painter	13	1	
+ic2:painter	14	1	
+ic2:painter	15	1	
+ic2:painter	16	1	
+ic2:fluid_cell	0	1	
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2air",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2biogas",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2biomass",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2construction_foam",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2coolant",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2creosote",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2distilled_water",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2heavy_water",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2hot_coolant",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2hot_water",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2hydrogen",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2milk",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2oxygen",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2pahoehoe_lava",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2steam",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2superheated_steam",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2uu_matter",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"ic2weed_ex",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"lava",Amount:1000}}
+ic2:fluid_cell	0	1	{Fluid:{FluidName:"water",Amount:1000}}
+ic2:cable	0	1	{type:0b,insulation:0b}
+ic2:cable	0	1	{type:0b,insulation:1b}
+ic2:cable	1	1	{type:1b,insulation:0b}
+ic2:cable	2	1	{type:2b,insulation:0b}
+ic2:cable	2	1	{type:2b,insulation:1b}
+ic2:cable	2	1	{type:2b,insulation:2b}
+ic2:cable	3	1	{type:3b,insulation:0b}
+ic2:cable	3	1	{type:3b,insulation:1b}
+ic2:cable	3	1	{type:3b,insulation:2b}
+ic2:cable	3	1	{type:3b,insulation:3b}
+ic2:cable	4	1	{type:4b,insulation:0b}
+ic2:cable	4	1	{type:4b,insulation:1b}
+ic2:cable	5	1	{type:5b,insulation:0b}
+ic2:cable	6	1	{type:6b,insulation:0b}
+ic2:upgrade	0	1	
+ic2:upgrade	1	1	
+ic2:upgrade	2	1	
+ic2:upgrade	3	1	
+ic2:upgrade	4	1	
+ic2:upgrade	5	1	
+ic2:upgrade	6	1	
+ic2:upgrade	7	1	
+ic2:upgrade	8	1	
+ic2:upgrade	9	1	
+ic2:upgrade	10	1	
+ic2:filled_tin_can	0	1	
+ic2:filled_fuel_can	0	1	
+ic2:iodine_tablet	0	1	
+ic2:crystal_memory	0	1	
+ic2:rotor_wood	0	1	{advDmg:0}
+ic2:rotor_bronze	0	1	{advDmg:0}
+ic2:rotor_iron	0	1	{advDmg:0}
+ic2:rotor_steel	0	1	{advDmg:0}
+ic2:rotor_carbon	0	1	{advDmg:0}
+ic2:dynamite	0	1	
+ic2:dynamite_sticky	0	1	
+ic2:remote	0	1	
+ic2:pipe	0	1	{size:0b,type:0b}
+ic2:pipe	0	1	{size:1b,type:0b}
+ic2:pipe	0	1	{size:2b,type:0b}
+ic2:pipe	0	1	{size:3b,type:0b}
+ic2:pipe	1	1	{size:0b,type:1b}
+ic2:pipe	1	1	{size:1b,type:1b}
+ic2:pipe	1	1	{size:2b,type:1b}
+ic2:pipe	1	1	{size:3b,type:1b}
+ic2:cover	0	1	
+ic2:cover	1	1	
+ic2:coke	0	1	

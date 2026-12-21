@@ -1,0 +1,18 @@
+{
+  "ic2.setup.title": "Рецепты, интерфейсы и ресурсы IC²",
+  "ic2.setup.download": "Скачать с CurseForge",
+  "ic2.setup.folder": "Открыть папку",
+  "ic2.setup.retry": "Проверить снова",
+  "ic2.setup.later": "Позже",
+  "ic2.setup.later_hint": "До входа в мир завершите установку. Кнопка IC² находится слева вверху в меню.",
+  "ic2.setup.missing": "Файл IC² не найден. Установите ресурсы.",
+  "ic2.setup.wrong_file": "Файл не подходит. Проверьте версию IC².",
+  "ic2.setup.unavailable": "Автозагрузка недоступна. Скачайте JAR вручную.",
+  "ic2.setup.disk_error": "Не удалось прочитать или сохранить ресурсы.",
+  "ic2.setup.checking": "Проверяем файл и загружаем ресурсы…",
+  "ic2.setup.loading": "Применяем ресурсы…",
+  "ic2.setup.ready": "Ресурсы готовы",
+  "ic2.setup.step1": "Скачайте с CurseForge файл для Minecraft 1.12.2",
+  "ic2.setup.step2": "Скопируйте JAR в папку ic2/import",
+  "ic2.setup.hint": "В папку mods этот файл класть нельзя."
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "ic2:block/world/terraformer_sides_active",
+    "bottom": "ic2:block/world/terraformer_bottom",
+    "top": "ic2:block/world/terraformer_top"
+  }
+}

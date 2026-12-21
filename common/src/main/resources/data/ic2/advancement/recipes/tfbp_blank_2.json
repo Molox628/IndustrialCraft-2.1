@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingredient": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ic2:tfbp_blank",
+              "ic2:tfbp_chilling",
+              "ic2:tfbp_cultivation",
+              "ic2:tfbp_desertification",
+              "ic2:tfbp_flatification",
+              "ic2:tfbp_irrigation",
+              "ic2:tfbp_mushroom"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "ic2:tfbp_blank_2"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingredient"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ic2:tfbp_blank_2"
+    ]
+  }
+}

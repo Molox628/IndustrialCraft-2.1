@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:lead_ingot",
+    {
+      "id": "#c:ingots/lead",
+      "required": false
+    }
+  ]
+}

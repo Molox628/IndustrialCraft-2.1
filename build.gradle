@@ -1,0 +1,192 @@
+plugins { id 'base' }
+
+def reference = file(providers.gradleProperty('ic2ReferenceDir').getOrElse('reference'))
+def original = providers.environmentVariable('IC2_ORIGINAL_JAR').orNull
+def python = providers.environmentVariable('PYTHON').getOrElse('python3')
+def out = layout.buildDirectory.dir('libs')
+
+subprojects {
+    apply plugin: 'java-library'
+    group = 'ic2'
+    version = '2.8.222+26.4.17'
+    java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.architectury.dev/'; content { includeGroup 'dev.architectury' } }
+        maven { url = 'https://maven.blamejared.com/'; content { includeGroup 'mezz.jei' } }
+    }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 25
+    }
+    tasks.withType(Jar).configureEach {
+        reproducibleFileOrder = true
+        preserveFileTimestamps = false
+        duplicatesStrategy = DuplicatesStrategy.FAIL
+    }
+    dependencies {
+        testImplementation 'org.junit.jupiter:junit-jupiter:5.13.4'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.13.4'
+    }
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform()
+        testLogging { events 'failed', 'skipped'; exceptionFormat = 'full' }
+    }
+}
+project(':api') {
+    java { withSourcesJar() }
+    tasks.withType(Jar).configureEach {
+        archiveBaseName = 'ic2-api'
+        destinationDirectory = out
+    }
+}
+project(':common') {
+    dependencies { api project(':api') }
+    tasks.named('test') {
+        inputs.dir(reference)
+        inputs.files(rootProject.fileTree('.work/reference') { include '**/*.tsv' })
+        inputs.files(rootProject.fileTree('tools/legacy') { include '*.tsv' })
+        systemProperty 'ic2.reference', reference.absolutePath
+    }
+    tasks.register('testParity') { group = 'verification'; dependsOn 'test' }
+    def localFixtures = tasks.register('prepareReferenceAssets', Exec) {
+        onlyIf { original != null }
+        inputs.files(rootProject.files('tools/asset_index.py', 'tools/generate_guidef.py',
+                'common/src/main/resources/ic2/legacy-assets.tsv'))
+        if (original) inputs.file(rootProject.file(original))
+        outputs.dir(layout.buildDirectory.dir('private-test-assets'))
+        outputs.doNotCacheIf('Local reference resources must stay private') { true }
+        workingDir rootDir
+        commandLine python, '-B', 'tools/asset_index.py', '--fixtures'
+    }
+    sourceSets {
+        importTool {
+            java { srcDir rootProject.file('tools/assets'); include 'ImportFixtures.java' }
+            compileClasspath += sourceSets.main.output
+            runtimeClasspath += sourceSets.main.output
+        }
+    }
+    def imported = tasks.register('importFixtures', JavaExec) {
+        group = 'verification'
+        onlyIf { original != null }
+        dependsOn 'importToolClasses'
+        classpath = sourceSets.importTool.runtimeClasspath
+        mainClass = 'ic2.port.assets.ImportFixtures'
+        javaLauncher = javaToolchains.launcherFor(java.toolchain)
+        def dest = layout.buildDirectory.dir('import-fixtures')
+        outputs.dir(dest)
+        outputs.doNotCacheIf('Locally converted data') { true }
+        if (original) {
+            def inputJar = rootProject.file(original)
+            inputs.file(inputJar)
+            args inputJar.absolutePath, dest.get().asFile.absolutePath
+        }
+    }
+    def referenceAssets = ['assets/ic2/textures/**', 'assets/ic2/sounds/**', 'assets/ic2/guidef/**']
+    tasks.named('processTestResources') {
+        from('src/main/resources') { include 'assets/ic2/sounds.json' }
+        if (original) {
+            from(localFixtures)
+            from(imported)
+            outputs.doNotCacheIf('Local reference resources must stay private') { true }
+        }
+    }
+    tasks.named('test') {
+        inputs.property('originalAvailable', original != null)
+        if (original) {
+            inputs.file(rootProject.file(original))
+            environment 'IC2_ORIGINAL_JAR', rootProject.file(original).absolutePath
+            outputs.doNotCacheIf('Run the original comparison locally') { true }
+        }
+    }
+    tasks.named('processResources') {
+        exclude referenceAssets
+        filesMatching('assets/ic2/sounds.json') { path = 'ic2/legacy-sounds.json' }
+        def i18n = rootProject.fileTree('tools') { include '*-en_us.json', '*-ru_ru.json' }
+        inputs.files(i18n, rootProject.fileTree('tools/legacy') { include 'creative-*.json' })
+        doLast {
+            ['en_us', 'ru_ru'].each { lang ->
+                def target = new File(destinationDir, "assets/ic2/lang/${lang}.json")
+                def parse = new groovy.json.JsonSlurper()
+                def labels = parse.parse(target)
+                i18n.files.sort().findAll { it.name.endsWith("-${lang}.json") }.each {
+                    labels.putAll(parse.parse(it))
+                }
+                labels.putAll(parse.parse(rootProject.file("tools/legacy/creative-${lang}.json")))
+                target.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(labels)), 'UTF-8')
+            }
+        }
+    }
+}
+
+configure([project(':fabric'), project(':neoforge')]) {
+    sourceSets.main.java.srcDir(rootProject.file('common/src/minecraft/java'))
+    dependencies {
+        implementation project(':common')
+        compileOnly 'mezz.jei:jei-26.4-common-api:32.5.0.15'
+    }
+    tasks.named('jar') {
+        from project(':common').sourceSets.main.output
+        from project(':api').sourceSets.main.output
+        archiveFileName = "ic2-26.4-${project.name}.jar"
+        destinationDirectory = out
+    }
+}
+
+tasks.register('checkJars', Exec) {
+    group = 'verification'
+    dependsOn ':neoforge:jar', ':fabric:jar'
+    if (original) dependsOn ':common:importFixtures'
+    commandLine python, '-B', 'tools/check_jars.py'
+}
+tasks.register('checkCoverage', Exec) {
+    group = 'verification'
+    dependsOn 'checkJars'
+    commandLine python, '-B', 'tools/parity.py', '--reference', reference.absolutePath
+}
+tasks.register('checkPublication', Exec) {
+    group = 'verification'
+    dependsOn 'checkJars', 'sourceZip'
+    commandLine python, '-B', 'tools/check_publication.py'
+}
+tasks.named('check') { dependsOn ':common:testParity', ':api:test', 'checkCoverage', 'checkPublication' }
+tasks.register('sourceZip', Zip) {
+    group = 'build'
+    archiveFileName = 'ic2.1-26.4-sources.zip'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    includeEmptyDirs = false
+    into('ic2.1') {
+        from(rootProject.files('.gitignore', '.gitattributes'))
+        from(rootDir) {
+            include 'api/src/**', 'common/src/**', 'neoforge/src/**', 'fabric/src/**', 'tools/**'
+            include 'gradle/wrapper/*', 'gradlew*', 'build.sh', '*.gradle', '*/**.gradle', 'gradle.properties'
+            include '*.md', 'COVERAGE.tsv', '.github/workflows/verify.yml'
+            exclude '**/src/main/resources/assets/ic2/textures/**', '**/src/main/resources/assets/ic2/guidef/**'
+            exclude '**/src/main/resources/assets/ic2/sounds/**', '**/ic2/import/**', '**/ic2/classic-*.zip'
+            exclude 'tools/**/*.jar', '*/src/**/*.jar', '**/*.zip', '**/*.class', '**/*.pyc', '**/*.log', '**/*.env', '**/*.bak'
+            exclude 'common/src/main/resources/data/ic2/recipe/**'
+            exclude 'common/src/main/resources/ic2/guidef.tsv'
+            exclude 'common/src/main/resources/ic2/machine-recipes.tsv'
+            exclude 'common/src/main/resources/ic2/uu-graph.tsv'
+            exclude 'common/src/main/resources/ic2/uu-scan.tsv'
+            exclude 'common/src/main/resources/ic2/scrapbox.tsv'
+            exclude 'common/src/main/resources/ic2/legacy-assembly.tsv'
+            exclude 'tools/legacy/crafting.tsv'
+            exclude 'tools/legacy/crafting-patterns.tsv'
+            exclude 'tools/legacy/crafting-uu-input.tsv'
+            exclude 'tools/legacy/crafting-uu-rules.tsv'
+            exclude 'tools/legacy/screens.tsv'
+            exclude 'tools/legacy/slot-rules.tsv'
+            exclude 'tools/variant_index.py', 'tools/handheld_generate.py', 'tools/fluids_generate.py'
+            exclude 'tools/*_resources.py', 'tools/creative.py', 'tools/cell_models.py', 'tools/uu.py'
+            exclude { item -> item.path.startsWith('tools/generate_') &&
+                    !(item.name in ['generate_hand_models.py', 'generate_guidef.py']) }
+            exclude '.work/**', '.gradle/**', '**/.gradle/**', '**/.DS_Store', '**/__pycache__/**', '**/build/**'
+        }
+        from(reference) { into 'reference'; include '*.tsv'; exclude 'machine-recipes.tsv' }
+    }
+    filesMatching(['**/gradlew', '**/build.sh']) { permissions { unix('rwxr-xr-x') } }
+}
+tasks.named('assemble') { dependsOn 'sourceZip', ':api:assemble', ':neoforge:jar', ':fabric:jar' }

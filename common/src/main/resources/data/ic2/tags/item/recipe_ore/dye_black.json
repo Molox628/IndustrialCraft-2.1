@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:black_dye",
+    "minecraft:ink_sac",
+    {
+      "id": "#c:dyes/black",
+      "required": false
+    }
+  ]
+}

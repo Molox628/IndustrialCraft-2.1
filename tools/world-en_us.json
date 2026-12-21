@@ -1,0 +1,7 @@
+{
+  "brew.ic2.status": "%s servings · %s wheat · %s hops · stage %s",
+  "item.ic2.booze_mug_beer_brew": "Brew",
+  "item.ic2.booze_mug_beer_beer": "Beer",
+  "item.ic2.booze_mug_beer_ale": "Ale",
+  "item.ic2.booze_mug_rum": "Rum"
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/legacydevices/trading_terminal_leftrightback",
+    "down": "ic2:block/legacydevices/trading_terminal_bottom",
+    "up": "ic2:block/legacydevices/trading_terminal_top",
+    "north": "ic2:block/legacydevices/trading_terminal_front",
+    "east": "ic2:block/legacydevices/trading_terminal_leftrightback",
+    "south": "ic2:block/legacydevices/trading_terminal_leftrightback",
+    "west": "ic2:block/legacydevices/trading_terminal_leftrightback"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

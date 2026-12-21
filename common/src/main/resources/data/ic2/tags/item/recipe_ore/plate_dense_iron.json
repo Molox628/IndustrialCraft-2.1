@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:dense_iron_plate",
+    {
+      "id": "#c:plates/dense_iron",
+      "required": false
+    }
+  ]
+}

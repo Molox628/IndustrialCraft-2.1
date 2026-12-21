@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/creative_generator_side",
+    "south": "ic2:block/creative_generator_side",
+    "east": "ic2:block/creative_generator_side",
+    "west": "ic2:block/creative_generator_side",
+    "up": "ic2:block/creative_generator_top",
+    "down": "ic2:block/creative_generator_bottom",
+    "particle": "ic2:block/creative_generator_side"
+  }
+}

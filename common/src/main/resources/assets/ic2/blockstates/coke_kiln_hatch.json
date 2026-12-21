@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 0,
+      "uvlock": true
+    },
+    "facing=east,lit=false": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=south,lit=false": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=west,lit=false": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=down,lit=false": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "x": 90,
+      "uvlock": true
+    },
+    "facing=up,lit=false": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "x": 270,
+      "uvlock": true
+    },
+    "facing=north,lit=true": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 0,
+      "uvlock": true
+    },
+    "facing=east,lit=true": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=south,lit=true": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=west,lit=true": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=down,lit=true": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "x": 90,
+      "uvlock": true
+    },
+    "facing=up,lit=true": {
+      "model": "ic2:block/coke_kiln_hatch",
+      "x": 270,
+      "uvlock": true
+    }
+  }
+}

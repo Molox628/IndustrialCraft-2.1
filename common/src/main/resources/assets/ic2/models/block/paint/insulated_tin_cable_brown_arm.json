@@ -1,0 +1,7 @@
+{
+  "parent": "ic2:block/insulated_tin_cable_arm",
+  "textures": {
+    "wire": "ic2:block/energy/tin_cable_1_brown",
+    "particle": "ic2:block/energy/tin_cable_1_brown"
+  }
+}

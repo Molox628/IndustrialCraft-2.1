@@ -1,0 +1,66 @@
+Generators/GeneratorLoop.ogg	generators/generator_loop
+Generators/GeothermalLoop.ogg	generators/geothermal_loop
+Generators/MassFabricator/MassFabLoop.ogg	generators/mass_fabricator/mass_fab_loop
+Generators/MassFabricator/MassFabScrapSolo.ogg	generators/mass_fabricator/mass_fab_scrap_solo
+Generators/NuclearReactor/GeigerHighEU.ogg	generators/nuclear_reactor/geiger_high_eu
+Generators/NuclearReactor/GeigerLowEU.ogg	generators/nuclear_reactor/geiger_low_eu
+Generators/NuclearReactor/GeigerMedEU.ogg	generators/nuclear_reactor/geiger_med_eu
+Generators/NuclearReactor/NuclearReactorLoop.ogg	generators/nuclear_reactor/nuclear_reactor_loop
+Generators/WatermillLoop.ogg	generators/watermill_loop
+Generators/WindGenLoop.ogg	generators/wind_gen_loop
+Machines/CannerOp.ogg	machines/canner_op
+Machines/CannerReverseOp.ogg	machines/canner_reverse_op
+Machines/CompressorOp.ogg	machines/compressor_op
+Machines/Electro Furnace/ElectroFurnaceLoop.ogg	machines/electro_furnace/electro_furnace_loop
+Machines/Electro Furnace/ElectroFurnaceStart.ogg	machines/electro_furnace/electro_furnace_start
+Machines/Electro Furnace/ElectroFurnaceStop.ogg	machines/electro_furnace/electro_furnace_stop
+Machines/ElectrolyzerLoop.ogg	machines/electrolyzer_loop
+Machines/ExtractorOp.ogg	machines/extractor_op
+Machines/ForcefieldLoop.ogg	machines/forcefield_loop
+Machines/Induction Furnace/InductionLoop.ogg	machines/induction_furnace/induction_loop
+Machines/Induction Furnace/InductionStart.ogg	machines/induction_furnace/induction_start
+Machines/Induction Furnace/InductionStop.ogg	machines/induction_furnace/induction_stop
+Machines/InterruptOne.ogg	machines/interrupt_one
+Machines/IronFurnaceOp.ogg	machines/iron_furnace_op
+Machines/MaceratorOp.ogg	machines/macerator_op
+Machines/MachineOverload.ogg	machines/machine_overload
+Machines/MagnetizerLoop.ogg	machines/magnetizer_loop
+Machines/MinerOp.ogg	machines/miner_op
+Machines/PumpOp.ogg	machines/pump_op
+Machines/RecyclerOp.ogg	machines/recycler_op
+Machines/Teleporter/TeleChargedLoop.ogg	machines/teleporter/tele_charged_loop
+Machines/Teleporter/TeleUse.ogg	machines/teleporter/tele_use
+Machines/o-mat.ogg	machines/o-mat
+Terraformers/TerraformerGenericloop.ogg	terraformers/terraformer_genericloop
+Tools/BatteryUse.ogg	tools/battery_use
+Tools/Chainsaw/ChainsawIdle.ogg	tools/chainsaw/chainsaw_idle
+Tools/Chainsaw/ChainsawStop.ogg	tools/chainsaw/chainsaw_stop
+Tools/Chainsaw/ChainsawUseOne.ogg	tools/chainsaw/chainsaw_use_one
+Tools/Chainsaw/ChainsawUseTwo.ogg	tools/chainsaw/chainsaw_use_two
+Tools/Crowbar.ogg	tools/crowbar
+Tools/Drill/DrillHard.ogg	tools/drill/drill_hard
+Tools/Drill/DrillSoft.ogg	tools/drill/drill_soft
+Tools/Drill/DrillUseLoop.ogg	tools/drill/drill_use_loop
+Tools/InsulationCutters.ogg	tools/insulation_cutters
+Tools/Jetpack/JetpackFire.ogg	tools/jetpack/jetpack_fire
+Tools/Jetpack/JetpackLoop.ogg	tools/jetpack/jetpack_loop
+Tools/MiningLaser/MiningLaser.ogg	tools/mining_laser/mining_laser
+Tools/MiningLaser/MiningLaserExplosive.ogg	tools/mining_laser/mining_laser_explosive
+Tools/MiningLaser/MiningLaserLongRange.ogg	tools/mining_laser/mining_laser_long_range
+Tools/MiningLaser/MiningLaserLowFocus.ogg	tools/mining_laser/mining_laser_low_focus
+Tools/MiningLaser/MiningLaserScatter.ogg	tools/mining_laser/mining_laser_scatter
+Tools/Nanosabre/NanosabreIdle.ogg	tools/nanosabre/nanosabre_idle
+Tools/Nanosabre/NanosabrePowerup.ogg	tools/nanosabre/nanosabre_powerup
+Tools/Nanosabre/NanosabreSwing1.ogg	tools/nanosabre/nanosabre_swing1
+Tools/Nanosabre/NanosabreSwing2.ogg	tools/nanosabre/nanosabre_swing2
+Tools/Nanosabre/NanosabreSwing3.ogg	tools/nanosabre/nanosabre_swing3
+Tools/NukeExplosion.ogg	tools/nuke_explosion
+Tools/ODScanner.ogg	tools/odscanner
+Tools/Painter.ogg	tools/painter
+Tools/QuantumSuit/HelmetLoop.ogg	tools/quantum_suit/helmet_loop
+Tools/QuantumSuit/QuantumsuitBoots.ogg	tools/quantum_suit/quantumsuit_boots
+Tools/RubberTrampoline.ogg	tools/rubber_trampoline
+Tools/Treetap.ogg	treetap
+Tools/dynamiteomote.ogg	tools/dynamiteomote
+Tools/eat.ogg	tools/eat
+Tools/wrench.ogg	tools/wrench

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/teleporter_top_active",
+    "down": "ic2:block/teleporter_bottom",
+    "north": "ic2:block/teleporter_sides_active",
+    "south": "ic2:block/teleporter_sides_active",
+    "east": "ic2:block/teleporter_sides_active",
+    "west": "ic2:block/teleporter_sides_active",
+    "particle": "ic2:block/teleporter_sides_active"
+  }
+}

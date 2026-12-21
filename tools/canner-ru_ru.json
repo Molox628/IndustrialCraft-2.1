@@ -1,0 +1,11 @@
+{
+  "gui.ic2.canner.busy": "Дождитесь окончания цикла",
+  "gui.ic2.canner.input": "Входной бак",
+  "gui.ic2.canner.output": "Выходной бак",
+  "gui.ic2.canner.unknown": "Другая жидкость",
+  "gui.ic2.canner.container": "Ёмкость",
+  "gui.ic2.canner.additive": "Добавка",
+  "gui.ic2.canner.cycle": "ЛКМ — следующий режим, ПКМ — предыдущий",
+  "gui.ic2.canner.inactive": "В этом режиме сырьё не требуется",
+  "gui.ic2.canner.fluid.milk": "Молоко"
+}

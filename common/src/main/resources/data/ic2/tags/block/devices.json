@@ -1,0 +1,23 @@
+{
+  "values": [
+    "ic2:chargepad_batbox",
+    "ic2:chargepad_cesu",
+    "ic2:chargepad_mfe",
+    "ic2:chargepad_mfsu",
+    "ic2:electrolyzer",
+    "ic2:tesla_coil",
+    "ic2:magnetizer",
+    "ic2:personal_chest",
+    "ic2:industrial_workbench",
+    "ic2:trade_o_mat",
+    "ic2:energy_o_mat",
+    "ic2:coke_kiln",
+    "ic2:coke_kiln_grate",
+    "ic2:coke_kiln_hatch",
+    "ic2:chunk_loader",
+    "ic2:nuke",
+    "ic2:itnt",
+    "ic2:iron_fence",
+    "ic2:refractory_bricks"
+  ]
+}

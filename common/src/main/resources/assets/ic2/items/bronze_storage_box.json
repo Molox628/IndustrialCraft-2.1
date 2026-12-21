@@ -1,0 +1,39 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/storage_box",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16754944
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 16747520
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 16416000
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "ic2:block/bronze_storage_box",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": 16744448
+        }
+      ]
+    }
+  }
+}

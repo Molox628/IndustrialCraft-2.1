@@ -1,0 +1,39 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/storage_box",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 16777215
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 14342874
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 12895428
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "ic2:block/iron_storage_box",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": 13158600
+        }
+      ]
+    }
+  }
+}

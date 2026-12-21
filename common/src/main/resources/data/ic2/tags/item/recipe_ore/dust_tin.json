@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:tin_dust",
+    {
+      "id": "#c:dusts/tin",
+      "required": false
+    }
+  ]
+}

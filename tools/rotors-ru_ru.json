@@ -1,0 +1,9 @@
+{
+  "rotor.ic2.missing": "Установите ротор",
+  "rotor.ic2.blocked": "Недостаточно места для ротора",
+  "rotor.ic2.biome": "Требуется река или океан",
+  "rotor.ic2.strong": "Сильный ветер ускоряет износ",
+  "rotor.ic2.overlap": "Роторы пересекаются",
+  "rotor.ic2.river": "Река",
+  "rotor.ic2.ocean": "Океан"
+}

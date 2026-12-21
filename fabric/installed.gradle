@@ -1,0 +1,21 @@
+def deps = rootProject.file('.work/deps')
+// CreativeModeTab.Output is public on Fabric via the official access widener.
+def loomMinecraft = fileTree(rootProject.file('.gradle/loom-cache/minecraftMaven/net/minecraft')) {
+    include 'minecraft-merged-*/26.4/minecraft-merged-*-26.4.jar'
+}.files.max { it.lastModified() }
+dependencies {
+    compileOnly files(loomMinecraft ?: new File(deps, 'minecraft-loom-26.4.jar'), new File(deps, 'architectury-fabric-23.2.3.jar'))
+    compileOnly fileTree(new File(deps, 'vanilla')) { include '*.jar'; exclude 'server-*.jar' }
+    compileOnly fileTree(new File(deps, 'loader')) { include '*.jar' }
+}
+
+// Loom exposes interfaces injected into game classes by the nested Fabric modules.
+def fabricModules = tasks.register('extractFabricApiModules', Sync) {
+    from(zipTree(new File(deps, 'fabric-api-0.169.4+26.4.jar'))) {
+        include 'META-INF/jars/*.jar'
+    }
+    into(layout.buildDirectory.dir('installed-api'))
+}
+dependencies {
+    compileOnly files(fabricModules).asFileTree.matching { include '**/*.jar' }
+}

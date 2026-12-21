@@ -1,0 +1,7 @@
+{
+  "parent": "ic2:block/double_insulated_iron_cable",
+  "textures": {
+    "wire": "ic2:block/energy/iron_cable_2_white",
+    "particle": "ic2:block/energy/iron_cable_2_white"
+  }
+}

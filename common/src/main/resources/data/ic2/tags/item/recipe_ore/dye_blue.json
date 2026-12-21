@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:blue_dye",
+    "minecraft:lapis_lazuli",
+    {
+      "id": "#c:dyes/blue",
+      "required": false
+    }
+  ]
+}

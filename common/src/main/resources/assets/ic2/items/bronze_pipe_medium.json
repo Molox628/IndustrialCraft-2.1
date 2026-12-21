@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/bronze_pipe_medium",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 15100694
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 12408850
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 11227153
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "ic2:item/bronze_pipe_medium",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": 11424017
+        },
+        {
+          "type": "minecraft:constant",
+          "value": 11424017
+        },
+        {
+          "type": "minecraft:constant",
+          "value": 11424017
+        }
+      ]
+    }
+  }
+}

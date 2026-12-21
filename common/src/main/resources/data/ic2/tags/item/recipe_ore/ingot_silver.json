@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:silver_ingot",
+    {
+      "id": "#c:ingots/silver",
+      "required": false
+    }
+  ]
+}

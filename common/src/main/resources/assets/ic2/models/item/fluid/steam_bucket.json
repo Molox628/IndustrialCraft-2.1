@@ -1,0 +1,6 @@
+{
+  "parent": "ic2:item/fluid/bucket_surface",
+  "textures": {
+    "fluid": "ic2:block/fluid/steam_still"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/kinetic_generator_front",
+    "south": "ic2:block/kinetic_generator_back_active",
+    "east": "ic2:block/kinetic_generator_leftright",
+    "west": "ic2:block/kinetic_generator_leftright",
+    "up": "ic2:block/kinetic_generator_top",
+    "down": "ic2:block/kinetic_generator_bottom",
+    "particle": "ic2:block/kinetic_generator_front"
+  }
+}

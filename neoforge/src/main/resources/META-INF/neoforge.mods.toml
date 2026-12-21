@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ic2"
+version="2.8.222+26.4.17"
+displayName="ic2.1"
+description="Unofficial industrial technology port for Minecraft 26.4. Imports recipes, layouts and resources from a local IC2 2.8.222 JAR."
+
+[[dependencies.ic2]]
+modId="minecraft"
+type="required"
+versionRange="[26.4]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ic2]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.34-beta,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ic2]]
+modId="architectury"
+type="required"
+versionRange="[23.2.3,23.3)"
+ordering="AFTER"
+side="BOTH"
+
+[[mixins]]
+config="ic2.mixins.json"
+
+[[mixins]]
+config="ic2.fluids.mixins.json"
+
+[[mixins]]
+config="ic2.crops.mixins.json"

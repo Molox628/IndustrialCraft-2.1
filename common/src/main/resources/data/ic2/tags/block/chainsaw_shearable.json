@@ -1,0 +1,26 @@
+{
+  "values": [
+    "#minecraft:leaves",
+    "minecraft:bush",
+    "minecraft:cobweb",
+    "minecraft:dead_bush",
+    "minecraft:fern",
+    "minecraft:glow_lichen",
+    "minecraft:hanging_roots",
+    "minecraft:large_fern",
+    "minecraft:nether_sprouts",
+    "minecraft:pale_hanging_moss",
+    "minecraft:seagrass",
+    "minecraft:short_dry_grass",
+    "minecraft:short_grass",
+    "minecraft:small_dripleaf",
+    "minecraft:tall_dry_grass",
+    "minecraft:tall_grass",
+    "minecraft:tall_seagrass",
+    "minecraft:twisting_vines",
+    "minecraft:twisting_vines_plant",
+    "minecraft:vine",
+    "minecraft:weeping_vines",
+    "minecraft:weeping_vines_plant"
+  ]
+}

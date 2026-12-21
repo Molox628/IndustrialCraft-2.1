@@ -1,0 +1,10 @@
+{
+  "gui.ic2.canner.busy": "Wait for this cycle to finish",
+  "gui.ic2.canner.input": "Input tank",
+  "gui.ic2.canner.output": "Output tank",
+  "gui.ic2.canner.unknown": "Other fluid",
+  "gui.ic2.canner.container": "Container",
+  "gui.ic2.canner.additive": "Additive",
+  "gui.ic2.canner.cycle": "Left click for next mode, right click for previous",
+  "gui.ic2.canner.inactive": "No ingredient needed in this mode"
+}

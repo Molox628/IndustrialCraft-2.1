@@ -1,0 +1,17 @@
+{
+  "values": [
+    "ic2:solar_generator",
+    "ic2:water_generator",
+    "ic2:wind_generator",
+    "ic2:geo_generator",
+    "ic2:rt_generator",
+    "ic2:rt_heat_generator",
+    "ic2:solid_heat_generator",
+    "ic2:stirling_generator",
+    "ic2:kinetic_generator",
+    "ic2:electric_kinetic_generator",
+    "ic2:stirling_kinetic_generator",
+    "ic2:manual_kinetic_generator",
+    "ic2:creative_generator"
+  ]
+}

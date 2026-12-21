@@ -1,0 +1,20 @@
+{
+  "item.ic2.crop_seed_bag": "Seed Bag",
+  "crop.ic2.hint": "Use to analyze seeds or inspect a growing crop",
+  "crop.ic2.discovered": "Discovered by",
+  "crop.ic2.growth": "Growth",
+  "crop.ic2.gain": "Gain",
+  "crop.ic2.resistance": "Resis.",
+  "crop.ic2.reading.name": "%s (by %s)",
+  "crop.ic2.reading.size": "Crop size %s/%s",
+  "crop.ic2.reading.nutrients": "Nutrient storage %s/100",
+  "crop.ic2.reading.water": "Water storage %s/200",
+  "crop.ic2.reading.weed_ex": "Weed-EX storage %s/100",
+  "crop.ic2.reading.points": "Growth points %s/%s",
+  "crop.ic2.energy": "%s EU required",
+  "crop.ic2.stats": "Growth %s · gain %s · resistance %s",
+  "crop.ic2.terrain": "Humidity %s · nutrients %s · air %s",
+  "crop.ic2.tier": "Tier %s",
+  "crop.ic2.scan": "Scanned %s/4",
+  "crop.ic2.tanks": "Water %s mB · Weed-EX %s mB"
+}

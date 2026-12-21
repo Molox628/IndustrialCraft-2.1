@@ -1,0 +1,6 @@
+{
+  "gui.ic2.trading_terminal.settings": "Settings · Left + / Right −",
+  "gui.ic2.trading_terminal.trader": "Trader %s",
+  "tooltip.ic2.legacy.replacement": "You probably want the %s",
+  "tooltip.ic2.legacy.pattern": "Left 3×3 grid · Sneak and use to lock or release the pattern"
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/steam/tank_side",
+    "down": "ic2:block/steam/tank_bottom",
+    "up": "ic2:block/steam/tank_top",
+    "north": "ic2:block/steam/tank_side",
+    "east": "ic2:block/steam/tank_side",
+    "south": "ic2:block/steam/tank_side",
+    "west": "ic2:block/steam/tank_side"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

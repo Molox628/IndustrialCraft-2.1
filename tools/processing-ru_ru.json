@@ -1,0 +1,9 @@
+{
+  "gui.ic2.slot.drainInput": "Ёмкость для опорожнения",
+  "gui.ic2.slot.fillInput": "Ёмкость для наполнения",
+  "gui.ic2.slot.recovery": "Заберите сохранённое улучшение",
+  "gui.ic2.processing.hardness": "Твёрдость диска %s / %s",
+  "gui.ic2.processing.hardness_free": "Твёрдость диска %s",
+  "gui.ic2.processing.missing_blade": "Установите режущий диск",
+  "gui.ic2.processing.heat_target": "Рабочая температура %s HU"
+}

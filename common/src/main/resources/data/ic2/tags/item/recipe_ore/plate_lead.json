@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:lead_plate",
+    {
+      "id": "#c:plates/lead",
+      "required": false
+    }
+  ]
+}

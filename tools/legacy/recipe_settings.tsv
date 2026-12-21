@@ -1,0 +1,11 @@
+pattern	ic2Crafting	uuPrice
+ic2:crafting@38	0	Infinity
+ic2:te@3	2	Infinity
+ic2:te@47	0	Infinity
+ic2:misc_resource@5	0	Infinity
+minecraft:bucket@0	0	4330835.025
+minecraft:iron_ingot@0	2	74.63641798863821
+minecraft:tnt@0	0	603597.1111111111
+minecraft:ender_chest@0	0	Infinity
+minecraft:stone@0	0	15.0
+minecraft:diamond@0	1	2879.305260533533

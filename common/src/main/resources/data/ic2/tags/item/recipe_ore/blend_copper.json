@@ -1,0 +1,11 @@
+{
+  "values": [
+    "ic2:copper_dust",
+    "ic2:crushed_copper",
+    "ic2:purified_copper",
+    {
+      "id": "#c:dusts/copper",
+      "required": false
+    }
+  ]
+}

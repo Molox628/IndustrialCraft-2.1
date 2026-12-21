@@ -1,0 +1,48 @@
+{
+  "variants": {
+    "axis=y,resin=0": {
+      "model": "ic2:block/rubber_wood"
+    },
+    "axis=z,resin=0": {
+      "model": "ic2:block/rubber_wood",
+      "x": 90
+    },
+    "axis=x,resin=0": {
+      "model": "ic2:block/rubber_wood",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,resin=1": {
+      "model": "ic2:block/rubber_wood_dry",
+      "y": 0
+    },
+    "facing=east,resin=1": {
+      "model": "ic2:block/rubber_wood_dry",
+      "y": 90
+    },
+    "facing=south,resin=1": {
+      "model": "ic2:block/rubber_wood_dry",
+      "y": 180
+    },
+    "facing=west,resin=1": {
+      "model": "ic2:block/rubber_wood_dry",
+      "y": 270
+    },
+    "facing=north,resin=2": {
+      "model": "ic2:block/rubber_wood_wet",
+      "y": 0
+    },
+    "facing=east,resin=2": {
+      "model": "ic2:block/rubber_wood_wet",
+      "y": 90
+    },
+    "facing=south,resin=2": {
+      "model": "ic2:block/rubber_wood_wet",
+      "y": 180
+    },
+    "facing=west,resin=2": {
+      "model": "ic2:block/rubber_wood_wet",
+      "y": 270
+    }
+  }
+}

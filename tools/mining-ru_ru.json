@@ -1,0 +1,14 @@
+{
+  "ic2.miner.filter.0": "Исключить по списку",
+  "ic2.miner.filter.1": "Только по списку",
+  "ic2.miner.filter.2": "Исключить по списку · Шёлковое касание",
+  "ic2.miner.filter.3": "Только по списку · Шёлковое касание",
+  "gui.ic2.mining.slot.pipe": "Буровые трубы или блоки для засыпки",
+  "gui.ic2.mining.slot.scanner": "Сканер КР или ЦР",
+  "gui.ic2.mining.slot.buffer": "Добытые ресурсы",
+  "gui.ic2.mining.slot.filter": "Фильтр добычи",
+  "gui.ic2.mining.slot.input": "Пустое ведро или капсула",
+  "gui.ic2.mining.slot.output": "Заполненная ёмкость",
+  "gui.ic2.mining.slot.discharge": "Разрядка",
+  "gui.ic2.mining.slot.upgrade": "Улучшение"
+}

@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "end": "ic2:block/pipe_large",
+    "wall": "ic2:block/pipe_side",
+    "particle": "ic2:block/pipe_large"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        3,
+        3
+      ],
+      "to": [
+        16,
+        13,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wall",
+          "tintindex": 1
+        },
+        "east": {
+          "texture": "#end",
+          "tintindex": 2,
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#wall",
+          "tintindex": 1
+        },
+        "west": {
+          "texture": "#end",
+          "tintindex": 2,
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#wall",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#wall",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

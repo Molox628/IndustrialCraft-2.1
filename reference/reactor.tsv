@@ -1,0 +1,12 @@
+case	period	EU/t	hullHeat	components...
+single	20	5	4	uranium_fuel_rod=1
+dual	20	20	24	dual_uranium_fuel_rod=1
+quad	20	60	96	quad_uranium_fuel_rod=1
+adjacent	20	20	24	uranium_fuel_rod=1	uranium_fuel_rod=1
+vent	20	5	0	uranium_fuel_rod=1	heat_vent=0
+cell	20	5	0	uranium_fuel_rod=1	heat_storage=4
+spread	20	5	0	heat_storage=2	uranium_fuel_rod=1	heat_storage=2
+exchanger	20	5	1	uranium_fuel_rod=1	heat_exchanger=3
+exchangerAndCell	20	5	1	uranium_fuel_rod=1	heat_exchanger=2	heat_storage=1
+componentVent	20	5	0	uranium_fuel_rod=1	heat_storage=0	component_heat_vent=0
+hullVent	20	5	0	uranium_fuel_rod=1	component_heat_vent=0	reactor_heat_vent=0

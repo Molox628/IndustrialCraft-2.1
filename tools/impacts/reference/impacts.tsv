@@ -1,0 +1,2113 @@
+target	armor	effect	tool	charge	active	baseDamage	hpBefore	hpAfter	chargeAfter	activeAfter	boots	leggings	chestplate	helmet	error
+cow	none	none	empty	-1	false	1.0	200.0	199.0	-1	false	-1	-1	-1	-1	
+cow	none	none	drill	1000	false	5.0	200.0	195.0	1000	false	-1	-1	-1	-1	
+cow	none	none	diamond_drill	1000	false	6.0	200.0	194.0	1000	false	-1	-1	-1	-1	
+cow	none	none	chainsaw	0	false	1.0	200.0	199.0	0	false	-1	-1	-1	-1	
+cow	none	none	chainsaw	99	false	1.0	200.0	199.0	99	false	-1	-1	-1	-1	
+cow	none	none	chainsaw	100	false	10.0	200.0	190.0	0	false	-1	-1	-1	-1	
+cow	none	none	chainsaw	101	false	10.0	200.0	190.0	1	false	-1	-1	-1	-1	
+cow	none	none	chainsaw	10000	false	10.0	200.0	190.0	9900	false	-1	-1	-1	-1	
+cow	none	none	nano_saber	1000	false	5.0	200.0	195.0	1000	false	-1	-1	-1	-1	
+cow	none	none	nano_saber	0	true	5.0	200.0	195.0	0	false	-1	-1	-1	-1	
+cow	none	none	nano_saber	399	true	5.0	200.0	195.0	399	false	-1	-1	-1	-1	
+cow	none	none	nano_saber	400	true	21.0	200.0	179.0	0	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	401	true	21.0	200.0	179.0	1	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	2399	true	21.0	200.0	179.0	1999	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	2400	true	21.0	200.0	179.0	2000	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	4399	true	21.0	200.0	179.0	3999	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	4400	true	21.0	200.0	179.0	4000	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	6399	true	21.0	200.0	179.0	5999	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	6400	true	21.0	200.0	179.0	6000	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	8399	true	21.0	200.0	179.0	7999	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	8400	true	21.0	200.0	179.0	8000	true	-1	-1	-1	-1	
+cow	none	none	nano_saber	160000	true	21.0	200.0	179.0	159600	true	-1	-1	-1	-1	
+cow	none	strength	empty	-1	false	4.0	200.0	196.0	-1	false	-1	-1	-1	-1	
+cow	none	strength	drill	1000	false	8.0	200.0	192.0	1000	false	-1	-1	-1	-1	
+cow	none	strength	diamond_drill	1000	false	9.0	200.0	191.0	1000	false	-1	-1	-1	-1	
+cow	none	strength	chainsaw	0	false	4.0	200.0	196.0	0	false	-1	-1	-1	-1	
+cow	none	strength	chainsaw	99	false	4.0	200.0	196.0	99	false	-1	-1	-1	-1	
+cow	none	strength	chainsaw	100	false	13.0	200.0	187.0	0	false	-1	-1	-1	-1	
+cow	none	strength	chainsaw	101	false	13.0	200.0	187.0	1	false	-1	-1	-1	-1	
+cow	none	strength	chainsaw	10000	false	13.0	200.0	187.0	9900	false	-1	-1	-1	-1	
+cow	none	strength	nano_saber	1000	false	8.0	200.0	192.0	1000	false	-1	-1	-1	-1	
+cow	none	strength	nano_saber	0	true	8.0	200.0	192.0	0	false	-1	-1	-1	-1	
+cow	none	strength	nano_saber	399	true	8.0	200.0	192.0	399	false	-1	-1	-1	-1	
+cow	none	strength	nano_saber	400	true	24.0	200.0	176.0	0	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	401	true	24.0	200.0	176.0	1	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	2399	true	24.0	200.0	176.0	1999	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	2400	true	24.0	200.0	176.0	2000	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	4399	true	24.0	200.0	176.0	3999	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	4400	true	24.0	200.0	176.0	4000	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	6399	true	24.0	200.0	176.0	5999	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	6400	true	24.0	200.0	176.0	6000	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	8399	true	24.0	200.0	176.0	7999	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	8400	true	24.0	200.0	176.0	8000	true	-1	-1	-1	-1	
+cow	none	strength	nano_saber	160000	true	24.0	200.0	176.0	159600	true	-1	-1	-1	-1	
+cow	none	resistance	empty	-1	false	1.0	200.0	199.2	-1	false	-1	-1	-1	-1	
+cow	none	resistance	drill	1000	false	5.0	200.0	196.0	1000	false	-1	-1	-1	-1	
+cow	none	resistance	diamond_drill	1000	false	6.0	200.0	195.2	1000	false	-1	-1	-1	-1	
+cow	none	resistance	chainsaw	0	false	1.0	200.0	199.2	0	false	-1	-1	-1	-1	
+cow	none	resistance	chainsaw	99	false	1.0	200.0	199.2	99	false	-1	-1	-1	-1	
+cow	none	resistance	chainsaw	100	false	10.0	200.0	192.0	0	false	-1	-1	-1	-1	
+cow	none	resistance	chainsaw	101	false	10.0	200.0	192.0	1	false	-1	-1	-1	-1	
+cow	none	resistance	chainsaw	10000	false	10.0	200.0	192.0	9900	false	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	1000	false	5.0	200.0	196.0	1000	false	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	0	true	5.0	200.0	196.0	0	false	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	399	true	5.0	200.0	196.0	399	false	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	400	true	21.0	200.0	183.2	0	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	401	true	21.0	200.0	183.2	1	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	2399	true	21.0	200.0	183.2	1999	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	2400	true	21.0	200.0	183.2	2000	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	4399	true	21.0	200.0	183.2	3999	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	4400	true	21.0	200.0	183.2	4000	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	6399	true	21.0	200.0	183.2	5999	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	6400	true	21.0	200.0	183.2	6000	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	8399	true	21.0	200.0	183.2	7999	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	8400	true	21.0	200.0	183.2	8000	true	-1	-1	-1	-1	
+cow	none	resistance	nano_saber	160000	true	21.0	200.0	183.2	159600	true	-1	-1	-1	-1	
+cow	iron	none	empty	-1	false	1.0	200.0	199.58	-1	false	0	0	0	0	
+cow	iron	none	drill	1000	false	5.0	200.0	197.5	1000	false	0	0	0	0	
+cow	iron	none	diamond_drill	1000	false	6.0	200.0	196.88	1000	false	0	0	0	0	
+cow	iron	none	chainsaw	0	false	1.0	200.0	199.58	0	false	0	0	0	0	
+cow	iron	none	chainsaw	99	false	1.0	200.0	199.58	99	false	0	0	0	0	
+cow	iron	none	chainsaw	100	false	10.0	200.0	194.0	0	false	0	0	0	0	
+cow	iron	none	chainsaw	101	false	10.0	200.0	194.0	1	false	0	0	0	0	
+cow	iron	none	chainsaw	10000	false	10.0	200.0	194.0	9900	false	0	0	0	0	
+cow	iron	none	nano_saber	1000	false	5.0	200.0	197.5	1000	false	0	0	0	0	
+cow	iron	none	nano_saber	0	true	5.0	200.0	197.5	0	false	0	0	0	0	
+cow	iron	none	nano_saber	399	true	5.0	200.0	197.5	399	false	0	0	0	0	
+cow	iron	none	nano_saber	400	true	21.0	200.0	182.78	0	true	0	0	0	0	
+cow	iron	none	nano_saber	401	true	21.0	200.0	182.78	1	true	0	0	0	0	
+cow	iron	none	nano_saber	2399	true	21.0	200.0	182.78	1999	true	0	0	0	0	
+cow	iron	none	nano_saber	2400	true	21.0	200.0	182.78	2000	true	0	0	0	0	
+cow	iron	none	nano_saber	4399	true	21.0	200.0	182.78	3999	true	0	0	0	0	
+cow	iron	none	nano_saber	4400	true	21.0	200.0	182.78	4000	true	0	0	0	0	
+cow	iron	none	nano_saber	6399	true	21.0	200.0	182.78	5999	true	0	0	0	0	
+cow	iron	none	nano_saber	6400	true	21.0	200.0	182.78	6000	true	0	0	0	0	
+cow	iron	none	nano_saber	8399	true	21.0	200.0	182.78	7999	true	0	0	0	0	
+cow	iron	none	nano_saber	8400	true	21.0	200.0	182.78	8000	true	0	0	0	0	
+cow	iron	none	nano_saber	160000	true	21.0	200.0	182.78	159600	true	0	0	0	0	
+cow	iron	strength	empty	-1	false	4.0	200.0	198.08	-1	false	0	0	0	0	
+cow	iron	strength	drill	1000	false	8.0	200.0	195.52	1000	false	0	0	0	0	
+cow	iron	strength	diamond_drill	1000	false	9.0	200.0	194.78	1000	false	0	0	0	0	
+cow	iron	strength	chainsaw	0	false	4.0	200.0	198.08	0	false	0	0	0	0	
+cow	iron	strength	chainsaw	99	false	4.0	200.0	198.08	99	false	0	0	0	0	
+cow	iron	strength	chainsaw	100	false	13.0	200.0	191.42	0	false	0	0	0	0	
+cow	iron	strength	chainsaw	101	false	13.0	200.0	191.42	1	false	0	0	0	0	
+cow	iron	strength	chainsaw	10000	false	13.0	200.0	191.42	9900	false	0	0	0	0	
+cow	iron	strength	nano_saber	1000	false	8.0	200.0	195.52	1000	false	0	0	0	0	
+cow	iron	strength	nano_saber	0	true	8.0	200.0	195.52	0	false	0	0	0	0	
+cow	iron	strength	nano_saber	399	true	8.0	200.0	195.52	399	false	0	0	0	0	
+cow	iron	strength	nano_saber	400	true	24.0	200.0	178.88	0	true	0	0	0	0	
+cow	iron	strength	nano_saber	401	true	24.0	200.0	178.88	1	true	0	0	0	0	
+cow	iron	strength	nano_saber	2399	true	24.0	200.0	178.88	1999	true	0	0	0	0	
+cow	iron	strength	nano_saber	2400	true	24.0	200.0	178.88	2000	true	0	0	0	0	
+cow	iron	strength	nano_saber	4399	true	24.0	200.0	178.88	3999	true	0	0	0	0	
+cow	iron	strength	nano_saber	4400	true	24.0	200.0	178.88	4000	true	0	0	0	0	
+cow	iron	strength	nano_saber	6399	true	24.0	200.0	178.88	5999	true	0	0	0	0	
+cow	iron	strength	nano_saber	6400	true	24.0	200.0	178.88	6000	true	0	0	0	0	
+cow	iron	strength	nano_saber	8399	true	24.0	200.0	178.88	7999	true	0	0	0	0	
+cow	iron	strength	nano_saber	8400	true	24.0	200.0	178.88	8000	true	0	0	0	0	
+cow	iron	strength	nano_saber	160000	true	24.0	200.0	178.88	159600	true	0	0	0	0	
+cow	iron	resistance	empty	-1	false	1.0	200.0	199.664	-1	false	0	0	0	0	
+cow	iron	resistance	drill	1000	false	5.0	200.0	198.0	1000	false	0	0	0	0	
+cow	iron	resistance	diamond_drill	1000	false	6.0	200.0	197.504	1000	false	0	0	0	0	
+cow	iron	resistance	chainsaw	0	false	1.0	200.0	199.664	0	false	0	0	0	0	
+cow	iron	resistance	chainsaw	99	false	1.0	200.0	199.664	99	false	0	0	0	0	
+cow	iron	resistance	chainsaw	100	false	10.0	200.0	195.2	0	false	0	0	0	0	
+cow	iron	resistance	chainsaw	101	false	10.0	200.0	195.2	1	false	0	0	0	0	
+cow	iron	resistance	chainsaw	10000	false	10.0	200.0	195.2	9900	false	0	0	0	0	
+cow	iron	resistance	nano_saber	1000	false	5.0	200.0	198.0	1000	false	0	0	0	0	
+cow	iron	resistance	nano_saber	0	true	5.0	200.0	198.0	0	false	0	0	0	0	
+cow	iron	resistance	nano_saber	399	true	5.0	200.0	198.0	399	false	0	0	0	0	
+cow	iron	resistance	nano_saber	400	true	21.0	200.0	186.224	0	true	0	0	0	0	
+cow	iron	resistance	nano_saber	401	true	21.0	200.0	186.224	1	true	0	0	0	0	
+cow	iron	resistance	nano_saber	2399	true	21.0	200.0	186.224	1999	true	0	0	0	0	
+cow	iron	resistance	nano_saber	2400	true	21.0	200.0	186.224	2000	true	0	0	0	0	
+cow	iron	resistance	nano_saber	4399	true	21.0	200.0	186.224	3999	true	0	0	0	0	
+cow	iron	resistance	nano_saber	4400	true	21.0	200.0	186.224	4000	true	0	0	0	0	
+cow	iron	resistance	nano_saber	6399	true	21.0	200.0	186.224	5999	true	0	0	0	0	
+cow	iron	resistance	nano_saber	6400	true	21.0	200.0	186.224	6000	true	0	0	0	0	
+cow	iron	resistance	nano_saber	8399	true	21.0	200.0	186.224	7999	true	0	0	0	0	
+cow	iron	resistance	nano_saber	8400	true	21.0	200.0	186.224	8000	true	0	0	0	0	
+cow	iron	resistance	nano_saber	160000	true	21.0	200.0	186.224	159600	true	0	0	0	0	
+cow	diamond	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+cow	diamond	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	diamond	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+cow	diamond	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+cow	diamond	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+cow	diamond	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+cow	diamond	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+cow	diamond	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+cow	diamond	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	diamond	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+cow	diamond	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+cow	diamond	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+cow	diamond	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+cow	diamond	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+cow	diamond	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	
+cow	diamond	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	
+cow	diamond	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	
+cow	diamond	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	
+cow	diamond	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	
+cow	diamond	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	
+cow	diamond	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	
+cow	diamond	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	
+cow	diamond	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+cow	diamond	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	diamond	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+cow	diamond	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+cow	diamond	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+cow	diamond	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+cow	diamond	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+cow	diamond	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+cow	diamond	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	diamond	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+cow	diamond	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+cow	diamond	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+cow	diamond	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+cow	diamond	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+cow	diamond	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	
+cow	diamond	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	
+cow	diamond	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	
+cow	diamond	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	
+cow	diamond	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	
+cow	diamond	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	
+cow	diamond	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	
+cow	diamond	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	
+cow	diamond	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+cow	diamond	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	diamond	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+cow	diamond	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+cow	diamond	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+cow	diamond	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+cow	diamond	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+cow	diamond	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+cow	diamond	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	diamond	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+cow	diamond	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+cow	diamond	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	
+cow	diamond	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	
+cow	nano	none	empty	-1	false	1.0	200.0	199.79	-1	false	100000	100000	100000	100000	
+cow	nano	none	drill	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+cow	nano	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	100000	100000	100000	100000	
+cow	nano	none	chainsaw	0	false	1.0	200.0	199.79	0	false	100000	100000	100000	100000	
+cow	nano	none	chainsaw	99	false	1.0	200.0	199.79	99	false	100000	100000	100000	100000	
+cow	nano	none	chainsaw	100	false	10.0	200.0	197.0	0	false	100000	100000	100000	100000	
+cow	nano	none	chainsaw	101	false	10.0	200.0	197.0	1	false	100000	100000	100000	100000	
+cow	nano	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	100000	100000	100000	100000	
+cow	nano	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+cow	nano	none	nano_saber	0	true	5.0	200.0	198.75	0	false	100000	100000	100000	100000	
+cow	nano	none	nano_saber	399	true	5.0	200.0	198.75	399	false	100000	100000	100000	100000	
+cow	nano	none	nano_saber	400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+cow	nano	none	nano_saber	401	true	21.0	200.0	191.39	1	true	100000	100000	100000	100000	
+cow	nano	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+cow	nano	none	nano_saber	2400	true	21.0	200.0	191.39	0	true	52000	100000	100000	100000	
+cow	nano	none	nano_saber	4399	true	21.0	200.0	191.39	1999	true	52000	100000	100000	100000	
+cow	nano	none	nano_saber	4400	true	21.0	200.0	191.39	0	true	52000	52000	100000	100000	
+cow	nano	none	nano_saber	6399	true	21.0	200.0	191.39	1999	true	52000	52000	100000	100000	
+cow	nano	none	nano_saber	6400	true	21.0	200.0	191.39	0	true	52000	52000	52000	100000	
+cow	nano	none	nano_saber	8399	true	21.0	200.0	191.39	1999	true	52000	52000	52000	100000	
+cow	nano	none	nano_saber	8400	true	21.0	200.0	191.39	0	true	52000	52000	52000	52000	
+cow	nano	none	nano_saber	160000	true	21.0	200.0	191.39	151600	true	52000	52000	52000	52000	
+cow	nano	strength	empty	-1	false	4.0	200.0	199.04	-1	false	100000	100000	100000	100000	
+cow	nano	strength	drill	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+cow	nano	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	100000	100000	100000	100000	
+cow	nano	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	100000	100000	100000	100000	
+cow	nano	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	100000	100000	100000	100000	
+cow	nano	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	100000	100000	100000	100000	
+cow	nano	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	100000	100000	100000	100000	
+cow	nano	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+cow	nano	strength	nano_saber	2400	true	24.0	200.0	189.44	0	true	52000	100000	100000	100000	
+cow	nano	strength	nano_saber	4399	true	24.0	200.0	189.44	1999	true	52000	100000	100000	100000	
+cow	nano	strength	nano_saber	4400	true	24.0	200.0	189.44	0	true	52000	52000	100000	100000	
+cow	nano	strength	nano_saber	6399	true	24.0	200.0	189.44	1999	true	52000	52000	100000	100000	
+cow	nano	strength	nano_saber	6400	true	24.0	200.0	189.44	0	true	52000	52000	52000	100000	
+cow	nano	strength	nano_saber	8399	true	24.0	200.0	189.44	1999	true	52000	52000	52000	100000	
+cow	nano	strength	nano_saber	8400	true	24.0	200.0	189.44	0	true	52000	52000	52000	52000	
+cow	nano	strength	nano_saber	160000	true	24.0	200.0	189.44	151600	true	52000	52000	52000	52000	
+cow	nano	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	100000	100000	100000	100000	
+cow	nano	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+cow	nano	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	100000	100000	100000	100000	
+cow	nano	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	100000	100000	100000	100000	
+cow	nano	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	100000	100000	100000	100000	
+cow	nano	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	100000	100000	100000	100000	
+cow	nano	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	100000	100000	100000	100000	
+cow	nano	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+cow	nano	resistance	nano_saber	2400	true	21.0	200.0	193.112	0	true	52000	100000	100000	100000	
+cow	nano	resistance	nano_saber	4399	true	21.0	200.0	193.112	1999	true	52000	100000	100000	100000	
+cow	nano	resistance	nano_saber	4400	true	21.0	200.0	193.112	0	true	52000	52000	100000	100000	
+cow	nano	resistance	nano_saber	6399	true	21.0	200.0	193.112	1999	true	52000	52000	100000	100000	
+cow	nano	resistance	nano_saber	6400	true	21.0	200.0	193.112	0	true	52000	52000	52000	100000	
+cow	nano	resistance	nano_saber	8399	true	21.0	200.0	193.112	1999	true	52000	52000	52000	100000	
+cow	nano	resistance	nano_saber	8400	true	21.0	200.0	193.112	0	true	52000	52000	52000	52000	
+cow	nano	resistance	nano_saber	160000	true	21.0	200.0	193.112	151600	true	52000	52000	52000	52000	
+cow	quantum	none	empty	-1	false	1.0	200.0	199.79	-1	false	100000	100000	100000	100000	
+cow	quantum	none	drill	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+cow	quantum	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	100000	100000	100000	100000	
+cow	quantum	none	chainsaw	0	false	1.0	200.0	199.79	0	false	100000	100000	100000	100000	
+cow	quantum	none	chainsaw	99	false	1.0	200.0	199.79	99	false	100000	100000	100000	100000	
+cow	quantum	none	chainsaw	100	false	10.0	200.0	197.0	0	false	100000	100000	100000	100000	
+cow	quantum	none	chainsaw	101	false	10.0	200.0	197.0	1	false	100000	100000	100000	100000	
+cow	quantum	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	0	true	5.0	200.0	198.75	0	false	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	399	true	5.0	200.0	198.75	399	false	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	401	true	21.0	200.0	191.39	1	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	2400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	4399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	4400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	6399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	6400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	8399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	8400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+cow	quantum	none	nano_saber	160000	true	21.0	200.0	191.39	151600	true	100000	100000	100000	100000	
+cow	quantum	strength	empty	-1	false	4.0	200.0	199.04	-1	false	100000	100000	100000	100000	
+cow	quantum	strength	drill	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+cow	quantum	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	100000	100000	100000	100000	
+cow	quantum	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	100000	100000	100000	100000	
+cow	quantum	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	100000	100000	100000	100000	
+cow	quantum	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	100000	100000	100000	100000	
+cow	quantum	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	100000	100000	100000	100000	
+cow	quantum	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	2400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	4399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	4400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	6399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	6400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	8399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	8400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+cow	quantum	strength	nano_saber	160000	true	24.0	200.0	189.44	151600	true	100000	100000	100000	100000	
+cow	quantum	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	100000	100000	100000	100000	
+cow	quantum	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+cow	quantum	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	100000	100000	100000	100000	
+cow	quantum	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	100000	100000	100000	100000	
+cow	quantum	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	100000	100000	100000	100000	
+cow	quantum	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	100000	100000	100000	100000	
+cow	quantum	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	100000	100000	100000	100000	
+cow	quantum	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	2400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	4399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	4400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	6399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	6400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	8399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	8400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+cow	quantum	resistance	nano_saber	160000	true	21.0	200.0	193.112	151600	true	100000	100000	100000	100000	
+cow	nano_empty	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+cow	nano_empty	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	nano_empty	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+cow	nano_empty	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+cow	nano_empty	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+cow	nano_empty	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+cow	nano_empty	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+cow	nano_empty	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+cow	nano_empty	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	nano_empty	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+cow	nano_empty	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+cow	nano_empty	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+cow	nano_empty	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+cow	nano_empty	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+cow	nano_empty	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	NullPointerException
+cow	nano_empty	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+cow	nano_empty	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	nano_empty	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+cow	nano_empty	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+cow	nano_empty	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+cow	nano_empty	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+cow	nano_empty	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+cow	nano_empty	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+cow	nano_empty	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	nano_empty	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+cow	nano_empty	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+cow	nano_empty	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+cow	nano_empty	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+cow	nano_empty	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+cow	nano_empty	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	NullPointerException
+cow	nano_empty	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+cow	nano_empty	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	nano_empty	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+cow	nano_empty	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+cow	nano_empty	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+cow	nano_empty	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+cow	nano_empty	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+cow	nano_empty	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+cow	nano_empty	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	NullPointerException
+cow	nano_empty	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+cow	quantum_empty	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	quantum_empty	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+cow	quantum_empty	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+cow	quantum_empty	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+cow	quantum_empty	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+cow	quantum_empty	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+cow	quantum_empty	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+cow	quantum_empty	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	quantum_empty	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+cow	quantum_empty	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+cow	quantum_empty	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+cow	quantum_empty	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+cow	quantum_empty	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+cow	quantum_empty	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+cow	quantum_empty	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	quantum_empty	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+cow	quantum_empty	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+cow	quantum_empty	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+cow	quantum_empty	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+cow	quantum_empty	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+cow	quantum_empty	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+cow	quantum_empty	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+cow	quantum_empty	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	quantum_empty	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+cow	quantum_empty	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+cow	quantum_empty	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+cow	quantum_empty	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+cow	quantum_empty	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+cow	quantum_empty	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+cow	quantum_empty	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	NullPointerException
+cow	quantum_empty	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	NullPointerException
+cow	hazmat	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+cow	hazmat	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	hazmat	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+cow	hazmat	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+cow	hazmat	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+cow	hazmat	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+cow	hazmat	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+cow	hazmat	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+cow	hazmat	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+cow	hazmat	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+cow	hazmat	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+cow	hazmat	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+cow	hazmat	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+cow	hazmat	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+cow	hazmat	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	
+cow	hazmat	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	
+cow	hazmat	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	
+cow	hazmat	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	
+cow	hazmat	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	
+cow	hazmat	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	
+cow	hazmat	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	
+cow	hazmat	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	
+cow	hazmat	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+cow	hazmat	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	hazmat	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+cow	hazmat	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+cow	hazmat	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+cow	hazmat	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+cow	hazmat	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+cow	hazmat	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+cow	hazmat	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+cow	hazmat	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+cow	hazmat	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+cow	hazmat	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	
+cow	hazmat	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	
+cow	hazmat	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+cow	hazmat	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	hazmat	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+cow	hazmat	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+cow	hazmat	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+cow	hazmat	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+cow	hazmat	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+cow	hazmat	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+cow	hazmat	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+cow	hazmat	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+cow	hazmat	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+cow	hazmat	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	
+cow	hazmat	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	
+zombie	none	none	empty	-1	false	1.0	200.0	199.06	-1	false	-1	-1	-1	-1	
+zombie	none	none	drill	1000	false	5.0	200.0	195.08	1000	false	-1	-1	-1	-1	
+zombie	none	none	diamond_drill	1000	false	6.0	200.0	194.096	1000	false	-1	-1	-1	-1	
+zombie	none	none	chainsaw	0	false	1.0	200.0	199.06	0	false	-1	-1	-1	-1	
+zombie	none	none	chainsaw	99	false	1.0	200.0	199.06	99	false	-1	-1	-1	-1	
+zombie	none	none	chainsaw	100	false	10.0	200.0	190.16	0	false	-1	-1	-1	-1	
+zombie	none	none	chainsaw	101	false	10.0	200.0	190.16	1	false	-1	-1	-1	-1	
+zombie	none	none	chainsaw	10000	false	10.0	200.0	190.16	9900	false	-1	-1	-1	-1	
+zombie	none	none	nano_saber	1000	false	5.0	200.0	195.08	1000	false	-1	-1	-1	-1	
+zombie	none	none	nano_saber	0	true	5.0	200.0	195.08	0	false	-1	-1	-1	-1	
+zombie	none	none	nano_saber	399	true	5.0	200.0	195.08	399	false	-1	-1	-1	-1	
+zombie	none	none	nano_saber	400	true	21.0	200.0	179.336	0	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	401	true	21.0	200.0	179.336	1	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	2399	true	21.0	200.0	179.336	1999	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	2400	true	21.0	200.0	179.336	2000	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	4399	true	21.0	200.0	179.336	3999	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	4400	true	21.0	200.0	179.336	4000	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	6399	true	21.0	200.0	179.336	5999	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	6400	true	21.0	200.0	179.336	6000	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	8399	true	21.0	200.0	179.336	7999	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	8400	true	21.0	200.0	179.336	8000	true	-1	-1	-1	-1	
+zombie	none	none	nano_saber	160000	true	21.0	200.0	179.336	159600	true	-1	-1	-1	-1	
+zombie	none	strength	empty	-1	false	4.0	200.0	196.064	-1	false	-1	-1	-1	-1	
+zombie	none	strength	drill	1000	false	8.0	200.0	192.128	1000	false	-1	-1	-1	-1	
+zombie	none	strength	diamond_drill	1000	false	9.0	200.0	191.144	1000	false	-1	-1	-1	-1	
+zombie	none	strength	chainsaw	0	false	4.0	200.0	196.064	0	false	-1	-1	-1	-1	
+zombie	none	strength	chainsaw	99	false	4.0	200.0	196.064	99	false	-1	-1	-1	-1	
+zombie	none	strength	chainsaw	100	false	13.0	200.0	187.208	0	false	-1	-1	-1	-1	
+zombie	none	strength	chainsaw	101	false	13.0	200.0	187.208	1	false	-1	-1	-1	-1	
+zombie	none	strength	chainsaw	10000	false	13.0	200.0	187.208	9900	false	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	1000	false	8.0	200.0	192.128	1000	false	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	0	true	8.0	200.0	192.128	0	false	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	399	true	8.0	200.0	192.128	399	false	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	400	true	24.0	200.0	176.384	0	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	401	true	24.0	200.0	176.384	1	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	2399	true	24.0	200.0	176.384	1999	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	2400	true	24.0	200.0	176.384	2000	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	4399	true	24.0	200.0	176.384	3999	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	4400	true	24.0	200.0	176.384	4000	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	6399	true	24.0	200.0	176.384	5999	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	6400	true	24.0	200.0	176.384	6000	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	8399	true	24.0	200.0	176.384	7999	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	8400	true	24.0	200.0	176.384	8000	true	-1	-1	-1	-1	
+zombie	none	strength	nano_saber	160000	true	24.0	200.0	176.384	159600	true	-1	-1	-1	-1	
+zombie	none	resistance	empty	-1	false	1.0	200.0	199.248	-1	false	-1	-1	-1	-1	
+zombie	none	resistance	drill	1000	false	5.0	200.0	196.064	1000	false	-1	-1	-1	-1	
+zombie	none	resistance	diamond_drill	1000	false	6.0	200.0	195.2768	1000	false	-1	-1	-1	-1	
+zombie	none	resistance	chainsaw	0	false	1.0	200.0	199.248	0	false	-1	-1	-1	-1	
+zombie	none	resistance	chainsaw	99	false	1.0	200.0	199.248	99	false	-1	-1	-1	-1	
+zombie	none	resistance	chainsaw	100	false	10.0	200.0	192.128	0	false	-1	-1	-1	-1	
+zombie	none	resistance	chainsaw	101	false	10.0	200.0	192.128	1	false	-1	-1	-1	-1	
+zombie	none	resistance	chainsaw	10000	false	10.0	200.0	192.128	9900	false	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	1000	false	5.0	200.0	196.064	1000	false	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	0	true	5.0	200.0	196.064	0	false	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	399	true	5.0	200.0	196.064	399	false	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	400	true	21.0	200.0	183.4688	0	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	401	true	21.0	200.0	183.4688	1	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	2399	true	21.0	200.0	183.4688	1999	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	2400	true	21.0	200.0	183.4688	2000	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	4399	true	21.0	200.0	183.4688	3999	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	4400	true	21.0	200.0	183.4688	4000	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	6399	true	21.0	200.0	183.4688	5999	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	6400	true	21.0	200.0	183.4688	6000	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	8399	true	21.0	200.0	183.4688	7999	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	8400	true	21.0	200.0	183.4688	8000	true	-1	-1	-1	-1	
+zombie	none	resistance	nano_saber	160000	true	21.0	200.0	183.4688	159600	true	-1	-1	-1	-1	
+zombie	iron	none	empty	-1	false	1.0	200.0	199.66	-1	false	0	0	0	0	
+zombie	iron	none	drill	1000	false	5.0	200.0	197.9	1000	false	0	0	0	0	
+zombie	iron	none	diamond_drill	1000	false	6.0	200.0	197.36	1000	false	0	0	0	0	
+zombie	iron	none	chainsaw	0	false	1.0	200.0	199.66	0	false	0	0	0	0	
+zombie	iron	none	chainsaw	99	false	1.0	200.0	199.66	99	false	0	0	0	0	
+zombie	iron	none	chainsaw	100	false	10.0	200.0	194.8	0	false	0	0	0	0	
+zombie	iron	none	chainsaw	101	false	10.0	200.0	194.8	1	false	0	0	0	0	
+zombie	iron	none	chainsaw	10000	false	10.0	200.0	194.8	9900	false	0	0	0	0	
+zombie	iron	none	nano_saber	1000	false	5.0	200.0	197.9	1000	false	0	0	0	0	
+zombie	iron	none	nano_saber	0	true	5.0	200.0	197.9	0	false	0	0	0	0	
+zombie	iron	none	nano_saber	399	true	5.0	200.0	197.9	399	false	0	0	0	0	
+zombie	iron	none	nano_saber	400	true	21.0	200.0	184.46	0	true	0	0	0	0	
+zombie	iron	none	nano_saber	401	true	21.0	200.0	184.46	1	true	0	0	0	0	
+zombie	iron	none	nano_saber	2399	true	21.0	200.0	184.46	1999	true	0	0	0	0	
+zombie	iron	none	nano_saber	2400	true	21.0	200.0	184.46	2000	true	0	0	0	0	
+zombie	iron	none	nano_saber	4399	true	21.0	200.0	184.46	3999	true	0	0	0	0	
+zombie	iron	none	nano_saber	4400	true	21.0	200.0	184.46	4000	true	0	0	0	0	
+zombie	iron	none	nano_saber	6399	true	21.0	200.0	184.46	5999	true	0	0	0	0	
+zombie	iron	none	nano_saber	6400	true	21.0	200.0	184.46	6000	true	0	0	0	0	
+zombie	iron	none	nano_saber	8399	true	21.0	200.0	184.46	7999	true	0	0	0	0	
+zombie	iron	none	nano_saber	8400	true	21.0	200.0	184.46	8000	true	0	0	0	0	
+zombie	iron	none	nano_saber	160000	true	21.0	200.0	184.46	159600	true	0	0	0	0	
+zombie	iron	strength	empty	-1	false	4.0	200.0	198.4	-1	false	0	0	0	0	
+zombie	iron	strength	drill	1000	false	8.0	200.0	196.16	1000	false	0	0	0	0	
+zombie	iron	strength	diamond_drill	1000	false	9.0	200.0	195.5	1000	false	0	0	0	0	
+zombie	iron	strength	chainsaw	0	false	4.0	200.0	198.4	0	false	0	0	0	0	
+zombie	iron	strength	chainsaw	99	false	4.0	200.0	198.4	99	false	0	0	0	0	
+zombie	iron	strength	chainsaw	100	false	13.0	200.0	192.46	0	false	0	0	0	0	
+zombie	iron	strength	chainsaw	101	false	13.0	200.0	192.46	1	false	0	0	0	0	
+zombie	iron	strength	chainsaw	10000	false	13.0	200.0	192.46	9900	false	0	0	0	0	
+zombie	iron	strength	nano_saber	1000	false	8.0	200.0	196.16	1000	false	0	0	0	0	
+zombie	iron	strength	nano_saber	0	true	8.0	200.0	196.16	0	false	0	0	0	0	
+zombie	iron	strength	nano_saber	399	true	8.0	200.0	196.16	399	false	0	0	0	0	
+zombie	iron	strength	nano_saber	400	true	24.0	200.0	180.8	0	true	0	0	0	0	
+zombie	iron	strength	nano_saber	401	true	24.0	200.0	180.8	1	true	0	0	0	0	
+zombie	iron	strength	nano_saber	2399	true	24.0	200.0	180.8	1999	true	0	0	0	0	
+zombie	iron	strength	nano_saber	2400	true	24.0	200.0	180.8	2000	true	0	0	0	0	
+zombie	iron	strength	nano_saber	4399	true	24.0	200.0	180.8	3999	true	0	0	0	0	
+zombie	iron	strength	nano_saber	4400	true	24.0	200.0	180.8	4000	true	0	0	0	0	
+zombie	iron	strength	nano_saber	6399	true	24.0	200.0	180.8	5999	true	0	0	0	0	
+zombie	iron	strength	nano_saber	6400	true	24.0	200.0	180.8	6000	true	0	0	0	0	
+zombie	iron	strength	nano_saber	8399	true	24.0	200.0	180.8	7999	true	0	0	0	0	
+zombie	iron	strength	nano_saber	8400	true	24.0	200.0	180.8	8000	true	0	0	0	0	
+zombie	iron	strength	nano_saber	160000	true	24.0	200.0	180.8	159600	true	0	0	0	0	
+zombie	iron	resistance	empty	-1	false	1.0	200.0	199.728	-1	false	0	0	0	0	
+zombie	iron	resistance	drill	1000	false	5.0	200.0	198.32	1000	false	0	0	0	0	
+zombie	iron	resistance	diamond_drill	1000	false	6.0	200.0	197.888	1000	false	0	0	0	0	
+zombie	iron	resistance	chainsaw	0	false	1.0	200.0	199.728	0	false	0	0	0	0	
+zombie	iron	resistance	chainsaw	99	false	1.0	200.0	199.728	99	false	0	0	0	0	
+zombie	iron	resistance	chainsaw	100	false	10.0	200.0	195.84	0	false	0	0	0	0	
+zombie	iron	resistance	chainsaw	101	false	10.0	200.0	195.84	1	false	0	0	0	0	
+zombie	iron	resistance	chainsaw	10000	false	10.0	200.0	195.84	9900	false	0	0	0	0	
+zombie	iron	resistance	nano_saber	1000	false	5.0	200.0	198.32	1000	false	0	0	0	0	
+zombie	iron	resistance	nano_saber	0	true	5.0	200.0	198.32	0	false	0	0	0	0	
+zombie	iron	resistance	nano_saber	399	true	5.0	200.0	198.32	399	false	0	0	0	0	
+zombie	iron	resistance	nano_saber	400	true	21.0	200.0	187.568	0	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	401	true	21.0	200.0	187.568	1	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	2399	true	21.0	200.0	187.568	1999	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	2400	true	21.0	200.0	187.568	2000	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	4399	true	21.0	200.0	187.568	3999	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	4400	true	21.0	200.0	187.568	4000	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	6399	true	21.0	200.0	187.568	5999	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	6400	true	21.0	200.0	187.568	6000	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	8399	true	21.0	200.0	187.568	7999	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	8400	true	21.0	200.0	187.568	8000	true	0	0	0	0	
+zombie	iron	resistance	nano_saber	160000	true	21.0	200.0	187.568	159600	true	0	0	0	0	
+zombie	diamond	none	empty	-1	false	1.0	200.0	199.8	-1	false	0	0	0	0	
+zombie	diamond	none	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	diamond	none	diamond_drill	1000	false	6.0	200.0	198.8	1000	false	0	0	0	0	
+zombie	diamond	none	chainsaw	0	false	1.0	200.0	199.8	0	false	0	0	0	0	
+zombie	diamond	none	chainsaw	99	false	1.0	200.0	199.8	99	false	0	0	0	0	
+zombie	diamond	none	chainsaw	100	false	10.0	200.0	197.8	0	false	0	0	0	0	
+zombie	diamond	none	chainsaw	101	false	10.0	200.0	197.8	1	false	0	0	0	0	
+zombie	diamond	none	chainsaw	10000	false	10.0	200.0	197.8	9900	false	0	0	0	0	
+zombie	diamond	none	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	diamond	none	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+zombie	diamond	none	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+zombie	diamond	none	nano_saber	400	true	21.0	200.0	193.07	0	true	0	0	0	0	
+zombie	diamond	none	nano_saber	401	true	21.0	200.0	193.07	1	true	0	0	0	0	
+zombie	diamond	none	nano_saber	2399	true	21.0	200.0	193.07	1999	true	0	0	0	0	
+zombie	diamond	none	nano_saber	2400	true	21.0	200.0	193.07	2000	true	0	0	0	0	
+zombie	diamond	none	nano_saber	4399	true	21.0	200.0	193.07	3999	true	0	0	0	0	
+zombie	diamond	none	nano_saber	4400	true	21.0	200.0	193.07	4000	true	0	0	0	0	
+zombie	diamond	none	nano_saber	6399	true	21.0	200.0	193.07	5999	true	0	0	0	0	
+zombie	diamond	none	nano_saber	6400	true	21.0	200.0	193.07	6000	true	0	0	0	0	
+zombie	diamond	none	nano_saber	8399	true	21.0	200.0	193.07	7999	true	0	0	0	0	
+zombie	diamond	none	nano_saber	8400	true	21.0	200.0	193.07	8000	true	0	0	0	0	
+zombie	diamond	none	nano_saber	160000	true	21.0	200.0	193.07	159600	true	0	0	0	0	
+zombie	diamond	strength	empty	-1	false	4.0	200.0	199.2	-1	false	0	0	0	0	
+zombie	diamond	strength	drill	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	diamond	strength	diamond_drill	1000	false	9.0	200.0	198.11	1000	false	0	0	0	0	
+zombie	diamond	strength	chainsaw	0	false	4.0	200.0	199.2	0	false	0	0	0	0	
+zombie	diamond	strength	chainsaw	99	false	4.0	200.0	199.2	99	false	0	0	0	0	
+zombie	diamond	strength	chainsaw	100	false	13.0	200.0	196.75	0	false	0	0	0	0	
+zombie	diamond	strength	chainsaw	101	false	13.0	200.0	196.75	1	false	0	0	0	0	
+zombie	diamond	strength	chainsaw	10000	false	13.0	200.0	196.75	9900	false	0	0	0	0	
+zombie	diamond	strength	nano_saber	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	diamond	strength	nano_saber	0	true	8.0	200.0	198.4	0	false	0	0	0	0	
+zombie	diamond	strength	nano_saber	399	true	8.0	200.0	198.4	399	false	0	0	0	0	
+zombie	diamond	strength	nano_saber	400	true	24.0	200.0	191.36	0	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	401	true	24.0	200.0	191.36	1	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	2399	true	24.0	200.0	191.36	1999	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	2400	true	24.0	200.0	191.36	2000	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	4399	true	24.0	200.0	191.36	3999	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	4400	true	24.0	200.0	191.36	4000	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	6399	true	24.0	200.0	191.36	5999	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	6400	true	24.0	200.0	191.36	6000	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	8399	true	24.0	200.0	191.36	7999	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	8400	true	24.0	200.0	191.36	8000	true	0	0	0	0	
+zombie	diamond	strength	nano_saber	160000	true	24.0	200.0	191.36	159600	true	0	0	0	0	
+zombie	diamond	resistance	empty	-1	false	1.0	200.0	199.84	-1	false	0	0	0	0	
+zombie	diamond	resistance	drill	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	diamond	resistance	diamond_drill	1000	false	6.0	200.0	199.04	1000	false	0	0	0	0	
+zombie	diamond	resistance	chainsaw	0	false	1.0	200.0	199.84	0	false	0	0	0	0	
+zombie	diamond	resistance	chainsaw	99	false	1.0	200.0	199.84	99	false	0	0	0	0	
+zombie	diamond	resistance	chainsaw	100	false	10.0	200.0	198.24	0	false	0	0	0	0	
+zombie	diamond	resistance	chainsaw	101	false	10.0	200.0	198.24	1	false	0	0	0	0	
+zombie	diamond	resistance	chainsaw	10000	false	10.0	200.0	198.24	9900	false	0	0	0	0	
+zombie	diamond	resistance	nano_saber	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	diamond	resistance	nano_saber	0	true	5.0	200.0	199.2	0	false	0	0	0	0	
+zombie	diamond	resistance	nano_saber	399	true	5.0	200.0	199.2	399	false	0	0	0	0	
+zombie	diamond	resistance	nano_saber	400	true	21.0	200.0	194.456	0	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	401	true	21.0	200.0	194.456	1	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	2399	true	21.0	200.0	194.456	1999	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	2400	true	21.0	200.0	194.456	2000	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	4399	true	21.0	200.0	194.456	3999	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	4400	true	21.0	200.0	194.456	4000	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	6399	true	21.0	200.0	194.456	5999	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	6400	true	21.0	200.0	194.456	6000	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	8399	true	21.0	200.0	194.456	7999	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	8400	true	21.0	200.0	194.456	8000	true	0	0	0	0	
+zombie	diamond	resistance	nano_saber	160000	true	21.0	200.0	194.456	159600	true	0	0	0	0	
+zombie	nano	none	empty	-1	false	1.0	200.0	199.8	-1	false	100000	100000	100000	100000	
+zombie	nano	none	drill	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+zombie	nano	none	diamond_drill	1000	false	6.0	200.0	198.8	1000	false	100000	100000	100000	100000	
+zombie	nano	none	chainsaw	0	false	1.0	200.0	199.8	0	false	100000	100000	100000	100000	
+zombie	nano	none	chainsaw	99	false	1.0	200.0	199.8	99	false	100000	100000	100000	100000	
+zombie	nano	none	chainsaw	100	false	10.0	200.0	197.8	0	false	100000	100000	100000	100000	
+zombie	nano	none	chainsaw	101	false	10.0	200.0	197.8	1	false	100000	100000	100000	100000	
+zombie	nano	none	chainsaw	10000	false	10.0	200.0	197.8	9900	false	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	0	true	5.0	200.0	199.0	0	false	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	399	true	5.0	200.0	199.0	399	false	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	400	true	21.0	200.0	193.07	0	true	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	401	true	21.0	200.0	193.07	1	true	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	2399	true	21.0	200.0	193.07	1999	true	100000	100000	100000	100000	
+zombie	nano	none	nano_saber	2400	true	21.0	200.0	193.07	0	true	52000	100000	100000	100000	
+zombie	nano	none	nano_saber	4399	true	21.0	200.0	193.07	1999	true	52000	100000	100000	100000	
+zombie	nano	none	nano_saber	4400	true	21.0	200.0	193.07	0	true	52000	52000	100000	100000	
+zombie	nano	none	nano_saber	6399	true	21.0	200.0	193.07	1999	true	52000	52000	100000	100000	
+zombie	nano	none	nano_saber	6400	true	21.0	200.0	193.07	0	true	52000	52000	52000	100000	
+zombie	nano	none	nano_saber	8399	true	21.0	200.0	193.07	1999	true	52000	52000	52000	100000	
+zombie	nano	none	nano_saber	8400	true	21.0	200.0	193.07	0	true	52000	52000	52000	52000	
+zombie	nano	none	nano_saber	160000	true	21.0	200.0	193.07	151600	true	52000	52000	52000	52000	
+zombie	nano	strength	empty	-1	false	4.0	200.0	199.2	-1	false	100000	100000	100000	100000	
+zombie	nano	strength	drill	1000	false	8.0	200.0	198.4	1000	false	100000	100000	100000	100000	
+zombie	nano	strength	diamond_drill	1000	false	9.0	200.0	198.11	1000	false	100000	100000	100000	100000	
+zombie	nano	strength	chainsaw	0	false	4.0	200.0	199.2	0	false	100000	100000	100000	100000	
+zombie	nano	strength	chainsaw	99	false	4.0	200.0	199.2	99	false	100000	100000	100000	100000	
+zombie	nano	strength	chainsaw	100	false	13.0	200.0	196.75	0	false	100000	100000	100000	100000	
+zombie	nano	strength	chainsaw	101	false	13.0	200.0	196.75	1	false	100000	100000	100000	100000	
+zombie	nano	strength	chainsaw	10000	false	13.0	200.0	196.75	9900	false	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	1000	false	8.0	200.0	198.4	1000	false	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	0	true	8.0	200.0	198.4	0	false	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	399	true	8.0	200.0	198.4	399	false	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	400	true	24.0	200.0	191.36	0	true	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	401	true	24.0	200.0	191.36	1	true	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	2399	true	24.0	200.0	191.36	1999	true	100000	100000	100000	100000	
+zombie	nano	strength	nano_saber	2400	true	24.0	200.0	191.36	0	true	52000	100000	100000	100000	
+zombie	nano	strength	nano_saber	4399	true	24.0	200.0	191.36	1999	true	52000	100000	100000	100000	
+zombie	nano	strength	nano_saber	4400	true	24.0	200.0	191.36	0	true	52000	52000	100000	100000	
+zombie	nano	strength	nano_saber	6399	true	24.0	200.0	191.36	1999	true	52000	52000	100000	100000	
+zombie	nano	strength	nano_saber	6400	true	24.0	200.0	191.36	0	true	52000	52000	52000	100000	
+zombie	nano	strength	nano_saber	8399	true	24.0	200.0	191.36	1999	true	52000	52000	52000	100000	
+zombie	nano	strength	nano_saber	8400	true	24.0	200.0	191.36	0	true	52000	52000	52000	52000	
+zombie	nano	strength	nano_saber	160000	true	24.0	200.0	191.36	151600	true	52000	52000	52000	52000	
+zombie	nano	resistance	empty	-1	false	1.0	200.0	199.84	-1	false	100000	100000	100000	100000	
+zombie	nano	resistance	drill	1000	false	5.0	200.0	199.2	1000	false	100000	100000	100000	100000	
+zombie	nano	resistance	diamond_drill	1000	false	6.0	200.0	199.04	1000	false	100000	100000	100000	100000	
+zombie	nano	resistance	chainsaw	0	false	1.0	200.0	199.84	0	false	100000	100000	100000	100000	
+zombie	nano	resistance	chainsaw	99	false	1.0	200.0	199.84	99	false	100000	100000	100000	100000	
+zombie	nano	resistance	chainsaw	100	false	10.0	200.0	198.24	0	false	100000	100000	100000	100000	
+zombie	nano	resistance	chainsaw	101	false	10.0	200.0	198.24	1	false	100000	100000	100000	100000	
+zombie	nano	resistance	chainsaw	10000	false	10.0	200.0	198.24	9900	false	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	1000	false	5.0	200.0	199.2	1000	false	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	0	true	5.0	200.0	199.2	0	false	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	399	true	5.0	200.0	199.2	399	false	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	400	true	21.0	200.0	194.456	0	true	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	401	true	21.0	200.0	194.456	1	true	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	2399	true	21.0	200.0	194.456	1999	true	100000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	2400	true	21.0	200.0	194.456	0	true	52000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	4399	true	21.0	200.0	194.456	1999	true	52000	100000	100000	100000	
+zombie	nano	resistance	nano_saber	4400	true	21.0	200.0	194.456	0	true	52000	52000	100000	100000	
+zombie	nano	resistance	nano_saber	6399	true	21.0	200.0	194.456	1999	true	52000	52000	100000	100000	
+zombie	nano	resistance	nano_saber	6400	true	21.0	200.0	194.456	0	true	52000	52000	52000	100000	
+zombie	nano	resistance	nano_saber	8399	true	21.0	200.0	194.456	1999	true	52000	52000	52000	100000	
+zombie	nano	resistance	nano_saber	8400	true	21.0	200.0	194.456	0	true	52000	52000	52000	52000	
+zombie	nano	resistance	nano_saber	160000	true	21.0	200.0	194.456	151600	true	52000	52000	52000	52000	
+zombie	quantum	none	empty	-1	false	1.0	200.0	199.8	-1	false	100000	100000	100000	100000	
+zombie	quantum	none	drill	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+zombie	quantum	none	diamond_drill	1000	false	6.0	200.0	198.8	1000	false	100000	100000	100000	100000	
+zombie	quantum	none	chainsaw	0	false	1.0	200.0	199.8	0	false	100000	100000	100000	100000	
+zombie	quantum	none	chainsaw	99	false	1.0	200.0	199.8	99	false	100000	100000	100000	100000	
+zombie	quantum	none	chainsaw	100	false	10.0	200.0	197.8	0	false	100000	100000	100000	100000	
+zombie	quantum	none	chainsaw	101	false	10.0	200.0	197.8	1	false	100000	100000	100000	100000	
+zombie	quantum	none	chainsaw	10000	false	10.0	200.0	197.8	9900	false	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	0	true	5.0	200.0	199.0	0	false	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	399	true	5.0	200.0	199.0	399	false	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	400	true	21.0	200.0	193.07	0	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	401	true	21.0	200.0	193.07	1	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	2399	true	21.0	200.0	193.07	1999	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	2400	true	21.0	200.0	193.07	0	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	4399	true	21.0	200.0	193.07	1999	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	4400	true	21.0	200.0	193.07	0	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	6399	true	21.0	200.0	193.07	1999	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	6400	true	21.0	200.0	193.07	0	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	8399	true	21.0	200.0	193.07	1999	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	8400	true	21.0	200.0	193.07	0	true	100000	100000	100000	100000	
+zombie	quantum	none	nano_saber	160000	true	21.0	200.0	193.07	151600	true	100000	100000	100000	100000	
+zombie	quantum	strength	empty	-1	false	4.0	200.0	199.2	-1	false	100000	100000	100000	100000	
+zombie	quantum	strength	drill	1000	false	8.0	200.0	198.4	1000	false	100000	100000	100000	100000	
+zombie	quantum	strength	diamond_drill	1000	false	9.0	200.0	198.11	1000	false	100000	100000	100000	100000	
+zombie	quantum	strength	chainsaw	0	false	4.0	200.0	199.2	0	false	100000	100000	100000	100000	
+zombie	quantum	strength	chainsaw	99	false	4.0	200.0	199.2	99	false	100000	100000	100000	100000	
+zombie	quantum	strength	chainsaw	100	false	13.0	200.0	196.75	0	false	100000	100000	100000	100000	
+zombie	quantum	strength	chainsaw	101	false	13.0	200.0	196.75	1	false	100000	100000	100000	100000	
+zombie	quantum	strength	chainsaw	10000	false	13.0	200.0	196.75	9900	false	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	1000	false	8.0	200.0	198.4	1000	false	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	0	true	8.0	200.0	198.4	0	false	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	399	true	8.0	200.0	198.4	399	false	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	400	true	24.0	200.0	191.36	0	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	401	true	24.0	200.0	191.36	1	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	2399	true	24.0	200.0	191.36	1999	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	2400	true	24.0	200.0	191.36	0	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	4399	true	24.0	200.0	191.36	1999	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	4400	true	24.0	200.0	191.36	0	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	6399	true	24.0	200.0	191.36	1999	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	6400	true	24.0	200.0	191.36	0	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	8399	true	24.0	200.0	191.36	1999	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	8400	true	24.0	200.0	191.36	0	true	100000	100000	100000	100000	
+zombie	quantum	strength	nano_saber	160000	true	24.0	200.0	191.36	151600	true	100000	100000	100000	100000	
+zombie	quantum	resistance	empty	-1	false	1.0	200.0	199.84	-1	false	100000	100000	100000	100000	
+zombie	quantum	resistance	drill	1000	false	5.0	200.0	199.2	1000	false	100000	100000	100000	100000	
+zombie	quantum	resistance	diamond_drill	1000	false	6.0	200.0	199.04	1000	false	100000	100000	100000	100000	
+zombie	quantum	resistance	chainsaw	0	false	1.0	200.0	199.84	0	false	100000	100000	100000	100000	
+zombie	quantum	resistance	chainsaw	99	false	1.0	200.0	199.84	99	false	100000	100000	100000	100000	
+zombie	quantum	resistance	chainsaw	100	false	10.0	200.0	198.24	0	false	100000	100000	100000	100000	
+zombie	quantum	resistance	chainsaw	101	false	10.0	200.0	198.24	1	false	100000	100000	100000	100000	
+zombie	quantum	resistance	chainsaw	10000	false	10.0	200.0	198.24	9900	false	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	1000	false	5.0	200.0	199.2	1000	false	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	0	true	5.0	200.0	199.2	0	false	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	399	true	5.0	200.0	199.2	399	false	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	400	true	21.0	200.0	194.456	0	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	401	true	21.0	200.0	194.456	1	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	2399	true	21.0	200.0	194.456	1999	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	2400	true	21.0	200.0	194.456	0	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	4399	true	21.0	200.0	194.456	1999	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	4400	true	21.0	200.0	194.456	0	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	6399	true	21.0	200.0	194.456	1999	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	6400	true	21.0	200.0	194.456	0	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	8399	true	21.0	200.0	194.456	1999	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	8400	true	21.0	200.0	194.456	0	true	100000	100000	100000	100000	
+zombie	quantum	resistance	nano_saber	160000	true	21.0	200.0	194.456	151600	true	100000	100000	100000	100000	
+zombie	nano_empty	none	empty	-1	false	1.0	200.0	199.8	-1	false	0	0	0	0	
+zombie	nano_empty	none	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	nano_empty	none	diamond_drill	1000	false	6.0	200.0	198.8	1000	false	0	0	0	0	
+zombie	nano_empty	none	chainsaw	0	false	1.0	200.0	199.8	0	false	0	0	0	0	
+zombie	nano_empty	none	chainsaw	99	false	1.0	200.0	199.8	99	false	0	0	0	0	
+zombie	nano_empty	none	chainsaw	100	false	10.0	200.0	197.8	0	false	0	0	0	0	
+zombie	nano_empty	none	chainsaw	101	false	10.0	200.0	197.8	1	false	0	0	0	0	
+zombie	nano_empty	none	chainsaw	10000	false	10.0	200.0	197.8	9900	false	0	0	0	0	
+zombie	nano_empty	none	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	nano_empty	none	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+zombie	nano_empty	none	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+zombie	nano_empty	none	nano_saber	400	true	21.0	200.0	193.07	0	true	0	0	0	0	
+zombie	nano_empty	none	nano_saber	401	true	21.0	200.0	193.07	1	true	0	0	0	0	
+zombie	nano_empty	none	nano_saber	2399	true	21.0	200.0	193.07	1999	true	0	0	0	0	
+zombie	nano_empty	none	nano_saber	2400	true	21.0	200.0	193.07	2000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	4399	true	21.0	200.0	193.07	3999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	4400	true	21.0	200.0	193.07	4000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	6399	true	21.0	200.0	193.07	5999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	6400	true	21.0	200.0	193.07	6000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	8399	true	21.0	200.0	193.07	7999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	8400	true	21.0	200.0	193.07	8000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	none	nano_saber	160000	true	21.0	200.0	193.07	159600	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	empty	-1	false	4.0	200.0	199.2	-1	false	0	0	0	0	
+zombie	nano_empty	strength	drill	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	nano_empty	strength	diamond_drill	1000	false	9.0	200.0	198.11	1000	false	0	0	0	0	
+zombie	nano_empty	strength	chainsaw	0	false	4.0	200.0	199.2	0	false	0	0	0	0	
+zombie	nano_empty	strength	chainsaw	99	false	4.0	200.0	199.2	99	false	0	0	0	0	
+zombie	nano_empty	strength	chainsaw	100	false	13.0	200.0	196.75	0	false	0	0	0	0	
+zombie	nano_empty	strength	chainsaw	101	false	13.0	200.0	196.75	1	false	0	0	0	0	
+zombie	nano_empty	strength	chainsaw	10000	false	13.0	200.0	196.75	9900	false	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	0	true	8.0	200.0	198.4	0	false	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	399	true	8.0	200.0	198.4	399	false	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	400	true	24.0	200.0	191.36	0	true	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	401	true	24.0	200.0	191.36	1	true	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	2399	true	24.0	200.0	191.36	1999	true	0	0	0	0	
+zombie	nano_empty	strength	nano_saber	2400	true	24.0	200.0	191.36	2000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	4399	true	24.0	200.0	191.36	3999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	4400	true	24.0	200.0	191.36	4000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	6399	true	24.0	200.0	191.36	5999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	6400	true	24.0	200.0	191.36	6000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	8399	true	24.0	200.0	191.36	7999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	8400	true	24.0	200.0	191.36	8000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	strength	nano_saber	160000	true	24.0	200.0	191.36	159600	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	empty	-1	false	1.0	200.0	199.84	-1	false	0	0	0	0	
+zombie	nano_empty	resistance	drill	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	nano_empty	resistance	diamond_drill	1000	false	6.0	200.0	199.04	1000	false	0	0	0	0	
+zombie	nano_empty	resistance	chainsaw	0	false	1.0	200.0	199.84	0	false	0	0	0	0	
+zombie	nano_empty	resistance	chainsaw	99	false	1.0	200.0	199.84	99	false	0	0	0	0	
+zombie	nano_empty	resistance	chainsaw	100	false	10.0	200.0	198.24	0	false	0	0	0	0	
+zombie	nano_empty	resistance	chainsaw	101	false	10.0	200.0	198.24	1	false	0	0	0	0	
+zombie	nano_empty	resistance	chainsaw	10000	false	10.0	200.0	198.24	9900	false	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	0	true	5.0	200.0	199.2	0	false	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	399	true	5.0	200.0	199.2	399	false	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	400	true	21.0	200.0	194.456	0	true	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	401	true	21.0	200.0	194.456	1	true	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	2399	true	21.0	200.0	194.456	1999	true	0	0	0	0	
+zombie	nano_empty	resistance	nano_saber	2400	true	21.0	200.0	194.456	2000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	4399	true	21.0	200.0	194.456	3999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	4400	true	21.0	200.0	194.456	4000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	6399	true	21.0	200.0	194.456	5999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	6400	true	21.0	200.0	194.456	6000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	8399	true	21.0	200.0	194.456	7999	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	8400	true	21.0	200.0	194.456	8000	true	0	0	0	0	NullPointerException
+zombie	nano_empty	resistance	nano_saber	160000	true	21.0	200.0	194.456	159600	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	empty	-1	false	1.0	200.0	199.8	-1	false	0	0	0	0	
+zombie	quantum_empty	none	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	quantum_empty	none	diamond_drill	1000	false	6.0	200.0	198.8	1000	false	0	0	0	0	
+zombie	quantum_empty	none	chainsaw	0	false	1.0	200.0	199.8	0	false	0	0	0	0	
+zombie	quantum_empty	none	chainsaw	99	false	1.0	200.0	199.8	99	false	0	0	0	0	
+zombie	quantum_empty	none	chainsaw	100	false	10.0	200.0	197.8	0	false	0	0	0	0	
+zombie	quantum_empty	none	chainsaw	101	false	10.0	200.0	197.8	1	false	0	0	0	0	
+zombie	quantum_empty	none	chainsaw	10000	false	10.0	200.0	197.8	9900	false	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	400	true	21.0	200.0	193.07	0	true	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	401	true	21.0	200.0	193.07	1	true	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	2399	true	21.0	200.0	193.07	1999	true	0	0	0	0	
+zombie	quantum_empty	none	nano_saber	2400	true	21.0	200.0	193.07	2000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	4399	true	21.0	200.0	193.07	3999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	4400	true	21.0	200.0	193.07	4000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	6399	true	21.0	200.0	193.07	5999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	6400	true	21.0	200.0	193.07	6000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	8399	true	21.0	200.0	193.07	7999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	8400	true	21.0	200.0	193.07	8000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	none	nano_saber	160000	true	21.0	200.0	193.07	159600	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	empty	-1	false	4.0	200.0	199.2	-1	false	0	0	0	0	
+zombie	quantum_empty	strength	drill	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	quantum_empty	strength	diamond_drill	1000	false	9.0	200.0	198.11	1000	false	0	0	0	0	
+zombie	quantum_empty	strength	chainsaw	0	false	4.0	200.0	199.2	0	false	0	0	0	0	
+zombie	quantum_empty	strength	chainsaw	99	false	4.0	200.0	199.2	99	false	0	0	0	0	
+zombie	quantum_empty	strength	chainsaw	100	false	13.0	200.0	196.75	0	false	0	0	0	0	
+zombie	quantum_empty	strength	chainsaw	101	false	13.0	200.0	196.75	1	false	0	0	0	0	
+zombie	quantum_empty	strength	chainsaw	10000	false	13.0	200.0	196.75	9900	false	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	0	true	8.0	200.0	198.4	0	false	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	399	true	8.0	200.0	198.4	399	false	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	400	true	24.0	200.0	191.36	0	true	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	401	true	24.0	200.0	191.36	1	true	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	2399	true	24.0	200.0	191.36	1999	true	0	0	0	0	
+zombie	quantum_empty	strength	nano_saber	2400	true	24.0	200.0	191.36	2000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	4399	true	24.0	200.0	191.36	3999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	4400	true	24.0	200.0	191.36	4000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	6399	true	24.0	200.0	191.36	5999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	6400	true	24.0	200.0	191.36	6000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	8399	true	24.0	200.0	191.36	7999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	8400	true	24.0	200.0	191.36	8000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	strength	nano_saber	160000	true	24.0	200.0	191.36	159600	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	empty	-1	false	1.0	200.0	199.84	-1	false	0	0	0	0	
+zombie	quantum_empty	resistance	drill	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	quantum_empty	resistance	diamond_drill	1000	false	6.0	200.0	199.04	1000	false	0	0	0	0	
+zombie	quantum_empty	resistance	chainsaw	0	false	1.0	200.0	199.84	0	false	0	0	0	0	
+zombie	quantum_empty	resistance	chainsaw	99	false	1.0	200.0	199.84	99	false	0	0	0	0	
+zombie	quantum_empty	resistance	chainsaw	100	false	10.0	200.0	198.24	0	false	0	0	0	0	
+zombie	quantum_empty	resistance	chainsaw	101	false	10.0	200.0	198.24	1	false	0	0	0	0	
+zombie	quantum_empty	resistance	chainsaw	10000	false	10.0	200.0	198.24	9900	false	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	0	true	5.0	200.0	199.2	0	false	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	399	true	5.0	200.0	199.2	399	false	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	400	true	21.0	200.0	194.456	0	true	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	401	true	21.0	200.0	194.456	1	true	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	2399	true	21.0	200.0	194.456	1999	true	0	0	0	0	
+zombie	quantum_empty	resistance	nano_saber	2400	true	21.0	200.0	194.456	2000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	4399	true	21.0	200.0	194.456	3999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	4400	true	21.0	200.0	194.456	4000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	6399	true	21.0	200.0	194.456	5999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	6400	true	21.0	200.0	194.456	6000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	8399	true	21.0	200.0	194.456	7999	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	8400	true	21.0	200.0	194.456	8000	true	0	0	0	0	NullPointerException
+zombie	quantum_empty	resistance	nano_saber	160000	true	21.0	200.0	194.456	159600	true	0	0	0	0	NullPointerException
+zombie	hazmat	none	empty	-1	false	1.0	200.0	199.8	-1	false	0	0	0	0	
+zombie	hazmat	none	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	hazmat	none	diamond_drill	1000	false	6.0	200.0	198.8	1000	false	0	0	0	0	
+zombie	hazmat	none	chainsaw	0	false	1.0	200.0	199.8	0	false	0	0	0	0	
+zombie	hazmat	none	chainsaw	99	false	1.0	200.0	199.8	99	false	0	0	0	0	
+zombie	hazmat	none	chainsaw	100	false	10.0	200.0	197.8	0	false	0	0	0	0	
+zombie	hazmat	none	chainsaw	101	false	10.0	200.0	197.8	1	false	0	0	0	0	
+zombie	hazmat	none	chainsaw	10000	false	10.0	200.0	197.8	9900	false	0	0	0	0	
+zombie	hazmat	none	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+zombie	hazmat	none	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+zombie	hazmat	none	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+zombie	hazmat	none	nano_saber	400	true	21.0	200.0	193.07	0	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	401	true	21.0	200.0	193.07	1	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	2399	true	21.0	200.0	193.07	1999	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	2400	true	21.0	200.0	193.07	2000	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	4399	true	21.0	200.0	193.07	3999	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	4400	true	21.0	200.0	193.07	4000	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	6399	true	21.0	200.0	193.07	5999	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	6400	true	21.0	200.0	193.07	6000	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	8399	true	21.0	200.0	193.07	7999	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	8400	true	21.0	200.0	193.07	8000	true	0	0	0	0	
+zombie	hazmat	none	nano_saber	160000	true	21.0	200.0	193.07	159600	true	0	0	0	0	
+zombie	hazmat	strength	empty	-1	false	4.0	200.0	199.2	-1	false	0	0	0	0	
+zombie	hazmat	strength	drill	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	hazmat	strength	diamond_drill	1000	false	9.0	200.0	198.11	1000	false	0	0	0	0	
+zombie	hazmat	strength	chainsaw	0	false	4.0	200.0	199.2	0	false	0	0	0	0	
+zombie	hazmat	strength	chainsaw	99	false	4.0	200.0	199.2	99	false	0	0	0	0	
+zombie	hazmat	strength	chainsaw	100	false	13.0	200.0	196.75	0	false	0	0	0	0	
+zombie	hazmat	strength	chainsaw	101	false	13.0	200.0	196.75	1	false	0	0	0	0	
+zombie	hazmat	strength	chainsaw	10000	false	13.0	200.0	196.75	9900	false	0	0	0	0	
+zombie	hazmat	strength	nano_saber	1000	false	8.0	200.0	198.4	1000	false	0	0	0	0	
+zombie	hazmat	strength	nano_saber	0	true	8.0	200.0	198.4	0	false	0	0	0	0	
+zombie	hazmat	strength	nano_saber	399	true	8.0	200.0	198.4	399	false	0	0	0	0	
+zombie	hazmat	strength	nano_saber	400	true	24.0	200.0	191.36	0	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	401	true	24.0	200.0	191.36	1	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	2399	true	24.0	200.0	191.36	1999	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	2400	true	24.0	200.0	191.36	2000	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	4399	true	24.0	200.0	191.36	3999	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	4400	true	24.0	200.0	191.36	4000	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	6399	true	24.0	200.0	191.36	5999	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	6400	true	24.0	200.0	191.36	6000	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	8399	true	24.0	200.0	191.36	7999	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	8400	true	24.0	200.0	191.36	8000	true	0	0	0	0	
+zombie	hazmat	strength	nano_saber	160000	true	24.0	200.0	191.36	159600	true	0	0	0	0	
+zombie	hazmat	resistance	empty	-1	false	1.0	200.0	199.84	-1	false	0	0	0	0	
+zombie	hazmat	resistance	drill	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	hazmat	resistance	diamond_drill	1000	false	6.0	200.0	199.04	1000	false	0	0	0	0	
+zombie	hazmat	resistance	chainsaw	0	false	1.0	200.0	199.84	0	false	0	0	0	0	
+zombie	hazmat	resistance	chainsaw	99	false	1.0	200.0	199.84	99	false	0	0	0	0	
+zombie	hazmat	resistance	chainsaw	100	false	10.0	200.0	198.24	0	false	0	0	0	0	
+zombie	hazmat	resistance	chainsaw	101	false	10.0	200.0	198.24	1	false	0	0	0	0	
+zombie	hazmat	resistance	chainsaw	10000	false	10.0	200.0	198.24	9900	false	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	1000	false	5.0	200.0	199.2	1000	false	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	0	true	5.0	200.0	199.2	0	false	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	399	true	5.0	200.0	199.2	399	false	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	400	true	21.0	200.0	194.456	0	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	401	true	21.0	200.0	194.456	1	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	2399	true	21.0	200.0	194.456	1999	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	2400	true	21.0	200.0	194.456	2000	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	4399	true	21.0	200.0	194.456	3999	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	4400	true	21.0	200.0	194.456	4000	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	6399	true	21.0	200.0	194.456	5999	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	6400	true	21.0	200.0	194.456	6000	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	8399	true	21.0	200.0	194.456	7999	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	8400	true	21.0	200.0	194.456	8000	true	0	0	0	0	
+zombie	hazmat	resistance	nano_saber	160000	true	21.0	200.0	194.456	159600	true	0	0	0	0	
+iron_golem	none	none	empty	-1	false	1.0	200.0	199.0	-1	false	-1	-1	-1	-1	
+iron_golem	none	none	drill	1000	false	5.0	200.0	195.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	none	diamond_drill	1000	false	6.0	200.0	194.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	none	chainsaw	0	false	1.0	200.0	199.0	0	false	-1	-1	-1	-1	
+iron_golem	none	none	chainsaw	99	false	1.0	200.0	199.0	99	false	-1	-1	-1	-1	
+iron_golem	none	none	chainsaw	100	false	10.0	200.0	190.0	0	false	-1	-1	-1	-1	
+iron_golem	none	none	chainsaw	101	false	10.0	200.0	190.0	1	false	-1	-1	-1	-1	
+iron_golem	none	none	chainsaw	10000	false	10.0	200.0	190.0	9900	false	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	1000	false	5.0	200.0	195.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	0	true	5.0	200.0	195.0	0	false	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	399	true	5.0	200.0	195.0	399	false	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	400	true	21.0	200.0	179.0	0	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	401	true	21.0	200.0	179.0	1	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	2399	true	21.0	200.0	179.0	1999	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	2400	true	21.0	200.0	179.0	2000	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	4399	true	21.0	200.0	179.0	3999	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	4400	true	21.0	200.0	179.0	4000	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	6399	true	21.0	200.0	179.0	5999	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	6400	true	21.0	200.0	179.0	6000	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	8399	true	21.0	200.0	179.0	7999	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	8400	true	21.0	200.0	179.0	8000	true	-1	-1	-1	-1	
+iron_golem	none	none	nano_saber	160000	true	21.0	200.0	179.0	159600	true	-1	-1	-1	-1	
+iron_golem	none	strength	empty	-1	false	4.0	200.0	196.0	-1	false	-1	-1	-1	-1	
+iron_golem	none	strength	drill	1000	false	8.0	200.0	192.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	strength	diamond_drill	1000	false	9.0	200.0	191.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	strength	chainsaw	0	false	4.0	200.0	196.0	0	false	-1	-1	-1	-1	
+iron_golem	none	strength	chainsaw	99	false	4.0	200.0	196.0	99	false	-1	-1	-1	-1	
+iron_golem	none	strength	chainsaw	100	false	13.0	200.0	187.0	0	false	-1	-1	-1	-1	
+iron_golem	none	strength	chainsaw	101	false	13.0	200.0	187.0	1	false	-1	-1	-1	-1	
+iron_golem	none	strength	chainsaw	10000	false	13.0	200.0	187.0	9900	false	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	1000	false	8.0	200.0	192.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	0	true	8.0	200.0	192.0	0	false	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	399	true	8.0	200.0	192.0	399	false	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	400	true	24.0	200.0	176.0	0	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	401	true	24.0	200.0	176.0	1	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	2399	true	24.0	200.0	176.0	1999	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	2400	true	24.0	200.0	176.0	2000	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	4399	true	24.0	200.0	176.0	3999	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	4400	true	24.0	200.0	176.0	4000	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	6399	true	24.0	200.0	176.0	5999	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	6400	true	24.0	200.0	176.0	6000	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	8399	true	24.0	200.0	176.0	7999	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	8400	true	24.0	200.0	176.0	8000	true	-1	-1	-1	-1	
+iron_golem	none	strength	nano_saber	160000	true	24.0	200.0	176.0	159600	true	-1	-1	-1	-1	
+iron_golem	none	resistance	empty	-1	false	1.0	200.0	199.2	-1	false	-1	-1	-1	-1	
+iron_golem	none	resistance	drill	1000	false	5.0	200.0	196.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	resistance	diamond_drill	1000	false	6.0	200.0	195.2	1000	false	-1	-1	-1	-1	
+iron_golem	none	resistance	chainsaw	0	false	1.0	200.0	199.2	0	false	-1	-1	-1	-1	
+iron_golem	none	resistance	chainsaw	99	false	1.0	200.0	199.2	99	false	-1	-1	-1	-1	
+iron_golem	none	resistance	chainsaw	100	false	10.0	200.0	192.0	0	false	-1	-1	-1	-1	
+iron_golem	none	resistance	chainsaw	101	false	10.0	200.0	192.0	1	false	-1	-1	-1	-1	
+iron_golem	none	resistance	chainsaw	10000	false	10.0	200.0	192.0	9900	false	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	1000	false	5.0	200.0	196.0	1000	false	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	0	true	5.0	200.0	196.0	0	false	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	399	true	5.0	200.0	196.0	399	false	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	400	true	21.0	200.0	183.2	0	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	401	true	21.0	200.0	183.2	1	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	2399	true	21.0	200.0	183.2	1999	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	2400	true	21.0	200.0	183.2	2000	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	4399	true	21.0	200.0	183.2	3999	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	4400	true	21.0	200.0	183.2	4000	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	6399	true	21.0	200.0	183.2	5999	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	6400	true	21.0	200.0	183.2	6000	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	8399	true	21.0	200.0	183.2	7999	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	8400	true	21.0	200.0	183.2	8000	true	-1	-1	-1	-1	
+iron_golem	none	resistance	nano_saber	160000	true	21.0	200.0	183.2	159600	true	-1	-1	-1	-1	
+iron_golem	iron	none	empty	-1	false	1.0	200.0	199.58	-1	false	0	0	0	0	
+iron_golem	iron	none	drill	1000	false	5.0	200.0	197.5	1000	false	0	0	0	0	
+iron_golem	iron	none	diamond_drill	1000	false	6.0	200.0	196.88	1000	false	0	0	0	0	
+iron_golem	iron	none	chainsaw	0	false	1.0	200.0	199.58	0	false	0	0	0	0	
+iron_golem	iron	none	chainsaw	99	false	1.0	200.0	199.58	99	false	0	0	0	0	
+iron_golem	iron	none	chainsaw	100	false	10.0	200.0	194.0	0	false	0	0	0	0	
+iron_golem	iron	none	chainsaw	101	false	10.0	200.0	194.0	1	false	0	0	0	0	
+iron_golem	iron	none	chainsaw	10000	false	10.0	200.0	194.0	9900	false	0	0	0	0	
+iron_golem	iron	none	nano_saber	1000	false	5.0	200.0	197.5	1000	false	0	0	0	0	
+iron_golem	iron	none	nano_saber	0	true	5.0	200.0	197.5	0	false	0	0	0	0	
+iron_golem	iron	none	nano_saber	399	true	5.0	200.0	197.5	399	false	0	0	0	0	
+iron_golem	iron	none	nano_saber	400	true	21.0	200.0	182.78	0	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	401	true	21.0	200.0	182.78	1	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	2399	true	21.0	200.0	182.78	1999	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	2400	true	21.0	200.0	182.78	2000	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	4399	true	21.0	200.0	182.78	3999	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	4400	true	21.0	200.0	182.78	4000	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	6399	true	21.0	200.0	182.78	5999	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	6400	true	21.0	200.0	182.78	6000	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	8399	true	21.0	200.0	182.78	7999	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	8400	true	21.0	200.0	182.78	8000	true	0	0	0	0	
+iron_golem	iron	none	nano_saber	160000	true	21.0	200.0	182.78	159600	true	0	0	0	0	
+iron_golem	iron	strength	empty	-1	false	4.0	200.0	198.08	-1	false	0	0	0	0	
+iron_golem	iron	strength	drill	1000	false	8.0	200.0	195.52	1000	false	0	0	0	0	
+iron_golem	iron	strength	diamond_drill	1000	false	9.0	200.0	194.78	1000	false	0	0	0	0	
+iron_golem	iron	strength	chainsaw	0	false	4.0	200.0	198.08	0	false	0	0	0	0	
+iron_golem	iron	strength	chainsaw	99	false	4.0	200.0	198.08	99	false	0	0	0	0	
+iron_golem	iron	strength	chainsaw	100	false	13.0	200.0	191.42	0	false	0	0	0	0	
+iron_golem	iron	strength	chainsaw	101	false	13.0	200.0	191.42	1	false	0	0	0	0	
+iron_golem	iron	strength	chainsaw	10000	false	13.0	200.0	191.42	9900	false	0	0	0	0	
+iron_golem	iron	strength	nano_saber	1000	false	8.0	200.0	195.52	1000	false	0	0	0	0	
+iron_golem	iron	strength	nano_saber	0	true	8.0	200.0	195.52	0	false	0	0	0	0	
+iron_golem	iron	strength	nano_saber	399	true	8.0	200.0	195.52	399	false	0	0	0	0	
+iron_golem	iron	strength	nano_saber	400	true	24.0	200.0	178.88	0	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	401	true	24.0	200.0	178.88	1	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	2399	true	24.0	200.0	178.88	1999	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	2400	true	24.0	200.0	178.88	2000	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	4399	true	24.0	200.0	178.88	3999	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	4400	true	24.0	200.0	178.88	4000	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	6399	true	24.0	200.0	178.88	5999	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	6400	true	24.0	200.0	178.88	6000	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	8399	true	24.0	200.0	178.88	7999	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	8400	true	24.0	200.0	178.88	8000	true	0	0	0	0	
+iron_golem	iron	strength	nano_saber	160000	true	24.0	200.0	178.88	159600	true	0	0	0	0	
+iron_golem	iron	resistance	empty	-1	false	1.0	200.0	199.664	-1	false	0	0	0	0	
+iron_golem	iron	resistance	drill	1000	false	5.0	200.0	198.0	1000	false	0	0	0	0	
+iron_golem	iron	resistance	diamond_drill	1000	false	6.0	200.0	197.504	1000	false	0	0	0	0	
+iron_golem	iron	resistance	chainsaw	0	false	1.0	200.0	199.664	0	false	0	0	0	0	
+iron_golem	iron	resistance	chainsaw	99	false	1.0	200.0	199.664	99	false	0	0	0	0	
+iron_golem	iron	resistance	chainsaw	100	false	10.0	200.0	195.2	0	false	0	0	0	0	
+iron_golem	iron	resistance	chainsaw	101	false	10.0	200.0	195.2	1	false	0	0	0	0	
+iron_golem	iron	resistance	chainsaw	10000	false	10.0	200.0	195.2	9900	false	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	1000	false	5.0	200.0	198.0	1000	false	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	0	true	5.0	200.0	198.0	0	false	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	399	true	5.0	200.0	198.0	399	false	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	400	true	21.0	200.0	186.224	0	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	401	true	21.0	200.0	186.224	1	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	2399	true	21.0	200.0	186.224	1999	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	2400	true	21.0	200.0	186.224	2000	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	4399	true	21.0	200.0	186.224	3999	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	4400	true	21.0	200.0	186.224	4000	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	6399	true	21.0	200.0	186.224	5999	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	6400	true	21.0	200.0	186.224	6000	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	8399	true	21.0	200.0	186.224	7999	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	8400	true	21.0	200.0	186.224	8000	true	0	0	0	0	
+iron_golem	iron	resistance	nano_saber	160000	true	21.0	200.0	186.224	159600	true	0	0	0	0	
+iron_golem	diamond	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+iron_golem	diamond	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	diamond	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+iron_golem	diamond	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+iron_golem	diamond	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+iron_golem	diamond	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+iron_golem	diamond	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+iron_golem	diamond	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+iron_golem	diamond	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	diamond	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+iron_golem	diamond	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+iron_golem	diamond	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	
+iron_golem	diamond	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	
+iron_golem	diamond	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+iron_golem	diamond	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	diamond	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+iron_golem	diamond	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+iron_golem	diamond	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+iron_golem	diamond	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+iron_golem	diamond	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+iron_golem	diamond	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	
+iron_golem	diamond	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	
+iron_golem	diamond	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+iron_golem	diamond	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	diamond	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+iron_golem	diamond	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+iron_golem	diamond	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+iron_golem	diamond	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+iron_golem	diamond	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+iron_golem	diamond	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	
+iron_golem	diamond	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	
+iron_golem	nano	none	empty	-1	false	1.0	200.0	199.79	-1	false	100000	100000	100000	100000	
+iron_golem	nano	none	drill	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+iron_golem	nano	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	100000	100000	100000	100000	
+iron_golem	nano	none	chainsaw	0	false	1.0	200.0	199.79	0	false	100000	100000	100000	100000	
+iron_golem	nano	none	chainsaw	99	false	1.0	200.0	199.79	99	false	100000	100000	100000	100000	
+iron_golem	nano	none	chainsaw	100	false	10.0	200.0	197.0	0	false	100000	100000	100000	100000	
+iron_golem	nano	none	chainsaw	101	false	10.0	200.0	197.0	1	false	100000	100000	100000	100000	
+iron_golem	nano	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	0	true	5.0	200.0	198.75	0	false	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	399	true	5.0	200.0	198.75	399	false	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	401	true	21.0	200.0	191.39	1	true	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	2400	true	21.0	200.0	191.39	0	true	52000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	4399	true	21.0	200.0	191.39	1999	true	52000	100000	100000	100000	
+iron_golem	nano	none	nano_saber	4400	true	21.0	200.0	191.39	0	true	52000	52000	100000	100000	
+iron_golem	nano	none	nano_saber	6399	true	21.0	200.0	191.39	1999	true	52000	52000	100000	100000	
+iron_golem	nano	none	nano_saber	6400	true	21.0	200.0	191.39	0	true	52000	52000	52000	100000	
+iron_golem	nano	none	nano_saber	8399	true	21.0	200.0	191.39	1999	true	52000	52000	52000	100000	
+iron_golem	nano	none	nano_saber	8400	true	21.0	200.0	191.39	0	true	52000	52000	52000	52000	
+iron_golem	nano	none	nano_saber	160000	true	21.0	200.0	191.39	151600	true	52000	52000	52000	52000	
+iron_golem	nano	strength	empty	-1	false	4.0	200.0	199.04	-1	false	100000	100000	100000	100000	
+iron_golem	nano	strength	drill	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+iron_golem	nano	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	100000	100000	100000	100000	
+iron_golem	nano	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	100000	100000	100000	100000	
+iron_golem	nano	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	100000	100000	100000	100000	
+iron_golem	nano	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	100000	100000	100000	100000	
+iron_golem	nano	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	100000	100000	100000	100000	
+iron_golem	nano	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	2400	true	24.0	200.0	189.44	0	true	52000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	4399	true	24.0	200.0	189.44	1999	true	52000	100000	100000	100000	
+iron_golem	nano	strength	nano_saber	4400	true	24.0	200.0	189.44	0	true	52000	52000	100000	100000	
+iron_golem	nano	strength	nano_saber	6399	true	24.0	200.0	189.44	1999	true	52000	52000	100000	100000	
+iron_golem	nano	strength	nano_saber	6400	true	24.0	200.0	189.44	0	true	52000	52000	52000	100000	
+iron_golem	nano	strength	nano_saber	8399	true	24.0	200.0	189.44	1999	true	52000	52000	52000	100000	
+iron_golem	nano	strength	nano_saber	8400	true	24.0	200.0	189.44	0	true	52000	52000	52000	52000	
+iron_golem	nano	strength	nano_saber	160000	true	24.0	200.0	189.44	151600	true	52000	52000	52000	52000	
+iron_golem	nano	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	2400	true	21.0	200.0	193.112	0	true	52000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	4399	true	21.0	200.0	193.112	1999	true	52000	100000	100000	100000	
+iron_golem	nano	resistance	nano_saber	4400	true	21.0	200.0	193.112	0	true	52000	52000	100000	100000	
+iron_golem	nano	resistance	nano_saber	6399	true	21.0	200.0	193.112	1999	true	52000	52000	100000	100000	
+iron_golem	nano	resistance	nano_saber	6400	true	21.0	200.0	193.112	0	true	52000	52000	52000	100000	
+iron_golem	nano	resistance	nano_saber	8399	true	21.0	200.0	193.112	1999	true	52000	52000	52000	100000	
+iron_golem	nano	resistance	nano_saber	8400	true	21.0	200.0	193.112	0	true	52000	52000	52000	52000	
+iron_golem	nano	resistance	nano_saber	160000	true	21.0	200.0	193.112	151600	true	52000	52000	52000	52000	
+iron_golem	quantum	none	empty	-1	false	1.0	200.0	199.79	-1	false	100000	100000	100000	100000	
+iron_golem	quantum	none	drill	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	none	chainsaw	0	false	1.0	200.0	199.79	0	false	100000	100000	100000	100000	
+iron_golem	quantum	none	chainsaw	99	false	1.0	200.0	199.79	99	false	100000	100000	100000	100000	
+iron_golem	quantum	none	chainsaw	100	false	10.0	200.0	197.0	0	false	100000	100000	100000	100000	
+iron_golem	quantum	none	chainsaw	101	false	10.0	200.0	197.0	1	false	100000	100000	100000	100000	
+iron_golem	quantum	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	0	true	5.0	200.0	198.75	0	false	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	399	true	5.0	200.0	198.75	399	false	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	401	true	21.0	200.0	191.39	1	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	2400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	4399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	4400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	6399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	6400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	8399	true	21.0	200.0	191.39	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	8400	true	21.0	200.0	191.39	0	true	100000	100000	100000	100000	
+iron_golem	quantum	none	nano_saber	160000	true	21.0	200.0	191.39	151600	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	empty	-1	false	4.0	200.0	199.04	-1	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	drill	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	2400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	4399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	4400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	6399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	6400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	8399	true	24.0	200.0	189.44	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	8400	true	24.0	200.0	189.44	0	true	100000	100000	100000	100000	
+iron_golem	quantum	strength	nano_saber	160000	true	24.0	200.0	189.44	151600	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	2400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	4399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	4400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	6399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	6400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	8399	true	21.0	200.0	193.112	1999	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	8400	true	21.0	200.0	193.112	0	true	100000	100000	100000	100000	
+iron_golem	quantum	resistance	nano_saber	160000	true	21.0	200.0	193.112	151600	true	100000	100000	100000	100000	
+iron_golem	nano_empty	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+iron_golem	nano_empty	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	nano_empty	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+iron_golem	nano_empty	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+iron_golem	nano_empty	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+iron_golem	nano_empty	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+iron_golem	nano_empty	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+iron_golem	nano_empty	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+iron_golem	nano_empty	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+iron_golem	nano_empty	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	nano_empty	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+iron_golem	nano_empty	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+iron_golem	nano_empty	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+iron_golem	nano_empty	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+iron_golem	nano_empty	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+iron_golem	nano_empty	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+iron_golem	nano_empty	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+iron_golem	nano_empty	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	nano_empty	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+iron_golem	nano_empty	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+iron_golem	nano_empty	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+iron_golem	nano_empty	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+iron_golem	nano_empty	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+iron_golem	nano_empty	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+iron_golem	nano_empty	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	NullPointerException
+iron_golem	nano_empty	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+iron_golem	quantum_empty	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	quantum_empty	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+iron_golem	quantum_empty	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+iron_golem	quantum_empty	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+iron_golem	quantum_empty	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+iron_golem	quantum_empty	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+iron_golem	quantum_empty	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+iron_golem	quantum_empty	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+iron_golem	quantum_empty	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	quantum_empty	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+iron_golem	quantum_empty	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+iron_golem	quantum_empty	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+iron_golem	quantum_empty	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+iron_golem	quantum_empty	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+iron_golem	quantum_empty	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+iron_golem	quantum_empty	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+iron_golem	quantum_empty	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	NullPointerException
+iron_golem	quantum_empty	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	NullPointerException
+iron_golem	hazmat	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+iron_golem	hazmat	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	hazmat	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+iron_golem	hazmat	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+iron_golem	hazmat	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+iron_golem	hazmat	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+iron_golem	hazmat	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+iron_golem	hazmat	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	
+iron_golem	hazmat	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	
+iron_golem	hazmat	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+iron_golem	hazmat	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	hazmat	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+iron_golem	hazmat	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+iron_golem	hazmat	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+iron_golem	hazmat	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+iron_golem	hazmat	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+iron_golem	hazmat	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	
+iron_golem	hazmat	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	
+iron_golem	hazmat	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+iron_golem	hazmat	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	hazmat	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+iron_golem	hazmat	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+iron_golem	hazmat	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+iron_golem	hazmat	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+iron_golem	hazmat	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+iron_golem	hazmat	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	
+iron_golem	hazmat	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	
+player	none	none	empty	-1	false	1.0	200.0	199.0	-1	false	-1	-1	-1	-1	
+player	none	none	drill	1000	false	5.0	200.0	195.0	1000	false	-1	-1	-1	-1	
+player	none	none	diamond_drill	1000	false	6.0	200.0	194.0	1000	false	-1	-1	-1	-1	
+player	none	none	chainsaw	0	false	1.0	200.0	199.0	0	false	-1	-1	-1	-1	
+player	none	none	chainsaw	99	false	1.0	200.0	199.0	99	false	-1	-1	-1	-1	
+player	none	none	chainsaw	100	false	10.0	200.0	190.0	0	false	-1	-1	-1	-1	
+player	none	none	chainsaw	101	false	10.0	200.0	190.0	1	false	-1	-1	-1	-1	
+player	none	none	chainsaw	10000	false	10.0	200.0	190.0	9900	false	-1	-1	-1	-1	
+player	none	none	nano_saber	1000	false	5.0	200.0	195.0	1000	false	-1	-1	-1	-1	
+player	none	none	nano_saber	0	true	5.0	200.0	195.0	0	false	-1	-1	-1	-1	
+player	none	none	nano_saber	399	true	5.0	200.0	195.0	399	false	-1	-1	-1	-1	
+player	none	none	nano_saber	400	true	21.0	200.0	179.0	0	true	-1	-1	-1	-1	
+player	none	none	nano_saber	401	true	21.0	200.0	179.0	1	true	-1	-1	-1	-1	
+player	none	none	nano_saber	2399	true	21.0	200.0	179.0	1999	true	-1	-1	-1	-1	
+player	none	none	nano_saber	2400	true	21.0	200.0	179.0	2000	true	-1	-1	-1	-1	
+player	none	none	nano_saber	4399	true	21.0	200.0	179.0	3999	true	-1	-1	-1	-1	
+player	none	none	nano_saber	4400	true	21.0	200.0	179.0	4000	true	-1	-1	-1	-1	
+player	none	none	nano_saber	6399	true	21.0	200.0	179.0	5999	true	-1	-1	-1	-1	
+player	none	none	nano_saber	6400	true	21.0	200.0	179.0	6000	true	-1	-1	-1	-1	
+player	none	none	nano_saber	8399	true	21.0	200.0	179.0	7999	true	-1	-1	-1	-1	
+player	none	none	nano_saber	8400	true	21.0	200.0	179.0	8000	true	-1	-1	-1	-1	
+player	none	none	nano_saber	160000	true	21.0	200.0	179.0	159600	true	-1	-1	-1	-1	
+player	none	strength	empty	-1	false	4.0	200.0	196.0	-1	false	-1	-1	-1	-1	
+player	none	strength	drill	1000	false	8.0	200.0	192.0	1000	false	-1	-1	-1	-1	
+player	none	strength	diamond_drill	1000	false	9.0	200.0	191.0	1000	false	-1	-1	-1	-1	
+player	none	strength	chainsaw	0	false	4.0	200.0	196.0	0	false	-1	-1	-1	-1	
+player	none	strength	chainsaw	99	false	4.0	200.0	196.0	99	false	-1	-1	-1	-1	
+player	none	strength	chainsaw	100	false	13.0	200.0	187.0	0	false	-1	-1	-1	-1	
+player	none	strength	chainsaw	101	false	13.0	200.0	187.0	1	false	-1	-1	-1	-1	
+player	none	strength	chainsaw	10000	false	13.0	200.0	187.0	9900	false	-1	-1	-1	-1	
+player	none	strength	nano_saber	1000	false	8.0	200.0	192.0	1000	false	-1	-1	-1	-1	
+player	none	strength	nano_saber	0	true	8.0	200.0	192.0	0	false	-1	-1	-1	-1	
+player	none	strength	nano_saber	399	true	8.0	200.0	192.0	399	false	-1	-1	-1	-1	
+player	none	strength	nano_saber	400	true	24.0	200.0	176.0	0	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	401	true	24.0	200.0	176.0	1	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	2399	true	24.0	200.0	176.0	1999	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	2400	true	24.0	200.0	176.0	2000	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	4399	true	24.0	200.0	176.0	3999	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	4400	true	24.0	200.0	176.0	4000	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	6399	true	24.0	200.0	176.0	5999	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	6400	true	24.0	200.0	176.0	6000	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	8399	true	24.0	200.0	176.0	7999	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	8400	true	24.0	200.0	176.0	8000	true	-1	-1	-1	-1	
+player	none	strength	nano_saber	160000	true	24.0	200.0	176.0	159600	true	-1	-1	-1	-1	
+player	none	resistance	empty	-1	false	1.0	200.0	199.2	-1	false	-1	-1	-1	-1	
+player	none	resistance	drill	1000	false	5.0	200.0	196.0	1000	false	-1	-1	-1	-1	
+player	none	resistance	diamond_drill	1000	false	6.0	200.0	195.2	1000	false	-1	-1	-1	-1	
+player	none	resistance	chainsaw	0	false	1.0	200.0	199.2	0	false	-1	-1	-1	-1	
+player	none	resistance	chainsaw	99	false	1.0	200.0	199.2	99	false	-1	-1	-1	-1	
+player	none	resistance	chainsaw	100	false	10.0	200.0	192.0	0	false	-1	-1	-1	-1	
+player	none	resistance	chainsaw	101	false	10.0	200.0	192.0	1	false	-1	-1	-1	-1	
+player	none	resistance	chainsaw	10000	false	10.0	200.0	192.0	9900	false	-1	-1	-1	-1	
+player	none	resistance	nano_saber	1000	false	5.0	200.0	196.0	1000	false	-1	-1	-1	-1	
+player	none	resistance	nano_saber	0	true	5.0	200.0	196.0	0	false	-1	-1	-1	-1	
+player	none	resistance	nano_saber	399	true	5.0	200.0	196.0	399	false	-1	-1	-1	-1	
+player	none	resistance	nano_saber	400	true	21.0	200.0	183.2	0	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	401	true	21.0	200.0	183.2	1	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	2399	true	21.0	200.0	183.2	1999	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	2400	true	21.0	200.0	183.2	2000	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	4399	true	21.0	200.0	183.2	3999	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	4400	true	21.0	200.0	183.2	4000	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	6399	true	21.0	200.0	183.2	5999	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	6400	true	21.0	200.0	183.2	6000	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	8399	true	21.0	200.0	183.2	7999	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	8400	true	21.0	200.0	183.2	8000	true	-1	-1	-1	-1	
+player	none	resistance	nano_saber	160000	true	21.0	200.0	183.2	159600	true	-1	-1	-1	-1	
+player	iron	none	empty	-1	false	1.0	200.0	199.58	-1	false	1	1	1	1	
+player	iron	none	drill	1000	false	5.0	200.0	197.5	1000	false	1	1	1	1	
+player	iron	none	diamond_drill	1000	false	6.0	200.0	196.88	1000	false	1	1	1	1	
+player	iron	none	chainsaw	0	false	1.0	200.0	199.58	0	false	1	1	1	1	
+player	iron	none	chainsaw	99	false	1.0	200.0	199.58	99	false	1	1	1	1	
+player	iron	none	chainsaw	100	false	10.0	200.0	194.0	0	false	2	2	2	2	
+player	iron	none	chainsaw	101	false	10.0	200.0	194.0	1	false	2	2	2	2	
+player	iron	none	chainsaw	10000	false	10.0	200.0	194.0	9900	false	2	2	2	2	
+player	iron	none	nano_saber	1000	false	5.0	200.0	197.5	1000	false	1	1	1	1	
+player	iron	none	nano_saber	0	true	5.0	200.0	197.5	0	false	1	1	1	1	
+player	iron	none	nano_saber	399	true	5.0	200.0	197.5	399	false	1	1	1	1	
+player	iron	none	nano_saber	400	true	21.0	200.0	182.78	0	true	5	5	5	5	
+player	iron	none	nano_saber	401	true	21.0	200.0	182.78	1	true	5	5	5	5	
+player	iron	none	nano_saber	2399	true	21.0	200.0	182.78	1999	true	5	5	5	5	
+player	iron	none	nano_saber	2400	true	21.0	200.0	182.78	2000	true	5	5	5	5	
+player	iron	none	nano_saber	4399	true	21.0	200.0	182.78	3999	true	5	5	5	5	
+player	iron	none	nano_saber	4400	true	21.0	200.0	182.78	4000	true	5	5	5	5	
+player	iron	none	nano_saber	6399	true	21.0	200.0	182.78	5999	true	5	5	5	5	
+player	iron	none	nano_saber	6400	true	21.0	200.0	182.78	6000	true	5	5	5	5	
+player	iron	none	nano_saber	8399	true	21.0	200.0	182.78	7999	true	5	5	5	5	
+player	iron	none	nano_saber	8400	true	21.0	200.0	182.78	8000	true	5	5	5	5	
+player	iron	none	nano_saber	160000	true	21.0	200.0	182.78	159600	true	5	5	5	5	
+player	iron	strength	empty	-1	false	4.0	200.0	198.08	-1	false	1	1	1	1	
+player	iron	strength	drill	1000	false	8.0	200.0	195.52	1000	false	2	2	2	2	
+player	iron	strength	diamond_drill	1000	false	9.0	200.0	194.78	1000	false	2	2	2	2	
+player	iron	strength	chainsaw	0	false	4.0	200.0	198.08	0	false	1	1	1	1	
+player	iron	strength	chainsaw	99	false	4.0	200.0	198.08	99	false	1	1	1	1	
+player	iron	strength	chainsaw	100	false	13.0	200.0	191.42	0	false	3	3	3	3	
+player	iron	strength	chainsaw	101	false	13.0	200.0	191.42	1	false	3	3	3	3	
+player	iron	strength	chainsaw	10000	false	13.0	200.0	191.42	9900	false	3	3	3	3	
+player	iron	strength	nano_saber	1000	false	8.0	200.0	195.52	1000	false	2	2	2	2	
+player	iron	strength	nano_saber	0	true	8.0	200.0	195.52	0	false	2	2	2	2	
+player	iron	strength	nano_saber	399	true	8.0	200.0	195.52	399	false	2	2	2	2	
+player	iron	strength	nano_saber	400	true	24.0	200.0	178.88	0	true	6	6	6	6	
+player	iron	strength	nano_saber	401	true	24.0	200.0	178.88	1	true	6	6	6	6	
+player	iron	strength	nano_saber	2399	true	24.0	200.0	178.88	1999	true	6	6	6	6	
+player	iron	strength	nano_saber	2400	true	24.0	200.0	178.88	2000	true	6	6	6	6	
+player	iron	strength	nano_saber	4399	true	24.0	200.0	178.88	3999	true	6	6	6	6	
+player	iron	strength	nano_saber	4400	true	24.0	200.0	178.88	4000	true	6	6	6	6	
+player	iron	strength	nano_saber	6399	true	24.0	200.0	178.88	5999	true	6	6	6	6	
+player	iron	strength	nano_saber	6400	true	24.0	200.0	178.88	6000	true	6	6	6	6	
+player	iron	strength	nano_saber	8399	true	24.0	200.0	178.88	7999	true	6	6	6	6	
+player	iron	strength	nano_saber	8400	true	24.0	200.0	178.88	8000	true	6	6	6	6	
+player	iron	strength	nano_saber	160000	true	24.0	200.0	178.88	159600	true	6	6	6	6	
+player	iron	resistance	empty	-1	false	1.0	200.0	199.664	-1	false	1	1	1	1	
+player	iron	resistance	drill	1000	false	5.0	200.0	198.0	1000	false	1	1	1	1	
+player	iron	resistance	diamond_drill	1000	false	6.0	200.0	197.504	1000	false	1	1	1	1	
+player	iron	resistance	chainsaw	0	false	1.0	200.0	199.664	0	false	1	1	1	1	
+player	iron	resistance	chainsaw	99	false	1.0	200.0	199.664	99	false	1	1	1	1	
+player	iron	resistance	chainsaw	100	false	10.0	200.0	195.2	0	false	2	2	2	2	
+player	iron	resistance	chainsaw	101	false	10.0	200.0	195.2	1	false	2	2	2	2	
+player	iron	resistance	chainsaw	10000	false	10.0	200.0	195.2	9900	false	2	2	2	2	
+player	iron	resistance	nano_saber	1000	false	5.0	200.0	198.0	1000	false	1	1	1	1	
+player	iron	resistance	nano_saber	0	true	5.0	200.0	198.0	0	false	1	1	1	1	
+player	iron	resistance	nano_saber	399	true	5.0	200.0	198.0	399	false	1	1	1	1	
+player	iron	resistance	nano_saber	400	true	21.0	200.0	186.224	0	true	5	5	5	5	
+player	iron	resistance	nano_saber	401	true	21.0	200.0	186.224	1	true	5	5	5	5	
+player	iron	resistance	nano_saber	2399	true	21.0	200.0	186.224	1999	true	5	5	5	5	
+player	iron	resistance	nano_saber	2400	true	21.0	200.0	186.224	2000	true	5	5	5	5	
+player	iron	resistance	nano_saber	4399	true	21.0	200.0	186.224	3999	true	5	5	5	5	
+player	iron	resistance	nano_saber	4400	true	21.0	200.0	186.224	4000	true	5	5	5	5	
+player	iron	resistance	nano_saber	6399	true	21.0	200.0	186.224	5999	true	5	5	5	5	
+player	iron	resistance	nano_saber	6400	true	21.0	200.0	186.224	6000	true	5	5	5	5	
+player	iron	resistance	nano_saber	8399	true	21.0	200.0	186.224	7999	true	5	5	5	5	
+player	iron	resistance	nano_saber	8400	true	21.0	200.0	186.224	8000	true	5	5	5	5	
+player	iron	resistance	nano_saber	160000	true	21.0	200.0	186.224	159600	true	5	5	5	5	
+player	diamond	none	empty	-1	false	1.0	200.0	199.79	-1	false	1	1	1	1	
+player	diamond	none	drill	1000	false	5.0	200.0	198.75	1000	false	1	1	1	1	
+player	diamond	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	1	1	1	1	
+player	diamond	none	chainsaw	0	false	1.0	200.0	199.79	0	false	1	1	1	1	
+player	diamond	none	chainsaw	99	false	1.0	200.0	199.79	99	false	1	1	1	1	
+player	diamond	none	chainsaw	100	false	10.0	200.0	197.0	0	false	2	2	2	2	
+player	diamond	none	chainsaw	101	false	10.0	200.0	197.0	1	false	2	2	2	2	
+player	diamond	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	2	2	2	2	
+player	diamond	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	1	1	1	1	
+player	diamond	none	nano_saber	0	true	5.0	200.0	198.75	0	false	1	1	1	1	
+player	diamond	none	nano_saber	399	true	5.0	200.0	198.75	399	false	1	1	1	1	
+player	diamond	none	nano_saber	400	true	21.0	200.0	191.39	0	true	5	5	5	5	
+player	diamond	none	nano_saber	401	true	21.0	200.0	191.39	1	true	5	5	5	5	
+player	diamond	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	5	5	5	5	
+player	diamond	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	5	5	5	5	
+player	diamond	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	5	5	5	5	
+player	diamond	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	5	5	5	5	
+player	diamond	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	5	5	5	5	
+player	diamond	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	5	5	5	5	
+player	diamond	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	5	5	5	5	
+player	diamond	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	5	5	5	5	
+player	diamond	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	5	5	5	5	
+player	diamond	strength	empty	-1	false	4.0	200.0	199.04	-1	false	1	1	1	1	
+player	diamond	strength	drill	1000	false	8.0	200.0	197.76	1000	false	2	2	2	2	
+player	diamond	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	2	2	2	2	
+player	diamond	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	1	1	1	1	
+player	diamond	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	1	1	1	1	
+player	diamond	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	3	3	3	3	
+player	diamond	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	3	3	3	3	
+player	diamond	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	3	3	3	3	
+player	diamond	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	2	2	2	2	
+player	diamond	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	2	2	2	2	
+player	diamond	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	2	2	2	2	
+player	diamond	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	6	6	6	6	
+player	diamond	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	6	6	6	6	
+player	diamond	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	6	6	6	6	
+player	diamond	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	6	6	6	6	
+player	diamond	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	6	6	6	6	
+player	diamond	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	6	6	6	6	
+player	diamond	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	6	6	6	6	
+player	diamond	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	6	6	6	6	
+player	diamond	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	6	6	6	6	
+player	diamond	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	6	6	6	6	
+player	diamond	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	6	6	6	6	
+player	diamond	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	1	1	1	1	
+player	diamond	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	1	1	1	1	
+player	diamond	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	1	1	1	1	
+player	diamond	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	1	1	1	1	
+player	diamond	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	1	1	1	1	
+player	diamond	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	2	2	2	2	
+player	diamond	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	2	2	2	2	
+player	diamond	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	2	2	2	2	
+player	diamond	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	1	1	1	1	
+player	diamond	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	1	1	1	1	
+player	diamond	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	1	1	1	1	
+player	diamond	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	5	5	5	5	
+player	diamond	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	5	5	5	5	
+player	diamond	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	5	5	5	5	
+player	diamond	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	5	5	5	5	
+player	diamond	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	5	5	5	5	
+player	diamond	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	5	5	5	5	
+player	diamond	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	5	5	5	5	
+player	diamond	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	5	5	5	5	
+player	diamond	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	5	5	5	5	
+player	diamond	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	5	5	5	5	
+player	diamond	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	5	5	5	5	
+player	nano	none	empty	-1	false	1.0	200.0	199.9799	-1	false	95000	95000	95000	95000	
+player	nano	none	drill	1000	false	5.0	200.0	199.8975	1000	false	95000	95000	95000	95000	
+player	nano	none	diamond_drill	1000	false	6.0	200.0	199.8764	1000	false	95000	95000	90000	95000	
+player	nano	none	chainsaw	0	false	1.0	200.0	199.9799	0	false	95000	95000	95000	95000	
+player	nano	none	chainsaw	99	false	1.0	200.0	199.9799	99	false	95000	95000	95000	95000	
+player	nano	none	chainsaw	100	false	10.0	200.0	199.79	0	false	95000	90000	85000	95000	
+player	nano	none	chainsaw	101	false	10.0	200.0	199.79	1	false	95000	90000	85000	95000	
+player	nano	none	chainsaw	10000	false	10.0	200.0	199.79	9900	false	95000	90000	85000	95000	
+player	nano	none	nano_saber	1000	false	5.0	200.0	199.8975	1000	false	95000	95000	95000	95000	
+player	nano	none	nano_saber	0	true	5.0	200.0	199.8975	0	false	95000	95000	95000	95000	
+player	nano	none	nano_saber	399	true	5.0	200.0	199.8975	399	false	95000	95000	95000	95000	
+player	nano	none	nano_saber	400	true	21.0	200.0	199.5359	0	true	90000	75000	65000	90000	
+player	nano	none	nano_saber	401	true	21.0	200.0	199.5359	1	true	90000	75000	65000	90000	
+player	nano	none	nano_saber	2399	true	21.0	200.0	199.5359	1999	true	90000	75000	65000	90000	
+player	nano	none	nano_saber	2400	true	21.0	200.0	199.5359	0	true	42000	75000	65000	90000	
+player	nano	none	nano_saber	4399	true	21.0	200.0	199.5359	1999	true	42000	75000	65000	90000	
+player	nano	none	nano_saber	4400	true	21.0	200.0	199.5359	0	true	42000	27000	65000	90000	
+player	nano	none	nano_saber	6399	true	21.0	200.0	199.5359	1999	true	42000	27000	65000	90000	
+player	nano	none	nano_saber	6400	true	21.0	200.0	199.5359	0	true	42000	27000	17000	90000	
+player	nano	none	nano_saber	8399	true	21.0	200.0	199.5359	1999	true	42000	27000	17000	90000	
+player	nano	none	nano_saber	8400	true	21.0	200.0	199.5359	0	true	42000	27000	17000	42000	
+player	nano	none	nano_saber	160000	true	21.0	200.0	199.5359	151600	true	42000	27000	17000	42000	
+player	nano	strength	empty	-1	false	4.0	200.0	199.9184	-1	false	95000	95000	95000	95000	
+player	nano	strength	drill	1000	false	8.0	200.0	199.8336	1000	false	95000	90000	90000	95000	
+player	nano	strength	diamond_drill	1000	false	9.0	200.0	199.8119	1000	false	95000	90000	85000	95000	
+player	nano	strength	chainsaw	0	false	4.0	200.0	199.9184	0	false	95000	95000	95000	95000	
+player	nano	strength	chainsaw	99	false	4.0	200.0	199.9184	99	false	95000	95000	95000	95000	
+player	nano	strength	chainsaw	100	false	13.0	200.0	199.7231	0	false	95000	85000	80000	95000	
+player	nano	strength	chainsaw	101	false	13.0	200.0	199.7231	1	false	95000	85000	80000	95000	
+player	nano	strength	chainsaw	10000	false	13.0	200.0	199.7231	9900	false	95000	85000	80000	95000	
+player	nano	strength	nano_saber	1000	false	8.0	200.0	199.8336	1000	false	95000	90000	90000	95000	
+player	nano	strength	nano_saber	0	true	8.0	200.0	199.8336	0	false	95000	90000	90000	95000	
+player	nano	strength	nano_saber	399	true	8.0	200.0	199.8336	399	false	95000	90000	90000	95000	
+player	nano	strength	nano_saber	400	true	24.0	200.0	199.4624	0	true	85000	70000	60000	85000	
+player	nano	strength	nano_saber	401	true	24.0	200.0	199.4624	1	true	85000	70000	60000	85000	
+player	nano	strength	nano_saber	2399	true	24.0	200.0	199.4624	1999	true	85000	70000	60000	85000	
+player	nano	strength	nano_saber	2400	true	24.0	200.0	199.4624	0	true	37000	70000	60000	85000	
+player	nano	strength	nano_saber	4399	true	24.0	200.0	199.4624	1999	true	37000	70000	60000	85000	
+player	nano	strength	nano_saber	4400	true	24.0	200.0	199.4624	0	true	37000	22000	60000	85000	
+player	nano	strength	nano_saber	6399	true	24.0	200.0	199.4624	1999	true	37000	22000	60000	85000	
+player	nano	strength	nano_saber	6400	true	24.0	200.0	199.4624	0	true	37000	22000	12000	85000	
+player	nano	strength	nano_saber	8399	true	24.0	200.0	199.4624	1999	true	37000	22000	12000	85000	
+player	nano	strength	nano_saber	8400	true	24.0	200.0	199.4624	0	true	37000	22000	12000	37000	
+player	nano	strength	nano_saber	160000	true	24.0	200.0	199.4624	151600	true	37000	22000	12000	37000	
+player	nano	resistance	empty	-1	false	1.0	200.0	199.98392	-1	false	95000	95000	95000	95000	
+player	nano	resistance	drill	1000	false	5.0	200.0	199.918	1000	false	95000	95000	95000	95000	
+player	nano	resistance	diamond_drill	1000	false	6.0	200.0	199.90112	1000	false	95000	95000	90000	95000	
+player	nano	resistance	chainsaw	0	false	1.0	200.0	199.98392	0	false	95000	95000	95000	95000	
+player	nano	resistance	chainsaw	99	false	1.0	200.0	199.98392	99	false	95000	95000	95000	95000	
+player	nano	resistance	chainsaw	100	false	10.0	200.0	199.832	0	false	95000	90000	85000	95000	
+player	nano	resistance	chainsaw	101	false	10.0	200.0	199.832	1	false	95000	90000	85000	95000	
+player	nano	resistance	chainsaw	10000	false	10.0	200.0	199.832	9900	false	95000	90000	85000	95000	
+player	nano	resistance	nano_saber	1000	false	5.0	200.0	199.918	1000	false	95000	95000	95000	95000	
+player	nano	resistance	nano_saber	0	true	5.0	200.0	199.918	0	false	95000	95000	95000	95000	
+player	nano	resistance	nano_saber	399	true	5.0	200.0	199.918	399	false	95000	95000	95000	95000	
+player	nano	resistance	nano_saber	400	true	21.0	200.0	199.62872	0	true	90000	75000	65000	90000	
+player	nano	resistance	nano_saber	401	true	21.0	200.0	199.62872	1	true	90000	75000	65000	90000	
+player	nano	resistance	nano_saber	2399	true	21.0	200.0	199.62872	1999	true	90000	75000	65000	90000	
+player	nano	resistance	nano_saber	2400	true	21.0	200.0	199.62872	0	true	42000	75000	65000	90000	
+player	nano	resistance	nano_saber	4399	true	21.0	200.0	199.62872	1999	true	42000	75000	65000	90000	
+player	nano	resistance	nano_saber	4400	true	21.0	200.0	199.62872	0	true	42000	27000	65000	90000	
+player	nano	resistance	nano_saber	6399	true	21.0	200.0	199.62872	1999	true	42000	27000	65000	90000	
+player	nano	resistance	nano_saber	6400	true	21.0	200.0	199.62872	0	true	42000	27000	17000	90000	
+player	nano	resistance	nano_saber	8399	true	21.0	200.0	199.62872	1999	true	42000	27000	17000	90000	
+player	nano	resistance	nano_saber	8400	true	21.0	200.0	199.62872	0	true	42000	27000	17000	42000	
+player	nano	resistance	nano_saber	160000	true	21.0	200.0	199.62872	151600	true	42000	27000	17000	42000	
+player	quantum	none	empty	-1	false	1.0	200.0	200.0	-1	false	80000	80000	80000	80000	
+player	quantum	none	drill	1000	false	5.0	200.0	200.0	1000	false	80000	80000	60000	80000	
+player	quantum	none	diamond_drill	1000	false	6.0	200.0	200.0	1000	false	80000	80000	60000	80000	
+player	quantum	none	chainsaw	0	false	1.0	200.0	200.0	0	false	80000	80000	80000	80000	
+player	quantum	none	chainsaw	99	false	1.0	200.0	200.0	99	false	80000	80000	80000	80000	
+player	quantum	none	chainsaw	100	false	10.0	200.0	200.0	0	false	80000	60000	20000	80000	
+player	quantum	none	chainsaw	101	false	10.0	200.0	200.0	1	false	80000	60000	20000	80000	
+player	quantum	none	chainsaw	10000	false	10.0	200.0	200.0	9900	false	80000	60000	20000	80000	
+player	quantum	none	nano_saber	1000	false	5.0	200.0	200.0	1000	false	80000	80000	60000	80000	
+player	quantum	none	nano_saber	0	true	5.0	200.0	200.0	0	false	80000	80000	60000	80000	
+player	quantum	none	nano_saber	399	true	5.0	200.0	200.0	399	false	80000	80000	60000	80000	
+player	quantum	none	nano_saber	400	true	21.0	200.0	200.0	0	true	60000	0	0	60000	
+player	quantum	none	nano_saber	401	true	21.0	200.0	200.0	1	true	60000	0	0	60000	
+player	quantum	none	nano_saber	2399	true	21.0	200.0	200.0	1999	true	60000	0	0	60000	
+player	quantum	none	nano_saber	2400	true	21.0	200.0	200.0	0	true	60000	0	0	60000	
+player	quantum	none	nano_saber	4399	true	21.0	200.0	200.0	1999	true	60000	0	0	60000	
+player	quantum	none	nano_saber	4400	true	21.0	200.0	200.0	2000	true	60000	0	0	60000	NullPointerException
+player	quantum	none	nano_saber	6399	true	21.0	200.0	200.0	3999	true	60000	0	0	60000	NullPointerException
+player	quantum	none	nano_saber	6400	true	21.0	200.0	200.0	4000	true	60000	0	0	60000	NullPointerException
+player	quantum	none	nano_saber	8399	true	21.0	200.0	200.0	5999	true	60000	0	0	60000	NullPointerException
+player	quantum	none	nano_saber	8400	true	21.0	200.0	200.0	6000	true	60000	0	0	60000	NullPointerException
+player	quantum	none	nano_saber	160000	true	21.0	200.0	200.0	157600	true	60000	0	0	60000	NullPointerException
+player	quantum	strength	empty	-1	false	4.0	200.0	200.0	-1	false	80000	80000	80000	80000	
+player	quantum	strength	drill	1000	false	8.0	200.0	200.0	1000	false	80000	60000	40000	80000	
+player	quantum	strength	diamond_drill	1000	false	9.0	200.0	200.0	1000	false	80000	60000	20000	80000	
+player	quantum	strength	chainsaw	0	false	4.0	200.0	200.0	0	false	80000	80000	80000	80000	
+player	quantum	strength	chainsaw	99	false	4.0	200.0	200.0	99	false	80000	80000	80000	80000	
+player	quantum	strength	chainsaw	100	false	13.0	200.0	200.0	0	false	80000	40000	0	80000	
+player	quantum	strength	chainsaw	101	false	13.0	200.0	200.0	1	false	80000	40000	0	80000	
+player	quantum	strength	chainsaw	10000	false	13.0	200.0	200.0	9900	false	80000	40000	0	80000	
+player	quantum	strength	nano_saber	1000	false	8.0	200.0	200.0	1000	false	80000	60000	40000	80000	
+player	quantum	strength	nano_saber	0	true	8.0	200.0	200.0	0	false	80000	60000	40000	80000	
+player	quantum	strength	nano_saber	399	true	8.0	200.0	200.0	399	false	80000	60000	40000	80000	
+player	quantum	strength	nano_saber	400	true	24.0	200.0	200.0	0	true	40000	0	0	40000	
+player	quantum	strength	nano_saber	401	true	24.0	200.0	200.0	1	true	40000	0	0	40000	
+player	quantum	strength	nano_saber	2399	true	24.0	200.0	200.0	1999	true	40000	0	0	40000	
+player	quantum	strength	nano_saber	2400	true	24.0	200.0	200.0	0	true	40000	0	0	40000	
+player	quantum	strength	nano_saber	4399	true	24.0	200.0	200.0	1999	true	40000	0	0	40000	
+player	quantum	strength	nano_saber	4400	true	24.0	200.0	200.0	2000	true	40000	0	0	40000	NullPointerException
+player	quantum	strength	nano_saber	6399	true	24.0	200.0	200.0	3999	true	40000	0	0	40000	NullPointerException
+player	quantum	strength	nano_saber	6400	true	24.0	200.0	200.0	4000	true	40000	0	0	40000	NullPointerException
+player	quantum	strength	nano_saber	8399	true	24.0	200.0	200.0	5999	true	40000	0	0	40000	NullPointerException
+player	quantum	strength	nano_saber	8400	true	24.0	200.0	200.0	6000	true	40000	0	0	40000	NullPointerException
+player	quantum	strength	nano_saber	160000	true	24.0	200.0	200.0	157600	true	40000	0	0	40000	NullPointerException
+player	quantum	resistance	empty	-1	false	1.0	200.0	200.0	-1	false	80000	80000	80000	80000	
+player	quantum	resistance	drill	1000	false	5.0	200.0	200.0	1000	false	80000	80000	60000	80000	
+player	quantum	resistance	diamond_drill	1000	false	6.0	200.0	200.0	1000	false	80000	80000	60000	80000	
+player	quantum	resistance	chainsaw	0	false	1.0	200.0	200.0	0	false	80000	80000	80000	80000	
+player	quantum	resistance	chainsaw	99	false	1.0	200.0	200.0	99	false	80000	80000	80000	80000	
+player	quantum	resistance	chainsaw	100	false	10.0	200.0	200.0	0	false	80000	60000	20000	80000	
+player	quantum	resistance	chainsaw	101	false	10.0	200.0	200.0	1	false	80000	60000	20000	80000	
+player	quantum	resistance	chainsaw	10000	false	10.0	200.0	200.0	9900	false	80000	60000	20000	80000	
+player	quantum	resistance	nano_saber	1000	false	5.0	200.0	200.0	1000	false	80000	80000	60000	80000	
+player	quantum	resistance	nano_saber	0	true	5.0	200.0	200.0	0	false	80000	80000	60000	80000	
+player	quantum	resistance	nano_saber	399	true	5.0	200.0	200.0	399	false	80000	80000	60000	80000	
+player	quantum	resistance	nano_saber	400	true	21.0	200.0	200.0	0	true	60000	0	0	60000	
+player	quantum	resistance	nano_saber	401	true	21.0	200.0	200.0	1	true	60000	0	0	60000	
+player	quantum	resistance	nano_saber	2399	true	21.0	200.0	200.0	1999	true	60000	0	0	60000	
+player	quantum	resistance	nano_saber	2400	true	21.0	200.0	200.0	0	true	60000	0	0	60000	
+player	quantum	resistance	nano_saber	4399	true	21.0	200.0	200.0	1999	true	60000	0	0	60000	
+player	quantum	resistance	nano_saber	4400	true	21.0	200.0	200.0	2000	true	60000	0	0	60000	NullPointerException
+player	quantum	resistance	nano_saber	6399	true	21.0	200.0	200.0	3999	true	60000	0	0	60000	NullPointerException
+player	quantum	resistance	nano_saber	6400	true	21.0	200.0	200.0	4000	true	60000	0	0	60000	NullPointerException
+player	quantum	resistance	nano_saber	8399	true	21.0	200.0	200.0	5999	true	60000	0	0	60000	NullPointerException
+player	quantum	resistance	nano_saber	8400	true	21.0	200.0	200.0	6000	true	60000	0	0	60000	NullPointerException
+player	quantum	resistance	nano_saber	160000	true	21.0	200.0	200.0	157600	true	60000	0	0	60000	NullPointerException
+player	nano_empty	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+player	nano_empty	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+player	nano_empty	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+player	nano_empty	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+player	nano_empty	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+player	nano_empty	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+player	nano_empty	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+player	nano_empty	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+player	nano_empty	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+player	nano_empty	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+player	nano_empty	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+player	nano_empty	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+player	nano_empty	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+player	nano_empty	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+player	nano_empty	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	NullPointerException
+player	nano_empty	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+player	nano_empty	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+player	nano_empty	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+player	nano_empty	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+player	nano_empty	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+player	nano_empty	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+player	nano_empty	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+player	nano_empty	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+player	nano_empty	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+player	nano_empty	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+player	nano_empty	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+player	nano_empty	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+player	nano_empty	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+player	nano_empty	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+player	nano_empty	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	NullPointerException
+player	nano_empty	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+player	nano_empty	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+player	nano_empty	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+player	nano_empty	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+player	nano_empty	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+player	nano_empty	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+player	nano_empty	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+player	nano_empty	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+player	nano_empty	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+player	nano_empty	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+player	nano_empty	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+player	nano_empty	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+player	nano_empty	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+player	nano_empty	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+player	nano_empty	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	NullPointerException
+player	nano_empty	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	empty	-1	false	1.0	200.0	199.79	-1	false	0	0	0	0	
+player	quantum_empty	none	drill	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+player	quantum_empty	none	diamond_drill	1000	false	6.0	200.0	198.44	1000	false	0	0	0	0	
+player	quantum_empty	none	chainsaw	0	false	1.0	200.0	199.79	0	false	0	0	0	0	
+player	quantum_empty	none	chainsaw	99	false	1.0	200.0	199.79	99	false	0	0	0	0	
+player	quantum_empty	none	chainsaw	100	false	10.0	200.0	197.0	0	false	0	0	0	0	
+player	quantum_empty	none	chainsaw	101	false	10.0	200.0	197.0	1	false	0	0	0	0	
+player	quantum_empty	none	chainsaw	10000	false	10.0	200.0	197.0	9900	false	0	0	0	0	
+player	quantum_empty	none	nano_saber	1000	false	5.0	200.0	198.75	1000	false	0	0	0	0	
+player	quantum_empty	none	nano_saber	0	true	5.0	200.0	198.75	0	false	0	0	0	0	
+player	quantum_empty	none	nano_saber	399	true	5.0	200.0	198.75	399	false	0	0	0	0	
+player	quantum_empty	none	nano_saber	400	true	21.0	200.0	191.39	0	true	0	0	0	0	
+player	quantum_empty	none	nano_saber	401	true	21.0	200.0	191.39	1	true	0	0	0	0	
+player	quantum_empty	none	nano_saber	2399	true	21.0	200.0	191.39	1999	true	0	0	0	0	
+player	quantum_empty	none	nano_saber	2400	true	21.0	200.0	191.39	2000	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	4399	true	21.0	200.0	191.39	3999	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	4400	true	21.0	200.0	191.39	4000	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	6399	true	21.0	200.0	191.39	5999	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	6400	true	21.0	200.0	191.39	6000	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	8399	true	21.0	200.0	191.39	7999	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	8400	true	21.0	200.0	191.39	8000	true	0	0	0	0	NullPointerException
+player	quantum_empty	none	nano_saber	160000	true	21.0	200.0	191.39	159600	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	empty	-1	false	4.0	200.0	199.04	-1	false	0	0	0	0	
+player	quantum_empty	strength	drill	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+player	quantum_empty	strength	diamond_drill	1000	false	9.0	200.0	197.39	1000	false	0	0	0	0	
+player	quantum_empty	strength	chainsaw	0	false	4.0	200.0	199.04	0	false	0	0	0	0	
+player	quantum_empty	strength	chainsaw	99	false	4.0	200.0	199.04	99	false	0	0	0	0	
+player	quantum_empty	strength	chainsaw	100	false	13.0	200.0	195.71	0	false	0	0	0	0	
+player	quantum_empty	strength	chainsaw	101	false	13.0	200.0	195.71	1	false	0	0	0	0	
+player	quantum_empty	strength	chainsaw	10000	false	13.0	200.0	195.71	9900	false	0	0	0	0	
+player	quantum_empty	strength	nano_saber	1000	false	8.0	200.0	197.76	1000	false	0	0	0	0	
+player	quantum_empty	strength	nano_saber	0	true	8.0	200.0	197.76	0	false	0	0	0	0	
+player	quantum_empty	strength	nano_saber	399	true	8.0	200.0	197.76	399	false	0	0	0	0	
+player	quantum_empty	strength	nano_saber	400	true	24.0	200.0	189.44	0	true	0	0	0	0	
+player	quantum_empty	strength	nano_saber	401	true	24.0	200.0	189.44	1	true	0	0	0	0	
+player	quantum_empty	strength	nano_saber	2399	true	24.0	200.0	189.44	1999	true	0	0	0	0	
+player	quantum_empty	strength	nano_saber	2400	true	24.0	200.0	189.44	2000	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	4399	true	24.0	200.0	189.44	3999	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	4400	true	24.0	200.0	189.44	4000	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	6399	true	24.0	200.0	189.44	5999	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	6400	true	24.0	200.0	189.44	6000	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	8399	true	24.0	200.0	189.44	7999	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	8400	true	24.0	200.0	189.44	8000	true	0	0	0	0	NullPointerException
+player	quantum_empty	strength	nano_saber	160000	true	24.0	200.0	189.44	159600	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	empty	-1	false	1.0	200.0	199.832	-1	false	0	0	0	0	
+player	quantum_empty	resistance	drill	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+player	quantum_empty	resistance	diamond_drill	1000	false	6.0	200.0	198.752	1000	false	0	0	0	0	
+player	quantum_empty	resistance	chainsaw	0	false	1.0	200.0	199.832	0	false	0	0	0	0	
+player	quantum_empty	resistance	chainsaw	99	false	1.0	200.0	199.832	99	false	0	0	0	0	
+player	quantum_empty	resistance	chainsaw	100	false	10.0	200.0	197.6	0	false	0	0	0	0	
+player	quantum_empty	resistance	chainsaw	101	false	10.0	200.0	197.6	1	false	0	0	0	0	
+player	quantum_empty	resistance	chainsaw	10000	false	10.0	200.0	197.6	9900	false	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	1000	false	5.0	200.0	199.0	1000	false	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	0	true	5.0	200.0	199.0	0	false	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	399	true	5.0	200.0	199.0	399	false	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	400	true	21.0	200.0	193.112	0	true	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	401	true	21.0	200.0	193.112	1	true	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	2399	true	21.0	200.0	193.112	1999	true	0	0	0	0	
+player	quantum_empty	resistance	nano_saber	2400	true	21.0	200.0	193.112	2000	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	4399	true	21.0	200.0	193.112	3999	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	4400	true	21.0	200.0	193.112	4000	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	6399	true	21.0	200.0	193.112	5999	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	6400	true	21.0	200.0	193.112	6000	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	8399	true	21.0	200.0	193.112	7999	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	8400	true	21.0	200.0	193.112	8000	true	0	0	0	0	NullPointerException
+player	quantum_empty	resistance	nano_saber	160000	true	21.0	200.0	193.112	159600	true	0	0	0	0	NullPointerException
+player	hazmat	none	empty	-1	false	1.0	200.0	199.8336	-1	false	3	3	3	3	
+player	hazmat	none	drill	1000	false	5.0	200.0	199.04	1000	false	3	3	3	3	
+player	hazmat	none	diamond_drill	1000	false	6.0	200.0	198.8096	1000	false	3	3	3	3	
+player	hazmat	none	chainsaw	0	false	1.0	200.0	199.8336	0	false	3	3	3	3	
+player	hazmat	none	chainsaw	99	false	1.0	200.0	199.8336	99	false	3	3	3	3	
+player	hazmat	none	chainsaw	100	false	10.0	200.0	197.76	0	false	4	4	4	4	
+player	hazmat	none	chainsaw	101	false	10.0	200.0	197.76	1	false	4	4	4	4	
+player	hazmat	none	chainsaw	10000	false	10.0	200.0	197.76	9900	false	4	4	4	4	
+player	hazmat	none	nano_saber	1000	false	5.0	200.0	199.04	1000	false	3	3	3	3	
+player	hazmat	none	nano_saber	0	true	5.0	200.0	199.04	0	false	3	3	3	3	
+player	hazmat	none	nano_saber	399	true	5.0	200.0	199.04	399	false	3	3	3	3	
+player	hazmat	none	nano_saber	400	true	21.0	200.0	193.8176	0	true	6	6	6	6	
+player	hazmat	none	nano_saber	401	true	21.0	200.0	193.8176	1	true	6	6	6	6	
+player	hazmat	none	nano_saber	2399	true	21.0	200.0	193.8176	1999	true	6	6	6	6	
+player	hazmat	none	nano_saber	2400	true	21.0	200.0	193.8176	2000	true	6	6	6	6	
+player	hazmat	none	nano_saber	4399	true	21.0	200.0	193.8176	3999	true	6	6	6	6	
+player	hazmat	none	nano_saber	4400	true	21.0	200.0	193.8176	4000	true	6	6	6	6	
+player	hazmat	none	nano_saber	6399	true	21.0	200.0	193.8176	5999	true	6	6	6	6	
+player	hazmat	none	nano_saber	6400	true	21.0	200.0	193.8176	6000	true	6	6	6	6	
+player	hazmat	none	nano_saber	8399	true	21.0	200.0	193.8176	7999	true	6	6	6	6	
+player	hazmat	none	nano_saber	8400	true	21.0	200.0	193.8176	8000	true	6	6	6	6	
+player	hazmat	none	nano_saber	160000	true	21.0	200.0	193.8176	159600	true	6	6	6	6	
+player	hazmat	strength	empty	-1	false	4.0	200.0	199.2576	-1	false	3	3	3	3	
+player	hazmat	strength	drill	1000	false	8.0	200.0	198.3104	1000	false	3	3	3	3	
+player	hazmat	strength	diamond_drill	1000	false	9.0	200.0	198.0416	1000	false	3	3	3	3	
+player	hazmat	strength	chainsaw	0	false	4.0	200.0	199.2576	0	false	3	3	3	3	
+player	hazmat	strength	chainsaw	99	false	4.0	200.0	199.2576	99	false	3	3	3	3	
+player	hazmat	strength	chainsaw	100	false	13.0	200.0	196.8384	0	false	4	4	4	4	
+player	hazmat	strength	chainsaw	101	false	13.0	200.0	196.8384	1	false	4	4	4	4	
+player	hazmat	strength	chainsaw	10000	false	13.0	200.0	196.8384	9900	false	4	4	4	4	
+player	hazmat	strength	nano_saber	1000	false	8.0	200.0	198.3104	1000	false	3	3	3	3	
+player	hazmat	strength	nano_saber	0	true	8.0	200.0	198.3104	0	false	3	3	3	3	
+player	hazmat	strength	nano_saber	399	true	8.0	200.0	198.3104	399	false	3	3	3	3	
+player	hazmat	strength	nano_saber	400	true	24.0	200.0	192.4736	0	true	6	6	6	6	
+player	hazmat	strength	nano_saber	401	true	24.0	200.0	192.4736	1	true	6	6	6	6	
+player	hazmat	strength	nano_saber	2399	true	24.0	200.0	192.4736	1999	true	6	6	6	6	
+player	hazmat	strength	nano_saber	2400	true	24.0	200.0	192.4736	2000	true	6	6	6	6	
+player	hazmat	strength	nano_saber	4399	true	24.0	200.0	192.4736	3999	true	6	6	6	6	
+player	hazmat	strength	nano_saber	4400	true	24.0	200.0	192.4736	4000	true	6	6	6	6	
+player	hazmat	strength	nano_saber	6399	true	24.0	200.0	192.4736	5999	true	6	6	6	6	
+player	hazmat	strength	nano_saber	6400	true	24.0	200.0	192.4736	6000	true	6	6	6	6	
+player	hazmat	strength	nano_saber	8399	true	24.0	200.0	192.4736	7999	true	6	6	6	6	
+player	hazmat	strength	nano_saber	8400	true	24.0	200.0	192.4736	8000	true	6	6	6	6	
+player	hazmat	strength	nano_saber	160000	true	24.0	200.0	192.4736	159600	true	6	6	6	6	
+player	hazmat	resistance	empty	-1	false	1.0	200.0	199.86688	-1	false	3	3	3	3	
+player	hazmat	resistance	drill	1000	false	5.0	200.0	199.232	1000	false	3	3	3	3	
+player	hazmat	resistance	diamond_drill	1000	false	6.0	200.0	199.04768	1000	false	3	3	3	3	
+player	hazmat	resistance	chainsaw	0	false	1.0	200.0	199.86688	0	false	3	3	3	3	
+player	hazmat	resistance	chainsaw	99	false	1.0	200.0	199.86688	99	false	3	3	3	3	
+player	hazmat	resistance	chainsaw	100	false	10.0	200.0	198.20801	0	false	4	4	4	4	
+player	hazmat	resistance	chainsaw	101	false	10.0	200.0	198.20801	1	false	4	4	4	4	
+player	hazmat	resistance	chainsaw	10000	false	10.0	200.0	198.20801	9900	false	4	4	4	4	
+player	hazmat	resistance	nano_saber	1000	false	5.0	200.0	199.232	1000	false	3	3	3	3	
+player	hazmat	resistance	nano_saber	0	true	5.0	200.0	199.232	0	false	3	3	3	3	
+player	hazmat	resistance	nano_saber	399	true	5.0	200.0	199.232	399	false	3	3	3	3	
+player	hazmat	resistance	nano_saber	400	true	21.0	200.0	195.05408	0	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	401	true	21.0	200.0	195.05408	1	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	2399	true	21.0	200.0	195.05408	1999	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	2400	true	21.0	200.0	195.05408	2000	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	4399	true	21.0	200.0	195.05408	3999	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	4400	true	21.0	200.0	195.05408	4000	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	6399	true	21.0	200.0	195.05408	5999	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	6400	true	21.0	200.0	195.05408	6000	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	8399	true	21.0	200.0	195.05408	7999	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	8400	true	21.0	200.0	195.05408	8000	true	6	6	6	6	
+player	hazmat	resistance	nano_saber	160000	true	21.0	200.0	195.05408	159600	true	6	6	6	6	

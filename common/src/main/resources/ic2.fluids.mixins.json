@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ic2.port.fluids.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["CellDispenserMixin", "LavaContactMixin"],
+  "client": ["FluidFogMixin"],
+  "injectors": {"defaultRequire": 1}
+}

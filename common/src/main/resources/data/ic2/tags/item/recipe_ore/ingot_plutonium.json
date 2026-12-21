@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:plutonium",
+    {
+      "id": "#c:ingots/plutonium",
+      "required": false
+    }
+  ]
+}

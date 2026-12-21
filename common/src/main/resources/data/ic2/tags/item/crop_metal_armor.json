@@ -1,0 +1,27 @@
+{
+  "values": [
+    "ic2:advanced_batpack",
+    "ic2:alloy_chestplate",
+    "ic2:batpack",
+    "ic2:cf_pack",
+    "ic2:energy_pack",
+    "ic2:jetpack",
+    "ic2:jetpack_electric",
+    "ic2:lappack",
+    "ic2:nightvision_goggles",
+    "ic2:solar_helmet",
+    "ic2:static_boots",
+    "ic2:bronze_helmet",
+    "ic2:bronze_chestplate",
+    "ic2:bronze_leggings",
+    "ic2:bronze_boots",
+    "ic2:nano_helmet",
+    "ic2:nano_chestplate",
+    "ic2:nano_leggings",
+    "ic2:nano_boots",
+    "ic2:quantum_helmet",
+    "ic2:quantum_chestplate",
+    "ic2:quantum_leggings",
+    "ic2:quantum_boots"
+  ]
+}

@@ -1,0 +1,2693 @@
+984
+N	ic2:advanced_batpack	0	ic2:advanced_batpack
+N	ic2:advanced_charging_re_battery	0	ic2:advanced_charging_re_battery
+N	ic2:advanced_heat_exchanger	0	ic2:advanced_heat_exchanger
+N	ic2:advanced_heat_vent	0	ic2:advanced_heat_vent
+N	ic2:advanced_re_battery	0	ic2:advanced_re_battery
+N	ic2:advanced_scanner	0	ic2:advanced_scanner
+N	ic2:alloy_chestplate	0	ic2:alloy_chestplate
+N	ic2:barrel	0	ic2:barrel
+N	ic2:batpack	0	ic2:batpack
+N	ic2:block_cutting_blade	0	ic2:iron_block_cutting_blade
+N	ic2:block_cutting_blade	1	ic2:steel_block_cutting_blade
+N	ic2:block_cutting_blade	2	ic2:diamond_block_cutting_blade
+N	ic2:boat	0	ic2:broken_rubber_boat
+N	ic2:boat	1	ic2:rubber_boat
+N	ic2:boat	2	ic2:carbon_boat
+N	ic2:boat	3	ic2:electric_boat
+N	ic2:bronze_axe	0	ic2:bronze_axe
+N	ic2:bronze_boots	0	ic2:bronze_boots
+N	ic2:bronze_chestplate	0	ic2:bronze_chestplate
+N	ic2:bronze_helmet	0	ic2:bronze_helmet
+N	ic2:bronze_hoe	0	ic2:bronze_hoe
+N	ic2:bronze_leggings	0	ic2:bronze_leggings
+N	ic2:bronze_pickaxe	0	ic2:bronze_pickaxe
+N	ic2:bronze_shovel	0	ic2:bronze_shovel
+N	ic2:bronze_sword	0	ic2:bronze_sword
+N	ic2:cable	0	ic2:copper_cable
+N	ic2:cable	0	ic2:insulated_copper_cable
+N	ic2:cable	1	ic2:glass_cable
+N	ic2:cable	2	ic2:gold_cable
+N	ic2:cable	2	ic2:insulated_gold_cable
+N	ic2:cable	2	ic2:double_insulated_gold_cable
+N	ic2:cable	3	ic2:iron_cable
+N	ic2:cable	3	ic2:insulated_iron_cable
+N	ic2:cable	3	ic2:double_insulated_iron_cable
+N	ic2:cable	3	ic2:triple_insulated_iron_cable
+N	ic2:cable	4	ic2:tin_cable
+N	ic2:cable	4	ic2:insulated_tin_cable
+N	ic2:cable	5	ic2:detector_cable
+N	ic2:cable	6	ic2:splitter_cable
+N	ic2:casing	0	ic2:bronze_casing
+N	ic2:casing	1	ic2:copper_casing
+N	ic2:casing	2	ic2:gold_casing
+N	ic2:casing	3	ic2:iron_casing
+N	ic2:casing	4	ic2:lead_casing
+N	ic2:casing	5	ic2:steel_casing
+N	ic2:casing	6	ic2:tin_casing
+N	ic2:cell	1	
+N	ic2:cell	2	
+N	ic2:cf_pack	27	ic2:cf_pack
+N	ic2:chainsaw	0	ic2:chainsaw
+N	ic2:charging_energy_crystal	0	ic2:charging_energy_crystal
+N	ic2:charging_lapotron_crystal	0	ic2:charging_lapotron_crystal
+N	ic2:charging_re_battery	0	ic2:charging_re_battery
+N	ic2:component_heat_exchanger	0	ic2:component_heat_exchanger
+N	ic2:component_heat_vent	0	ic2:component_heat_vent
+N	ic2:containment_box	0	ic2:containment_box
+N	ic2:containment_plating	0	ic2:containment_plating
+N	ic2:cover	0	ic2:pump_lv_cover
+N	ic2:cover	1	ic2:pump_mv_cover
+N	ic2:crafting	0	ic2:rubber
+N	ic2:crafting	1	ic2:circuit
+N	ic2:crafting	10	ic2:tin_can
+N	ic2:crafting	11	ic2:small_power_unit
+N	ic2:crafting	12	ic2:power_unit
+N	ic2:crafting	13	ic2:carbon_fibre
+N	ic2:crafting	14	ic2:carbon_mesh
+N	ic2:crafting	15	ic2:carbon_plate
+N	ic2:crafting	16	ic2:coal_ball
+N	ic2:crafting	17	ic2:compressed_coal_ball
+N	ic2:crafting	18	ic2:coal_chunk
+N	ic2:crafting	19	ic2:industrial_diamond
+N	ic2:crafting	2	ic2:advanced_circuit
+N	ic2:crafting	20	ic2:plant_ball
+N	ic2:crafting	21	ic2:bio_chaff
+N	ic2:crafting	23	ic2:scrap
+N	ic2:crafting	24	ic2:scrap_box
+N	ic2:crafting	25	ic2:cf_powder
+N	ic2:crafting	27	ic2:raw_crystal_memory
+N	ic2:crafting	29	ic2:iron_shaft
+N	ic2:crafting	3	ic2:alloy
+N	ic2:crafting	30	ic2:steel_shaft
+N	ic2:crafting	31	ic2:wood_rotor_blade
+N	ic2:crafting	32	ic2:iron_rotor_blade
+N	ic2:crafting	33	ic2:steel_rotor_blade
+N	ic2:crafting	34	ic2:carbon_rotor_blade
+N	ic2:crafting	35	ic2:steam_turbine_blade
+N	ic2:crafting	36	ic2:steam_turbine
+N	ic2:crafting	37	ic2:jetpack_attachment_plate
+N	ic2:crafting	38	ic2:coin
+N	ic2:crafting	4	ic2:iridium_plate
+N	ic2:crafting	41	ic2:bronze_rotor_blade
+N	ic2:crafting	42	ic2:bronze_shaft
+N	ic2:crafting	5	ic2:coil
+N	ic2:crafting	6	ic2:electric_motor
+N	ic2:crafting	7	ic2:heat_conductor
+N	ic2:crafting	8	ic2:copper_boiler
+N	ic2:crafting	9	ic2:fuel_rod
+N	ic2:crop_res	0	ic2:coffee_beans
+N	ic2:crop_res	1	ic2:coffee_powder
+N	ic2:crop_res	2	ic2:fertilizer
+N	ic2:crop_res	3	ic2:grin_powder
+N	ic2:crop_res	5	ic2:weed
+N	ic2:crop_res	8	ic2:bobs_yer_uncle_ranks_berry
+N	ic2:crop_stick	0	ic2:crop_stick
+N	ic2:cropnalyzer	0	ic2:cropnalyzer
+N	ic2:crowbar	0	ic2:crowbar
+N	ic2:crushed	0	ic2:crushed_copper
+N	ic2:crushed	1	ic2:crushed_gold
+N	ic2:crushed	2	ic2:crushed_iron
+N	ic2:crushed	3	ic2:crushed_lead
+N	ic2:crushed	4	ic2:crushed_silver
+N	ic2:crushed	5	ic2:crushed_tin
+N	ic2:crushed	6	ic2:crushed_uranium
+N	ic2:crystal_memory	0	ic2:crystal_memory
+N	ic2:cutter	0	ic2:cutter
+N	ic2:diamond_drill	0	ic2:diamond_drill
+N	ic2:drill	0	ic2:drill
+N	ic2:dual_mox_fuel_rod	0	ic2:dual_mox_fuel_rod
+N	ic2:dual_uranium_fuel_rod	0	ic2:dual_uranium_fuel_rod
+N	ic2:dust	0	ic2:bronze_dust
+N	ic2:dust	1	ic2:clay_dust
+N	ic2:dust	10	ic2:lead_dust
+N	ic2:dust	11	ic2:lithium_dust
+N	ic2:dust	12	ic2:obsidian_dust
+N	ic2:dust	13	ic2:silicon_dioxide_dust
+N	ic2:dust	14	ic2:silver_dust
+N	ic2:dust	15	ic2:stone_dust
+N	ic2:dust	16	ic2:sulfur_dust
+N	ic2:dust	17	ic2:tin_dust
+N	ic2:dust	18	ic2:small_bronze_dust
+N	ic2:dust	19	ic2:small_copper_dust
+N	ic2:dust	2	ic2:coal_dust
+N	ic2:dust	20	ic2:small_gold_dust
+N	ic2:dust	21	ic2:small_iron_dust
+N	ic2:dust	22	ic2:small_lapis_dust
+N	ic2:dust	23	ic2:small_lead_dust
+N	ic2:dust	24	ic2:small_lithium_dust
+N	ic2:dust	25	ic2:small_obsidian_dust
+N	ic2:dust	26	ic2:small_silver_dust
+N	ic2:dust	27	ic2:small_sulfur_dust
+N	ic2:dust	28	ic2:small_tin_dust
+N	ic2:dust	29	ic2:tin_hydrated_dust
+N	ic2:dust	3	ic2:coal_fuel_dust
+N	ic2:dust	30	ic2:netherrack_dust
+N	ic2:dust	31	ic2:ender_pearl_dust
+N	ic2:dust	32	ic2:ender_eye_dust
+N	ic2:dust	34	ic2:emerald_dust
+N	ic2:dust	35	ic2:small_emerald_dust
+N	ic2:dust	36	ic2:small_diamond_dust
+N	ic2:dust	4	ic2:copper_dust
+N	ic2:dust	5	ic2:diamond_dust
+N	ic2:dust	6	ic2:energium_dust
+N	ic2:dust	7	ic2:gold_dust
+N	ic2:dust	8	ic2:iron_dust
+N	ic2:dust	9	ic2:lapis_dust
+N	ic2:dynamite	0	ic2:dynamite
+N	ic2:dynamite_sticky	0	ic2:dynamite_sticky
+N	ic2:electric_hoe	0	ic2:electric_hoe
+N	ic2:electric_treetap	0	ic2:electric_treetap
+N	ic2:electric_wrench	0	ic2:electric_wrench
+N	ic2:energy_crystal	27	ic2:energy_crystal
+N	ic2:energy_pack	0	ic2:energy_pack
+N	ic2:fence	0	ic2:iron_fence
+N	ic2:filled_tin_can	0	ic2:filled_tin_can
+N	ic2:fluid_cell	0	ic2:fluid_cell
+N	ic2:fluid_cell	0	ic2:uu_matter_cell
+N	ic2:fluid_cell	0	ic2:coolant_cell
+N	ic2:fluid_cell	0	ic2:weed_ex_cell
+N	ic2:fluid_cell	0	ic2:lava_cell
+N	ic2:fluid_cell	0	ic2:water_cell
+N	ic2:foam_sprayer	0	ic2:foam_sprayer
+N	ic2:forge_hammer	0	ic2:forge_hammer
+N	ic2:frequency_transmitter	0	ic2:frequency_transmitter
+N	ic2:glass	0	ic2:reinforced_glass
+N	ic2:hazmat_chestplate	0	ic2:hazmat_chestplate
+N	ic2:hazmat_helmet	0	ic2:hazmat_helmet
+N	ic2:hazmat_leggings	0	ic2:hazmat_leggings
+N	ic2:heat_exchanger	0	ic2:heat_exchanger
+N	ic2:heat_plating	0	ic2:heat_plating
+N	ic2:heat_storage	0	ic2:heat_storage
+N	ic2:heat_vent	0	ic2:heat_vent
+N	ic2:hex_heat_storage	0	ic2:hex_heat_storage
+N	ic2:ingot	0	ic2:alloy_ingot
+N	ic2:ingot	1	ic2:bronze_ingot
+N	ic2:ingot	2	minecraft:copper_ingot
+N	ic2:ingot	3	ic2:lead_ingot
+N	ic2:ingot	4	ic2:silver_ingot
+N	ic2:ingot	5	ic2:steel_ingot
+N	ic2:ingot	6	ic2:tin_ingot
+N	ic2:ingot	8	
+N	ic2:iodine_tablet	0	ic2:iodine_tablet
+N	ic2:iridium_drill	0	ic2:iridium_drill
+N	ic2:iridium_reflector	0	ic2:iridium_reflector
+N	ic2:jetpack	27	ic2:jetpack
+N	ic2:jetpack_electric	0	ic2:jetpack_electric
+N	ic2:lapotron_crystal	0	ic2:lapotron_crystal
+N	ic2:lzh_condensator	0	ic2:lzh_condensator
+N	ic2:meter	0	ic2:meter
+N	ic2:mining_laser	0	ic2:mining_laser
+N	ic2:mining_pipe	0	ic2:mining_pipe
+N	ic2:misc_resource	1	ic2:iridium_ore
+N	ic2:misc_resource	2	ic2:iridium_shard
+N	ic2:misc_resource	4	ic2:resin
+N	ic2:misc_resource	5	ic2:slag
+N	ic2:misc_resource	6	ic2:iodine
+N	ic2:mox_fuel_rod	0	ic2:mox_fuel_rod
+N	ic2:mug	0	ic2:empty_mug
+N	ic2:mug	1	ic2:cold_coffee
+N	ic2:mug	2	ic2:dark_coffee
+N	ic2:mug	3	ic2:coffee
+N	ic2:nano_boots	0	ic2:nano_boots
+N	ic2:nano_chestplate	0	ic2:nano_chestplate
+N	ic2:nano_helmet	0	ic2:nano_helmet
+N	ic2:nano_leggings	0	ic2:nano_leggings
+N	ic2:nano_saber	0	ic2:nano_saber
+N	ic2:neutron_reflector	0	ic2:neutron_reflector
+N	ic2:nightvision_goggles	0	ic2:nightvision_goggles
+N	ic2:nuclear	0	ic2:uranium_pellet
+N	ic2:nuclear	1	ic2:uranium_235
+N	ic2:nuclear	10	ic2:rtg_pellet
+N	ic2:nuclear	11	ic2:depleted_uranium
+N	ic2:nuclear	12	ic2:depleted_dual_uranium
+N	ic2:nuclear	13	ic2:depleted_quad_uranium
+N	ic2:nuclear	14	ic2:depleted_mox
+N	ic2:nuclear	15	ic2:depleted_dual_mox
+N	ic2:nuclear	16	ic2:depleted_quad_mox
+N	ic2:nuclear	2	ic2:uranium_238
+N	ic2:nuclear	3	ic2:plutonium
+N	ic2:nuclear	4	ic2:mox_pellet
+N	ic2:nuclear	5	ic2:tiny_uranium_235
+N	ic2:nuclear	7	ic2:tiny_plutonium
+N	ic2:nuclear	9	ic2:legacy_mox_pellet
+N	ic2:obscurator	0	ic2:obscurator
+N	ic2:overclocked_heat_vent	0	ic2:overclocked_heat_vent
+N	ic2:painter	0	ic2:painter
+N	ic2:painter	1	ic2:painter_black
+N	ic2:painter	10	ic2:painter_magenta
+N	ic2:painter	11	ic2:painter_orange
+N	ic2:painter	12	ic2:painter_pink
+N	ic2:painter	13	ic2:painter_purple
+N	ic2:painter	14	ic2:painter_red
+N	ic2:painter	15	ic2:painter_white
+N	ic2:painter	16	ic2:painter_yellow
+N	ic2:painter	2	ic2:painter_blue
+N	ic2:painter	3	ic2:painter_brown
+N	ic2:painter	4	ic2:painter_cyan
+N	ic2:painter	5	ic2:painter_gray
+N	ic2:painter	6	ic2:painter_green
+N	ic2:painter	7	ic2:painter_light_blue
+N	ic2:painter	8	ic2:painter_light_gray
+N	ic2:painter	9	ic2:painter_lime
+N	ic2:pipe	0	ic2:bronze_pipe_tiny
+N	ic2:pipe	0	ic2:bronze_pipe_small
+N	ic2:pipe	0	ic2:bronze_pipe_medium
+N	ic2:pipe	0	ic2:bronze_pipe_large
+N	ic2:pipe	1	ic2:steel_pipe_tiny
+N	ic2:pipe	1	ic2:steel_pipe_small
+N	ic2:pipe	1	ic2:steel_pipe_medium
+N	ic2:pipe	1	ic2:steel_pipe_large
+N	ic2:plate	0	ic2:bronze_plate
+N	ic2:plate	1	ic2:copper_plate
+N	ic2:plate	10	ic2:dense_copper_plate
+N	ic2:plate	11	ic2:dense_gold_plate
+N	ic2:plate	12	ic2:dense_iron_plate
+N	ic2:plate	13	ic2:dense_lapis_plate
+N	ic2:plate	14	ic2:dense_lead_plate
+N	ic2:plate	15	ic2:dense_obsidian_plate
+N	ic2:plate	16	ic2:dense_steel_plate
+N	ic2:plate	17	ic2:dense_tin_plate
+N	ic2:plate	2	ic2:gold_plate
+N	ic2:plate	3	ic2:iron_plate
+N	ic2:plate	4	ic2:lapis_plate
+N	ic2:plate	5	ic2:lead_plate
+N	ic2:plate	6	ic2:obsidian_plate
+N	ic2:plate	7	ic2:steel_plate
+N	ic2:plate	8	ic2:tin_plate
+N	ic2:plate	9	ic2:dense_bronze_plate
+N	ic2:plating	0	ic2:plating
+N	ic2:purified	0	ic2:purified_copper
+N	ic2:purified	1	ic2:purified_gold
+N	ic2:purified	2	ic2:purified_iron
+N	ic2:purified	3	ic2:purified_lead
+N	ic2:purified	4	ic2:purified_silver
+N	ic2:purified	5	ic2:purified_tin
+N	ic2:purified	6	ic2:purified_uranium
+N	ic2:quad_mox_fuel_rod	0	ic2:quad_mox_fuel_rod
+N	ic2:quad_uranium_fuel_rod	0	ic2:quad_uranium_fuel_rod
+N	ic2:quantum_boots	0	ic2:quantum_boots
+N	ic2:quantum_chestplate	0	ic2:quantum_chestplate
+N	ic2:quantum_helmet	0	ic2:quantum_helmet
+N	ic2:quantum_leggings	0	ic2:quantum_leggings
+N	ic2:re_battery	0	ic2:re_battery
+N	ic2:reactor_heat_exchanger	0	ic2:reactor_heat_exchanger
+N	ic2:reactor_heat_vent	0	ic2:reactor_heat_vent
+N	ic2:refractory_bricks	0	ic2:refractory_bricks
+N	ic2:reinforced_door	0	ic2:reinforced_door
+N	ic2:remote	0	ic2:remote
+N	ic2:resource	1	minecraft:copper_ore
+N	ic2:resource	10	ic2:uranium_block
+N	ic2:resource	11	ic2:reinforced_stone
+N	ic2:resource	12	ic2:machine
+N	ic2:resource	13	ic2:advanced_machine
+N	ic2:resource	14	ic2:reactor_vessel
+N	ic2:resource	15	ic2:silver_block
+N	ic2:resource	2	ic2:lead_ore
+N	ic2:resource	3	ic2:tin_ore
+N	ic2:resource	4	ic2:uranium_ore
+N	ic2:resource	5	ic2:bronze_block
+N	ic2:resource	6	minecraft:copper_block
+N	ic2:resource	7	ic2:lead_block
+N	ic2:resource	8	ic2:steel_block
+N	ic2:resource	9	ic2:tin_block
+N	ic2:rotor_bronze	0	ic2:rotor_bronze
+N	ic2:rotor_carbon	0	ic2:rotor_carbon
+N	ic2:rotor_iron	0	ic2:rotor_iron
+N	ic2:rotor_steel	0	ic2:rotor_steel
+N	ic2:rotor_wood	0	ic2:rotor_wood
+N	ic2:rsh_condensator	0	ic2:rsh_condensator
+N	ic2:rubber_boots	0	ic2:rubber_boots
+N	ic2:rubber_wood	0	ic2:rubber_wood
+N	ic2:sapling	0	ic2:rubber_sapling
+N	ic2:scaffold	0	ic2:wood_scaffold
+N	ic2:scaffold	2	ic2:iron_scaffold
+N	ic2:scanner	0	ic2:scanner
+N	ic2:sheet	0	ic2:resin_sheet
+N	ic2:sheet	1	ic2:rubber_sheet
+N	ic2:sheet	2	ic2:wool_sheet
+N	ic2:single_use_battery	0	ic2:single_use_battery
+N	ic2:solar_helmet	0	ic2:solar_helmet
+N	ic2:static_boots	0	ic2:static_boots
+N	ic2:te	1	ic2:itnt
+N	ic2:te	10	ic2:water_generator
+N	ic2:te	100	ic2:coke_kiln
+N	ic2:te	101	ic2:coke_kiln_hatch
+N	ic2:te	102	ic2:coke_kiln_grate
+N	ic2:te	11	ic2:wind_generator
+N	ic2:te	111	ic2:wooden_storage_box
+N	ic2:te	112	ic2:iron_storage_box
+N	ic2:te	113	ic2:bronze_storage_box
+N	ic2:te	114	ic2:steel_storage_box
+N	ic2:te	115	ic2:iridium_storage_box
+N	ic2:te	12	ic2:electric_heat_generator
+N	ic2:te	13	ic2:fluid_heat_generator
+N	ic2:te	131	ic2:bronze_tank
+N	ic2:te	132	ic2:iron_tank
+N	ic2:te	133	ic2:steel_tank
+N	ic2:te	134	ic2:iridium_tank
+N	ic2:te	14	ic2:rt_heat_generator
+N	ic2:te	15	ic2:solid_heat_generator
+N	ic2:te	16	ic2:electric_kinetic_generator
+N	ic2:te	17	ic2:manual_kinetic_generator
+N	ic2:te	18	ic2:steam_kinetic_generator
+N	ic2:te	19	ic2:stirling_kinetic_generator
+N	ic2:te	20	ic2:water_kinetic_generator
+N	ic2:te	21	ic2:wind_kinetic_generator
+N	ic2:te	22	ic2:nuclear_reactor
+N	ic2:te	23	ic2:reactor_access_hatch
+N	ic2:te	24	ic2:reactor_chamber
+N	ic2:te	25	ic2:reactor_fluid_port
+N	ic2:te	26	ic2:reactor_redstone_port
+N	ic2:te	27	ic2:condenser
+N	ic2:te	28	ic2:fluid_bottler
+N	ic2:te	29	ic2:fluid_distributor
+N	ic2:te	3	ic2:generator
+N	ic2:te	30	ic2:fluid_regulator
+N	ic2:te	31	ic2:liquid_heat_exchanger
+N	ic2:te	32	ic2:pump
+N	ic2:te	33	ic2:solar_distiller
+N	ic2:te	34	ic2:steam_generator
+N	ic2:te	35	ic2:item_buffer
+N	ic2:te	36	ic2:luminator_flat
+N	ic2:te	37	ic2:magnetizer
+N	ic2:te	38	ic2:sorting_machine
+N	ic2:te	39	ic2:teleporter
+N	ic2:te	4	ic2:geo_generator
+N	ic2:te	40	ic2:terraformer
+N	ic2:te	41	ic2:tesla_coil
+N	ic2:te	42	ic2:canner
+N	ic2:te	43	ic2:compressor
+N	ic2:te	44	ic2:electric_furnace
+N	ic2:te	45	ic2:extractor
+N	ic2:te	46	ic2:iron_furnace
+N	ic2:te	47	ic2:macerator
+N	ic2:te	48	ic2:recycler
+N	ic2:te	49	ic2:solid_canner
+N	ic2:te	5	ic2:kinetic_generator
+N	ic2:te	50	ic2:blast_furnace
+N	ic2:te	51	ic2:block_cutter
+N	ic2:te	52	ic2:centrifuge
+N	ic2:te	53	ic2:fermenter
+N	ic2:te	54	ic2:induction_furnace
+N	ic2:te	55	ic2:metal_former
+N	ic2:te	56	ic2:ore_washing_plant
+N	ic2:te	57	ic2:advanced_miner
+N	ic2:te	58	ic2:crop_harvester
+N	ic2:te	59	ic2:cropmatron
+N	ic2:te	6	ic2:rt_generator
+N	ic2:te	60	ic2:miner
+N	ic2:te	61	ic2:matter_generator
+N	ic2:te	62	ic2:pattern_storage
+N	ic2:te	63	ic2:replicator
+N	ic2:te	64	ic2:scanner_machine
+N	ic2:te	65	ic2:energy_o_mat
+N	ic2:te	66	ic2:personal_chest
+N	ic2:te	67	ic2:trade_o_mat
+N	ic2:te	68	ic2:chargepad_batbox
+N	ic2:te	69	ic2:chargepad_cesu
+N	ic2:te	7	ic2:semifluid_generator
+N	ic2:te	70	ic2:chargepad_mfe
+N	ic2:te	71	ic2:chargepad_mfsu
+N	ic2:te	72	ic2:batbox
+N	ic2:te	73	ic2:cesu
+N	ic2:te	74	ic2:mfe
+N	ic2:te	75	ic2:mfsu
+N	ic2:te	76	ic2:electrolyzer
+N	ic2:te	77	ic2:lv_transformer
+N	ic2:te	78	ic2:mv_transformer
+N	ic2:te	79	ic2:hv_transformer
+N	ic2:te	8	ic2:solar_generator
+N	ic2:te	80	ic2:ev_transformer
+N	ic2:te	81	ic2:tank
+N	ic2:te	82	ic2:chunk_loader
+N	ic2:te	83	ic2:item_buffer_2
+N	ic2:te	84	ic2:rci_rsh
+N	ic2:te	85	ic2:rci_lzh
+N	ic2:te	87	ic2:steam_repressurizer
+N	ic2:te	88	ic2:industrial_workbench
+N	ic2:te	89	ic2:batch_crafter
+N	ic2:te	9	ic2:stirling_generator
+N	ic2:te	90	ic2:weighted_fluid_distributor
+N	ic2:te	91	ic2:weighted_item_distributor
+N	ic2:tfbp	0	ic2:tfbp_blank
+N	ic2:tfbp	1	ic2:tfbp_chilling
+N	ic2:tfbp	2	ic2:tfbp_cultivation
+N	ic2:tfbp	3	ic2:tfbp_desertification
+N	ic2:tfbp	4	ic2:tfbp_flatification
+N	ic2:tfbp	5	ic2:tfbp_irrigation
+N	ic2:tfbp	6	ic2:tfbp_mushroom
+N	ic2:thick_neutron_reflector	0	ic2:thick_neutron_reflector
+N	ic2:tool_box	0	ic2:tool_box
+N	ic2:treetap	0	ic2:treetap
+N	ic2:tri_heat_storage	0	ic2:tri_heat_storage
+N	ic2:upgrade	0	ic2:overclocker_upgrade
+N	ic2:upgrade	1	ic2:transformer_upgrade
+N	ic2:upgrade	2	ic2:energy_storage_upgrade
+N	ic2:upgrade	3	ic2:redstone_inverter_upgrade
+N	ic2:upgrade	4	ic2:ejector_upgrade
+N	ic2:upgrade	6	ic2:pulling_upgrade
+N	ic2:upgrade	8	ic2:fluid_ejector_upgrade
+N	ic2:upgrade	9	ic2:fluid_pulling_upgrade
+N	ic2:upgrade_kit	0	ic2:upgrade_kit
+N	ic2:uranium_fuel_rod	0	ic2:uranium_fuel_rod
+N	ic2:weeding_trowel	0	ic2:weeding_trowel
+N	ic2:wind_meter	0	ic2:wind_meter
+N	ic2:wrench	0	ic2:wrench
+N	ic2:wrench_new	0	ic2:wrench_new
+N	minecraft:acacia_boat	0	minecraft:acacia_boat
+N	minecraft:acacia_door	0	minecraft:acacia_door
+N	minecraft:acacia_fence	0	minecraft:acacia_fence
+N	minecraft:acacia_fence_gate	0	minecraft:acacia_fence_gate
+N	minecraft:acacia_stairs	0	minecraft:acacia_stairs
+N	minecraft:activator_rail	0	minecraft:activator_rail
+N	minecraft:anvil	0	minecraft:anvil
+N	minecraft:apple	0	minecraft:apple
+N	minecraft:armor_stand	0	minecraft:armor_stand
+N	minecraft:arrow	0	minecraft:arrow
+N	minecraft:baked_potato	0	minecraft:baked_potato
+N	minecraft:banner	0	minecraft:black_banner
+N	minecraft:banner	1	minecraft:red_banner
+N	minecraft:banner	10	minecraft:lime_banner
+N	minecraft:banner	11	minecraft:yellow_banner
+N	minecraft:banner	12	minecraft:light_blue_banner
+N	minecraft:banner	13	minecraft:magenta_banner
+N	minecraft:banner	14	minecraft:orange_banner
+N	minecraft:banner	15	minecraft:white_banner
+N	minecraft:banner	2	minecraft:green_banner
+N	minecraft:banner	3	minecraft:brown_banner
+N	minecraft:banner	4	minecraft:blue_banner
+N	minecraft:banner	5	minecraft:purple_banner
+N	minecraft:banner	6	minecraft:cyan_banner
+N	minecraft:banner	7	minecraft:light_gray_banner
+N	minecraft:banner	8	minecraft:gray_banner
+N	minecraft:banner	9	minecraft:pink_banner
+N	minecraft:beacon	0	minecraft:beacon
+N	minecraft:bed	0	minecraft:white_bed
+N	minecraft:bed	1	minecraft:orange_bed
+N	minecraft:bed	10	minecraft:purple_bed
+N	minecraft:bed	11	minecraft:blue_bed
+N	minecraft:bed	12	minecraft:brown_bed
+N	minecraft:bed	13	minecraft:green_bed
+N	minecraft:bed	14	minecraft:red_bed
+N	minecraft:bed	15	minecraft:black_bed
+N	minecraft:bed	2	minecraft:magenta_bed
+N	minecraft:bed	3	minecraft:light_blue_bed
+N	minecraft:bed	4	minecraft:yellow_bed
+N	minecraft:bed	5	minecraft:lime_bed
+N	minecraft:bed	6	minecraft:pink_bed
+N	minecraft:bed	7	minecraft:gray_bed
+N	minecraft:bed	8	minecraft:light_gray_bed
+N	minecraft:bed	9	minecraft:cyan_bed
+N	minecraft:beef	0	minecraft:beef
+N	minecraft:beetroot	0	minecraft:beetroot
+N	minecraft:beetroot_seeds	0	minecraft:beetroot_seeds
+N	minecraft:beetroot_soup	0	minecraft:beetroot_soup
+N	minecraft:birch_boat	0	minecraft:birch_boat
+N	minecraft:birch_door	0	minecraft:birch_door
+N	minecraft:birch_fence	0	minecraft:birch_fence
+N	minecraft:birch_fence_gate	0	minecraft:birch_fence_gate
+N	minecraft:birch_stairs	0	minecraft:birch_stairs
+N	minecraft:black_glazed_terracotta	0	minecraft:black_glazed_terracotta
+N	minecraft:blaze_powder	0	minecraft:blaze_powder
+N	minecraft:blaze_rod	0	minecraft:blaze_rod
+N	minecraft:blue_glazed_terracotta	0	minecraft:blue_glazed_terracotta
+N	minecraft:boat	0	minecraft:oak_boat
+N	minecraft:bone	0	minecraft:bone
+N	minecraft:bone_block	0	minecraft:bone_block
+N	minecraft:book	0	minecraft:book
+N	minecraft:bookshelf	0	minecraft:bookshelf
+N	minecraft:bow	0	minecraft:bow
+N	minecraft:bowl	0	minecraft:bowl
+N	minecraft:bread	0	minecraft:bread
+N	minecraft:brewing_stand	0	minecraft:brewing_stand
+N	minecraft:brick	0	minecraft:brick
+N	minecraft:brick_block	0	minecraft:bricks
+N	minecraft:brick_stairs	0	minecraft:brick_stairs
+N	minecraft:brown_glazed_terracotta	0	minecraft:brown_glazed_terracotta
+N	minecraft:brown_mushroom	0	minecraft:brown_mushroom
+N	minecraft:bucket	0	minecraft:bucket
+N	minecraft:cactus	0	minecraft:cactus
+N	minecraft:cake	0	minecraft:cake
+N	minecraft:carpet	0	minecraft:white_carpet
+N	minecraft:carpet	1	minecraft:orange_carpet
+N	minecraft:carpet	10	minecraft:purple_carpet
+N	minecraft:carpet	11	minecraft:blue_carpet
+N	minecraft:carpet	12	minecraft:brown_carpet
+N	minecraft:carpet	13	minecraft:green_carpet
+N	minecraft:carpet	14	minecraft:red_carpet
+N	minecraft:carpet	15	minecraft:black_carpet
+N	minecraft:carpet	2	minecraft:magenta_carpet
+N	minecraft:carpet	3	minecraft:light_blue_carpet
+N	minecraft:carpet	4	minecraft:yellow_carpet
+N	minecraft:carpet	5	minecraft:lime_carpet
+N	minecraft:carpet	6	minecraft:pink_carpet
+N	minecraft:carpet	7	minecraft:gray_carpet
+N	minecraft:carpet	8	minecraft:light_gray_carpet
+N	minecraft:carpet	9	minecraft:cyan_carpet
+N	minecraft:carrot	0	minecraft:carrot
+N	minecraft:carrot_on_a_stick	0	minecraft:carrot_on_a_stick
+N	minecraft:cauldron	0	minecraft:cauldron
+N	minecraft:chest	0	minecraft:chest
+N	minecraft:chest_minecart	0	minecraft:chest_minecart
+N	minecraft:chicken	0	minecraft:chicken
+N	minecraft:chorus_fruit_popped	0	minecraft:popped_chorus_fruit
+N	minecraft:clay	0	minecraft:clay
+N	minecraft:clay_ball	0	minecraft:clay_ball
+N	minecraft:clock	0	minecraft:clock
+N	minecraft:coal	0	minecraft:coal
+N	minecraft:coal	1	minecraft:charcoal
+N	minecraft:coal_block	0	minecraft:coal_block
+N	minecraft:cobblestone	0	minecraft:cobblestone
+N	minecraft:cobblestone_wall	0	minecraft:cobblestone_wall
+N	minecraft:cobblestone_wall	1	minecraft:mossy_cobblestone_wall
+N	minecraft:comparator	0	minecraft:comparator
+N	minecraft:compass	0	minecraft:compass
+N	minecraft:concrete_powder	0	minecraft:white_concrete_powder
+N	minecraft:concrete_powder	1	minecraft:orange_concrete_powder
+N	minecraft:concrete_powder	10	minecraft:purple_concrete_powder
+N	minecraft:concrete_powder	11	minecraft:blue_concrete_powder
+N	minecraft:concrete_powder	12	minecraft:brown_concrete_powder
+N	minecraft:concrete_powder	13	minecraft:green_concrete_powder
+N	minecraft:concrete_powder	14	minecraft:red_concrete_powder
+N	minecraft:concrete_powder	15	minecraft:black_concrete_powder
+N	minecraft:concrete_powder	2	minecraft:magenta_concrete_powder
+N	minecraft:concrete_powder	3	minecraft:light_blue_concrete_powder
+N	minecraft:concrete_powder	4	minecraft:yellow_concrete_powder
+N	minecraft:concrete_powder	5	minecraft:lime_concrete_powder
+N	minecraft:concrete_powder	6	minecraft:pink_concrete_powder
+N	minecraft:concrete_powder	7	minecraft:gray_concrete_powder
+N	minecraft:concrete_powder	8	minecraft:light_gray_concrete_powder
+N	minecraft:concrete_powder	9	minecraft:cyan_concrete_powder
+N	minecraft:cooked_beef	0	minecraft:cooked_beef
+N	minecraft:cooked_chicken	0	minecraft:cooked_chicken
+N	minecraft:cooked_fish	0	minecraft:cooked_cod
+N	minecraft:cooked_fish	1	minecraft:cooked_salmon
+N	minecraft:cooked_mutton	0	minecraft:cooked_mutton
+N	minecraft:cooked_porkchop	0	minecraft:cooked_porkchop
+N	minecraft:cooked_rabbit	0	minecraft:cooked_rabbit
+N	minecraft:cookie	0	minecraft:cookie
+N	minecraft:crafting_table	0	minecraft:crafting_table
+N	minecraft:cyan_glazed_terracotta	0	minecraft:cyan_glazed_terracotta
+N	minecraft:dark_oak_boat	0	minecraft:dark_oak_boat
+N	minecraft:dark_oak_door	0	minecraft:dark_oak_door
+N	minecraft:dark_oak_fence	0	minecraft:dark_oak_fence
+N	minecraft:dark_oak_fence_gate	0	minecraft:dark_oak_fence_gate
+N	minecraft:dark_oak_stairs	0	minecraft:dark_oak_stairs
+N	minecraft:daylight_detector	0	minecraft:daylight_detector
+N	minecraft:detector_rail	0	minecraft:detector_rail
+N	minecraft:diamond	0	minecraft:diamond
+N	minecraft:diamond_axe	0	minecraft:diamond_axe
+N	minecraft:diamond_block	0	minecraft:diamond_block
+N	minecraft:diamond_boots	0	minecraft:diamond_boots
+N	minecraft:diamond_chestplate	0	minecraft:diamond_chestplate
+N	minecraft:diamond_helmet	0	minecraft:diamond_helmet
+N	minecraft:diamond_hoe	0	minecraft:diamond_hoe
+N	minecraft:diamond_horse_armor	0	minecraft:diamond_horse_armor
+N	minecraft:diamond_leggings	0	minecraft:diamond_leggings
+N	minecraft:diamond_pickaxe	0	minecraft:diamond_pickaxe
+N	minecraft:diamond_shovel	0	minecraft:diamond_shovel
+N	minecraft:diamond_sword	0	minecraft:diamond_sword
+N	minecraft:dirt	0	minecraft:dirt
+N	minecraft:dirt	1	minecraft:coarse_dirt
+N	minecraft:dispenser	0	minecraft:dispenser
+N	minecraft:double_plant	0	minecraft:sunflower
+N	minecraft:double_plant	1	minecraft:lilac
+N	minecraft:double_plant	4	minecraft:rose_bush
+N	minecraft:double_plant	5	minecraft:peony
+N	minecraft:dropper	0	minecraft:dropper
+N	minecraft:dye	0	minecraft:ink_sac
+N	minecraft:dye	1	minecraft:red_dye
+N	minecraft:dye	10	minecraft:lime_dye
+N	minecraft:dye	11	minecraft:yellow_dye
+N	minecraft:dye	12	minecraft:light_blue_dye
+N	minecraft:dye	13	minecraft:magenta_dye
+N	minecraft:dye	14	minecraft:orange_dye
+N	minecraft:dye	15	minecraft:bone_meal
+N	minecraft:dye	2	minecraft:green_dye
+N	minecraft:dye	3	minecraft:cocoa_beans
+N	minecraft:dye	4	minecraft:lapis_lazuli
+N	minecraft:dye	5	minecraft:purple_dye
+N	minecraft:dye	6	minecraft:cyan_dye
+N	minecraft:dye	7	minecraft:light_gray_dye
+N	minecraft:dye	8	minecraft:gray_dye
+N	minecraft:dye	9	minecraft:pink_dye
+N	minecraft:egg	0	minecraft:egg
+N	minecraft:emerald	0	minecraft:emerald
+N	minecraft:emerald_block	0	minecraft:emerald_block
+N	minecraft:enchanted_book	0	minecraft:enchanted_book
+N	minecraft:enchanting_table	0	minecraft:enchanting_table
+N	minecraft:end_bricks	0	minecraft:end_stone_bricks
+N	minecraft:end_crystal	0	minecraft:end_crystal
+N	minecraft:end_rod	0	minecraft:end_rod
+N	minecraft:end_stone	0	minecraft:end_stone
+N	minecraft:ender_chest	0	minecraft:ender_chest
+N	minecraft:ender_eye	0	minecraft:ender_eye
+N	minecraft:ender_pearl	0	minecraft:ender_pearl
+N	minecraft:feather	0	minecraft:feather
+N	minecraft:fence	0	minecraft:oak_fence
+N	minecraft:fence_gate	0	minecraft:oak_fence_gate
+N	minecraft:fermented_spider_eye	0	minecraft:fermented_spider_eye
+N	minecraft:fire_charge	0	minecraft:fire_charge
+N	minecraft:fish	0	minecraft:cod
+N	minecraft:fish	1	minecraft:salmon
+N	minecraft:fishing_rod	0	minecraft:fishing_rod
+N	minecraft:flint	0	minecraft:flint
+N	minecraft:flint_and_steel	0	minecraft:flint_and_steel
+N	minecraft:flower_pot	0	minecraft:flower_pot
+N	minecraft:furnace	0	minecraft:furnace
+N	minecraft:furnace_minecart	0	minecraft:furnace_minecart
+N	minecraft:ghast_tear	0	minecraft:ghast_tear
+N	minecraft:glass	0	minecraft:glass
+N	minecraft:glass_bottle	0	minecraft:glass_bottle
+N	minecraft:glass_pane	0	minecraft:glass_pane
+N	minecraft:glowstone	0	minecraft:glowstone
+N	minecraft:glowstone_dust	0	minecraft:glowstone_dust
+N	minecraft:gold_block	0	minecraft:gold_block
+N	minecraft:gold_ingot	0	minecraft:gold_ingot
+N	minecraft:gold_nugget	0	minecraft:gold_nugget
+N	minecraft:gold_ore	0	minecraft:gold_ore
+N	minecraft:golden_apple	0	minecraft:golden_apple
+N	minecraft:golden_apple	1	minecraft:enchanted_golden_apple
+N	minecraft:golden_axe	0	minecraft:golden_axe
+N	minecraft:golden_boots	0	minecraft:golden_boots
+N	minecraft:golden_carrot	0	minecraft:golden_carrot
+N	minecraft:golden_chestplate	0	minecraft:golden_chestplate
+N	minecraft:golden_helmet	0	minecraft:golden_helmet
+N	minecraft:golden_hoe	0	minecraft:golden_hoe
+N	minecraft:golden_horse_armor	0	minecraft:golden_horse_armor
+N	minecraft:golden_leggings	0	minecraft:golden_leggings
+N	minecraft:golden_pickaxe	0	minecraft:golden_pickaxe
+N	minecraft:golden_rail	0	minecraft:powered_rail
+N	minecraft:golden_shovel	0	minecraft:golden_shovel
+N	minecraft:golden_sword	0	minecraft:golden_sword
+N	minecraft:grass	0	minecraft:grass_block
+N	minecraft:gravel	0	minecraft:gravel
+N	minecraft:gray_glazed_terracotta	0	minecraft:gray_glazed_terracotta
+N	minecraft:green_glazed_terracotta	0	minecraft:green_glazed_terracotta
+N	minecraft:gunpowder	0	minecraft:gunpowder
+N	minecraft:hardened_clay	0	minecraft:terracotta
+N	minecraft:hay_block	0	minecraft:hay_block
+N	minecraft:heavy_weighted_pressure_plate	0	minecraft:heavy_weighted_pressure_plate
+N	minecraft:hopper	0	minecraft:hopper
+N	minecraft:hopper_minecart	0	minecraft:hopper_minecart
+N	minecraft:ice	0	minecraft:ice
+N	minecraft:iron_axe	0	minecraft:iron_axe
+N	minecraft:iron_bars	0	minecraft:iron_bars
+N	minecraft:iron_block	0	minecraft:iron_block
+N	minecraft:iron_boots	0	minecraft:iron_boots
+N	minecraft:iron_chestplate	0	minecraft:iron_chestplate
+N	minecraft:iron_door	0	minecraft:iron_door
+N	minecraft:iron_helmet	0	minecraft:iron_helmet
+N	minecraft:iron_hoe	0	minecraft:iron_hoe
+N	minecraft:iron_horse_armor	0	minecraft:iron_horse_armor
+N	minecraft:iron_ingot	0	minecraft:iron_ingot
+N	minecraft:iron_leggings	0	minecraft:iron_leggings
+N	minecraft:iron_nugget	0	minecraft:iron_nugget
+N	minecraft:iron_ore	0	minecraft:iron_ore
+N	minecraft:iron_pickaxe	0	minecraft:iron_pickaxe
+N	minecraft:iron_shovel	0	minecraft:iron_shovel
+N	minecraft:iron_sword	0	minecraft:iron_sword
+N	minecraft:iron_trapdoor	0	minecraft:iron_trapdoor
+N	minecraft:item_frame	0	minecraft:item_frame
+N	minecraft:jukebox	0	minecraft:jukebox
+N	minecraft:jungle_boat	0	minecraft:jungle_boat
+N	minecraft:jungle_door	0	minecraft:jungle_door
+N	minecraft:jungle_fence	0	minecraft:jungle_fence
+N	minecraft:jungle_fence_gate	0	minecraft:jungle_fence_gate
+N	minecraft:jungle_stairs	0	minecraft:jungle_stairs
+N	minecraft:ladder	0	minecraft:ladder
+N	minecraft:lapis_block	0	minecraft:lapis_block
+N	minecraft:lava_bucket	0	minecraft:lava_bucket
+N	minecraft:lead	0	minecraft:lead
+N	minecraft:leather	0	minecraft:leather
+N	minecraft:leather_boots	0	minecraft:leather_boots
+N	minecraft:leather_chestplate	0	minecraft:leather_chestplate
+N	minecraft:leather_helmet	0	minecraft:leather_helmet
+N	minecraft:leather_leggings	0	minecraft:leather_leggings
+N	minecraft:lever	0	minecraft:lever
+N	minecraft:light_blue_glazed_terracotta	0	minecraft:light_blue_glazed_terracotta
+N	minecraft:light_weighted_pressure_plate	0	minecraft:light_weighted_pressure_plate
+N	minecraft:lime_glazed_terracotta	0	minecraft:lime_glazed_terracotta
+N	minecraft:lit_pumpkin	0	minecraft:jack_o_lantern
+N	minecraft:log2	0	minecraft:acacia_log
+N	minecraft:log2	1	minecraft:dark_oak_log
+N	minecraft:log	0	minecraft:oak_log
+N	minecraft:log	1	minecraft:spruce_log
+N	minecraft:log	2	minecraft:birch_log
+N	minecraft:log	3	minecraft:jungle_log
+N	minecraft:magenta_glazed_terracotta	0	minecraft:magenta_glazed_terracotta
+N	minecraft:magma	0	minecraft:magma_block
+N	minecraft:magma_cream	0	minecraft:magma_cream
+N	minecraft:map	0	minecraft:map
+N	minecraft:melon	0	minecraft:melon_slice
+N	minecraft:melon_block	0	minecraft:melon
+N	minecraft:melon_seeds	0	minecraft:melon_seeds
+N	minecraft:milk_bucket	0	minecraft:milk_bucket
+N	minecraft:minecart	0	minecraft:minecart
+N	minecraft:mossy_cobblestone	0	minecraft:mossy_cobblestone
+N	minecraft:mushroom_stew	0	minecraft:mushroom_stew
+N	minecraft:name_tag	0	minecraft:name_tag
+N	minecraft:nether_brick	0	minecraft:nether_bricks
+N	minecraft:nether_brick_fence	0	minecraft:nether_brick_fence
+N	minecraft:nether_brick_stairs	0	minecraft:nether_brick_stairs
+N	minecraft:nether_star	0	minecraft:nether_star
+N	minecraft:nether_wart	0	minecraft:nether_wart
+N	minecraft:nether_wart_block	0	minecraft:nether_wart_block
+N	minecraft:netherbrick	0	minecraft:nether_brick
+N	minecraft:netherrack	0	minecraft:netherrack
+N	minecraft:noteblock	0	minecraft:note_block
+N	minecraft:oak_stairs	0	minecraft:oak_stairs
+N	minecraft:observer	0	minecraft:observer
+N	minecraft:obsidian	0	minecraft:obsidian
+N	minecraft:orange_glazed_terracotta	0	minecraft:orange_glazed_terracotta
+N	minecraft:packed_ice	0	minecraft:packed_ice
+N	minecraft:painting	0	minecraft:painting
+N	minecraft:paper	0	minecraft:paper
+N	minecraft:pink_glazed_terracotta	0	minecraft:pink_glazed_terracotta
+N	minecraft:piston	0	minecraft:piston
+N	minecraft:planks	0	minecraft:oak_planks
+N	minecraft:planks	1	minecraft:spruce_planks
+N	minecraft:planks	2	minecraft:birch_planks
+N	minecraft:planks	3	minecraft:jungle_planks
+N	minecraft:planks	4	minecraft:acacia_planks
+N	minecraft:planks	5	minecraft:dark_oak_planks
+N	minecraft:poisonous_potato	0	minecraft:poisonous_potato
+N	minecraft:porkchop	0	minecraft:porkchop
+N	minecraft:potato	0	minecraft:potato
+N	minecraft:prismarine	0	minecraft:prismarine
+N	minecraft:prismarine	1	minecraft:prismarine_bricks
+N	minecraft:prismarine	2	minecraft:dark_prismarine
+N	minecraft:prismarine_crystals	0	minecraft:prismarine_crystals
+N	minecraft:prismarine_shard	0	minecraft:prismarine_shard
+N	minecraft:pumpkin	0	minecraft:pumpkin
+N	minecraft:pumpkin_pie	0	minecraft:pumpkin_pie
+N	minecraft:pumpkin_seeds	0	minecraft:pumpkin_seeds
+N	minecraft:purple_glazed_terracotta	0	minecraft:purple_glazed_terracotta
+N	minecraft:purple_shulker_box	0	minecraft:purple_shulker_box
+N	minecraft:purpur_block	0	minecraft:purpur_block
+N	minecraft:purpur_pillar	0	minecraft:purpur_pillar
+N	minecraft:purpur_slab	0	minecraft:purpur_slab
+N	minecraft:purpur_stairs	0	minecraft:purpur_stairs
+N	minecraft:quartz	0	minecraft:quartz
+N	minecraft:quartz_block	0	minecraft:quartz_block
+N	minecraft:quartz_block	1	minecraft:chiseled_quartz_block
+N	minecraft:quartz_block	2	minecraft:quartz_pillar
+N	minecraft:quartz_stairs	0	minecraft:quartz_stairs
+N	minecraft:rabbit_hide	0	minecraft:rabbit_hide
+N	minecraft:rabbit_stew	0	minecraft:rabbit_stew
+N	minecraft:rail	0	minecraft:rail
+N	minecraft:record_13	0	minecraft:music_disc_13
+N	minecraft:record_cat	0	minecraft:music_disc_cat
+N	minecraft:red_flower	0	minecraft:poppy
+N	minecraft:red_flower	1	minecraft:blue_orchid
+N	minecraft:red_flower	2	minecraft:allium
+N	minecraft:red_flower	3	minecraft:azure_bluet
+N	minecraft:red_flower	4	minecraft:red_tulip
+N	minecraft:red_flower	5	minecraft:orange_tulip
+N	minecraft:red_flower	6	minecraft:white_tulip
+N	minecraft:red_flower	7	minecraft:pink_tulip
+N	minecraft:red_flower	8	minecraft:oxeye_daisy
+N	minecraft:red_glazed_terracotta	0	minecraft:red_glazed_terracotta
+N	minecraft:red_mushroom	0	minecraft:red_mushroom
+N	minecraft:red_nether_brick	0	minecraft:red_nether_bricks
+N	minecraft:red_sandstone	0	minecraft:red_sandstone
+N	minecraft:red_sandstone	1	minecraft:chiseled_red_sandstone
+N	minecraft:red_sandstone	2	minecraft:cut_red_sandstone
+N	minecraft:red_sandstone_stairs	0	minecraft:red_sandstone_stairs
+N	minecraft:redstone	0	minecraft:redstone
+N	minecraft:redstone_block	0	minecraft:redstone_block
+N	minecraft:redstone_lamp	0	minecraft:redstone_lamp
+N	minecraft:redstone_torch	0	minecraft:redstone_torch
+N	minecraft:reeds	0	minecraft:sugar_cane
+N	minecraft:repeater	0	minecraft:repeater
+N	minecraft:rotten_flesh	0	minecraft:rotten_flesh
+N	minecraft:saddle	0	minecraft:saddle
+N	minecraft:sand	0	minecraft:sand
+N	minecraft:sand	1	minecraft:red_sand
+N	minecraft:sandstone	0	minecraft:sandstone
+N	minecraft:sandstone	1	minecraft:chiseled_sandstone
+N	minecraft:sandstone	2	minecraft:cut_sandstone
+N	minecraft:sandstone_stairs	0	minecraft:sandstone_stairs
+N	minecraft:sapling	0	minecraft:oak_sapling
+N	minecraft:sapling	1	minecraft:spruce_sapling
+N	minecraft:sapling	2	minecraft:birch_sapling
+N	minecraft:sapling	3	minecraft:jungle_sapling
+N	minecraft:sapling	4	minecraft:acacia_sapling
+N	minecraft:sapling	5	minecraft:dark_oak_sapling
+N	minecraft:sea_lantern	0	minecraft:sea_lantern
+N	minecraft:shears	0	minecraft:shears
+N	minecraft:shield	0	minecraft:shield
+N	minecraft:shulker_shell	0	minecraft:shulker_shell
+N	minecraft:sign	0	minecraft:oak_sign
+N	minecraft:silver_glazed_terracotta	0	minecraft:light_gray_glazed_terracotta
+N	minecraft:slime	0	minecraft:slime_block
+N	minecraft:slime_ball	0	minecraft:slime_ball
+N	minecraft:snow	0	minecraft:snow_block
+N	minecraft:snow_layer	0	minecraft:snow
+N	minecraft:snowball	0	minecraft:snowball
+N	minecraft:soul_sand	0	minecraft:soul_sand
+N	minecraft:speckled_melon	0	minecraft:glistering_melon_slice
+N	minecraft:spectral_arrow	0	minecraft:spectral_arrow
+N	minecraft:spider_eye	0	minecraft:spider_eye
+N	minecraft:sponge	0	minecraft:sponge
+N	minecraft:sponge	1	minecraft:wet_sponge
+N	minecraft:spruce_boat	0	minecraft:spruce_boat
+N	minecraft:spruce_door	0	minecraft:spruce_door
+N	minecraft:spruce_fence	0	minecraft:spruce_fence
+N	minecraft:spruce_fence_gate	0	minecraft:spruce_fence_gate
+N	minecraft:spruce_stairs	0	minecraft:spruce_stairs
+N	minecraft:stained_glass	0	minecraft:white_stained_glass
+N	minecraft:stained_glass	1	minecraft:orange_stained_glass
+N	minecraft:stained_glass	10	minecraft:purple_stained_glass
+N	minecraft:stained_glass	11	minecraft:blue_stained_glass
+N	minecraft:stained_glass	12	minecraft:brown_stained_glass
+N	minecraft:stained_glass	13	minecraft:green_stained_glass
+N	minecraft:stained_glass	14	minecraft:red_stained_glass
+N	minecraft:stained_glass	15	minecraft:black_stained_glass
+N	minecraft:stained_glass	2	minecraft:magenta_stained_glass
+N	minecraft:stained_glass	3	minecraft:light_blue_stained_glass
+N	minecraft:stained_glass	4	minecraft:yellow_stained_glass
+N	minecraft:stained_glass	5	minecraft:lime_stained_glass
+N	minecraft:stained_glass	6	minecraft:pink_stained_glass
+N	minecraft:stained_glass	7	minecraft:gray_stained_glass
+N	minecraft:stained_glass	8	minecraft:light_gray_stained_glass
+N	minecraft:stained_glass	9	minecraft:cyan_stained_glass
+N	minecraft:stained_glass_pane	0	minecraft:white_stained_glass_pane
+N	minecraft:stained_glass_pane	1	minecraft:orange_stained_glass_pane
+N	minecraft:stained_glass_pane	10	minecraft:purple_stained_glass_pane
+N	minecraft:stained_glass_pane	11	minecraft:blue_stained_glass_pane
+N	minecraft:stained_glass_pane	12	minecraft:brown_stained_glass_pane
+N	minecraft:stained_glass_pane	13	minecraft:green_stained_glass_pane
+N	minecraft:stained_glass_pane	14	minecraft:red_stained_glass_pane
+N	minecraft:stained_glass_pane	15	minecraft:black_stained_glass_pane
+N	minecraft:stained_glass_pane	2	minecraft:magenta_stained_glass_pane
+N	minecraft:stained_glass_pane	3	minecraft:light_blue_stained_glass_pane
+N	minecraft:stained_glass_pane	4	minecraft:yellow_stained_glass_pane
+N	minecraft:stained_glass_pane	5	minecraft:lime_stained_glass_pane
+N	minecraft:stained_glass_pane	6	minecraft:pink_stained_glass_pane
+N	minecraft:stained_glass_pane	7	minecraft:gray_stained_glass_pane
+N	minecraft:stained_glass_pane	8	minecraft:light_gray_stained_glass_pane
+N	minecraft:stained_glass_pane	9	minecraft:cyan_stained_glass_pane
+N	minecraft:stained_hardened_clay	0	minecraft:white_terracotta
+N	minecraft:stained_hardened_clay	1	minecraft:orange_terracotta
+N	minecraft:stained_hardened_clay	10	minecraft:purple_terracotta
+N	minecraft:stained_hardened_clay	11	minecraft:blue_terracotta
+N	minecraft:stained_hardened_clay	12	minecraft:brown_terracotta
+N	minecraft:stained_hardened_clay	13	minecraft:green_terracotta
+N	minecraft:stained_hardened_clay	14	minecraft:red_terracotta
+N	minecraft:stained_hardened_clay	15	minecraft:black_terracotta
+N	minecraft:stained_hardened_clay	2	minecraft:magenta_terracotta
+N	minecraft:stained_hardened_clay	3	minecraft:light_blue_terracotta
+N	minecraft:stained_hardened_clay	4	minecraft:yellow_terracotta
+N	minecraft:stained_hardened_clay	5	minecraft:lime_terracotta
+N	minecraft:stained_hardened_clay	6	minecraft:pink_terracotta
+N	minecraft:stained_hardened_clay	7	minecraft:gray_terracotta
+N	minecraft:stained_hardened_clay	8	minecraft:light_gray_terracotta
+N	minecraft:stained_hardened_clay	9	minecraft:cyan_terracotta
+N	minecraft:stick	0	minecraft:stick
+N	minecraft:sticky_piston	0	minecraft:sticky_piston
+N	minecraft:stone	0	minecraft:stone
+N	minecraft:stone	1	minecraft:granite
+N	minecraft:stone	2	minecraft:polished_granite
+N	minecraft:stone	3	minecraft:diorite
+N	minecraft:stone	4	minecraft:polished_diorite
+N	minecraft:stone	5	minecraft:andesite
+N	minecraft:stone	6	minecraft:polished_andesite
+N	minecraft:stone_axe	0	minecraft:stone_axe
+N	minecraft:stone_brick_stairs	0	minecraft:stone_brick_stairs
+N	minecraft:stone_button	0	minecraft:stone_button
+N	minecraft:stone_hoe	0	minecraft:stone_hoe
+N	minecraft:stone_pickaxe	0	minecraft:stone_pickaxe
+N	minecraft:stone_pressure_plate	0	minecraft:stone_pressure_plate
+N	minecraft:stone_shovel	0	minecraft:stone_shovel
+N	minecraft:stone_slab2	0	minecraft:red_sandstone_slab
+N	minecraft:stone_slab	0	minecraft:smooth_stone_slab
+N	minecraft:stone_slab	1	minecraft:sandstone_slab
+N	minecraft:stone_slab	3	minecraft:cobblestone_slab
+N	minecraft:stone_slab	4	minecraft:brick_slab
+N	minecraft:stone_slab	5	minecraft:stone_brick_slab
+N	minecraft:stone_slab	6	minecraft:nether_brick_slab
+N	minecraft:stone_slab	7	minecraft:quartz_slab
+N	minecraft:stone_stairs	0	minecraft:cobblestone_stairs
+N	minecraft:stone_sword	0	minecraft:stone_sword
+N	minecraft:stonebrick	0	minecraft:stone_bricks
+N	minecraft:stonebrick	1	minecraft:mossy_stone_bricks
+N	minecraft:stonebrick	2	minecraft:cracked_stone_bricks
+N	minecraft:stonebrick	3	minecraft:chiseled_stone_bricks
+N	minecraft:string	0	minecraft:string
+N	minecraft:sugar	0	minecraft:sugar
+N	minecraft:tallgrass	0	minecraft:short_grass
+N	minecraft:tnt	0	minecraft:tnt
+N	minecraft:tnt_minecart	0	minecraft:tnt_minecart
+N	minecraft:torch	0	minecraft:torch
+N	minecraft:trapdoor	0	minecraft:oak_trapdoor
+N	minecraft:trapped_chest	0	minecraft:trapped_chest
+N	minecraft:tripwire_hook	0	minecraft:tripwire_hook
+N	minecraft:vine	0	minecraft:vine
+N	minecraft:water_bucket	0	minecraft:water_bucket
+N	minecraft:waterlily	0	minecraft:lily_pad
+N	minecraft:wheat	0	minecraft:wheat
+N	minecraft:wheat_seeds	0	minecraft:wheat_seeds
+N	minecraft:white_glazed_terracotta	0	minecraft:white_glazed_terracotta
+N	minecraft:wooden_axe	0	minecraft:wooden_axe
+N	minecraft:wooden_button	0	minecraft:oak_button
+N	minecraft:wooden_door	0	minecraft:oak_door
+N	minecraft:wooden_hoe	0	minecraft:wooden_hoe
+N	minecraft:wooden_pickaxe	0	minecraft:wooden_pickaxe
+N	minecraft:wooden_pressure_plate	0	minecraft:oak_pressure_plate
+N	minecraft:wooden_shovel	0	minecraft:wooden_shovel
+N	minecraft:wooden_slab	0	minecraft:oak_slab
+N	minecraft:wooden_slab	1	minecraft:spruce_slab
+N	minecraft:wooden_slab	2	minecraft:birch_slab
+N	minecraft:wooden_slab	3	minecraft:jungle_slab
+N	minecraft:wooden_slab	4	minecraft:acacia_slab
+N	minecraft:wooden_slab	5	minecraft:dark_oak_slab
+N	minecraft:wooden_sword	0	minecraft:wooden_sword
+N	minecraft:wool	0	minecraft:white_wool
+N	minecraft:wool	1	minecraft:orange_wool
+N	minecraft:wool	10	minecraft:purple_wool
+N	minecraft:wool	11	minecraft:blue_wool
+N	minecraft:wool	12	minecraft:brown_wool
+N	minecraft:wool	13	minecraft:green_wool
+N	minecraft:wool	14	minecraft:red_wool
+N	minecraft:wool	15	minecraft:black_wool
+N	minecraft:wool	2	minecraft:magenta_wool
+N	minecraft:wool	3	minecraft:light_blue_wool
+N	minecraft:wool	4	minecraft:yellow_wool
+N	minecraft:wool	5	minecraft:lime_wool
+N	minecraft:wool	6	minecraft:pink_wool
+N	minecraft:wool	7	minecraft:gray_wool
+N	minecraft:wool	8	minecraft:light_gray_wool
+N	minecraft:wool	9	minecraft:cyan_wool
+N	minecraft:writable_book	0	minecraft:writable_book
+N	minecraft:yellow_flower	0	minecraft:dandelion
+N	minecraft:yellow_glazed_terracotta	0	minecraft:yellow_glazed_terracotta
+A	Fluid:ic2coolant	166
+A	Fluid:lava	47,168,719
+A	Fluid:water	46,169,946
+A	OreDict:blockBronze	307
+A	OreDict:blockCopper	308
+A	OreDict:blockLead	309
+A	OreDict:blockSteel	310
+A	OreDict:blockTin	311
+A	OreDict:chestWood	549
+A	OreDict:circuitAdvanced	71
+A	OreDict:circuitBasic	60
+A	OreDict:craftingToolForgeHammer	171
+A	OreDict:craftingToolWireCutter	114
+A	OreDict:crushedCopper	106
+A	OreDict:crushedGold	107
+A	OreDict:crushedIron	108
+A	OreDict:crushedLead	109
+A	OreDict:crushedPurifiedCopper	278
+A	OreDict:crushedPurifiedGold	279
+A	OreDict:crushedPurifiedIron	280
+A	OreDict:crushedPurifiedLead	281
+A	OreDict:crushedPurifiedSilver	282
+A	OreDict:crushedPurifiedTin	283
+A	OreDict:crushedPurifiedUranium	284
+A	OreDict:crushedSilver	110
+A	OreDict:crushedTin	111
+A	OreDict:crushedUranium	112
+A	OreDict:dustClay	120
+A	OreDict:dustCoal	131
+A	OreDict:dustCopper|ic2:crushed#copper|ic2:purified#copper	106,149,278
+A	OreDict:dustDiamond	150
+A	OreDict:dustHydratedCoal	142
+A	OreDict:dustIron	153
+A	OreDict:dustLapis	154
+A	OreDict:dustLead	121
+A	OreDict:dustObsidian	123
+A	OreDict:dustSiliconDioxide	124
+A	OreDict:dustSilver	125
+A	OreDict:dustStone	126
+A	OreDict:dustSulfur	127
+A	OreDict:dustTin	128
+A	OreDict:dustTin|ic2:crushed#tin|ic2:purified#tin	111,128,283
+A	OreDict:dyeBlack	617
+A	OreDict:dyeBlue	627
+A	OreDict:dyeBrown	626
+A	OreDict:dyeCyan	629
+A	OreDict:dyeGray	631
+A	OreDict:dyeGreen	625
+A	OreDict:dyeLightBlue	621
+A	OreDict:dyeLightGray	630
+A	OreDict:dyeLime	619
+A	OreDict:dyeMagenta	622
+A	OreDict:dyeOrange	623
+A	OreDict:dyePink	632
+A	OreDict:dyePurple	628
+A	OreDict:dyeRed	618
+A	OreDict:dyeWhite	624
+A	OreDict:dyeYellow	620
+A	OreDict:enderpearl	644
+A	OreDict:gemDiamond	70,597
+A	OreDict:gemEmerald	634
+A	OreDict:gemIridium	200
+A	OreDict:ingotBronze	183
+A	OreDict:ingotCopper	184
+A	OreDict:ingotIron	702
+A	OreDict:ingotLead	185
+A	OreDict:ingotPlutonium	
+A	OreDict:ingotSilver	186
+A	OreDict:ingotSteel	187
+A	OreDict:ingotTin	188
+A	OreDict:ingotUranium	189
+A	OreDict:itemRubber	59
+A	OreDict:itemSlag	203
+A	OreDict:logWood	731,732,733,734,735,736
+A	OreDict:logWood@*	731,732,733,734,735,736
+A	OreDict:materialScrap	74
+A	OreDict:nuggetIridium	201
+A	OreDict:nuggetUranium235	
+A	OreDict:oreCopper	297
+A	OreDict:oreGold	667
+A	OreDict:oreIron	705
+A	OreDict:oreLead	304
+A	OreDict:oreSilver	
+A	OreDict:oreTin	305
+A	OreDict:oreUranium	306
+A	OreDict:plankWood	767,768,769,770,771,772
+A	OreDict:plateBronze	259
+A	OreDict:plateCopper	260
+A	OreDict:plateDenseBronze	276
+A	OreDict:plateDenseCopper	261
+A	OreDict:plateDenseGold	262
+A	OreDict:plateDenseIron	263
+A	OreDict:plateDenseLapis	264
+A	OreDict:plateDenseLead	265
+A	OreDict:plateDenseObsidian	266
+A	OreDict:plateDenseTin	268
+A	OreDict:plateGold	269
+A	OreDict:plateIron	270
+A	OreDict:plateLapis	271
+A	OreDict:plateLead	272
+A	OreDict:plateObsidian	273
+A	OreDict:plateSteel	274
+A	OreDict:plateTin	275
+A	OreDict:stickWood	906
+A	OreDict:treeLeaves	
+A	OreDict:treeSapling	320,830,831,832,833,834,835
+A	OreDict:woodRubber	319
+A	ic2:block_cutting_blade#diamond	11
+A	ic2:block_cutting_blade#iron	9
+A	ic2:block_cutting_blade#steel	10
+A	ic2:boat#broken_rubber	12
+A	ic2:boat#carbon	14
+A	ic2:boat#electric	15
+A	ic2:boat#rubber	13
+A	ic2:cable#type:copper,insulation:0	25
+A	ic2:cable#type:copper,insulation:1	26
+A	ic2:cable#type:detector,insulation:0	37
+A	ic2:cable#type:glass,insulation:0	27
+A	ic2:cable#type:gold,insulation:0	28
+A	ic2:cable#type:gold,insulation:1	29
+A	ic2:cable#type:gold,insulation:2	30
+A	ic2:cable#type:iron,insulation:0	31
+A	ic2:cable#type:iron,insulation:1	32
+A	ic2:cable#type:iron,insulation:2	33
+A	ic2:cable#type:iron,insulation:3	34
+A	ic2:cable#type:splitter,insulation:0	38
+A	ic2:cable#type:tin,insulation:0	35
+A	ic2:cable#type:tin,insulation:1	36
+A	ic2:casing#bronze	39
+A	ic2:casing#copper	40
+A	ic2:casing#gold	41
+A	ic2:casing#iron	42
+A	ic2:casing#lead	43
+A	ic2:casing#steel	44
+A	ic2:casing#tin	45
+A	ic2:cover#pump_lv	57
+A	ic2:cover#pump_mv	58
+A	ic2:crafting#advanced_circuit	71
+A	ic2:crafting#alloy	79
+A	ic2:crafting#bio_chaff	73
+A	ic2:crafting#bronze_rotor_blade	90
+A	ic2:crafting#bronze_shaft	91
+A	ic2:crafting#carbon_fibre	64
+A	ic2:crafting#carbon_mesh	65
+A	ic2:crafting#carbon_plate	66
+A	ic2:crafting#carbon_rotor_blade	84
+A	ic2:crafting#cf_powder	76
+A	ic2:crafting#circuit	60
+A	ic2:crafting#coal_ball	67
+A	ic2:crafting#coal_block	68
+A	ic2:crafting#coal_chunk	69
+A	ic2:crafting#coil	92
+A	ic2:crafting#coin	88
+A	ic2:crafting#copper_boiler	95
+A	ic2:crafting#electric_motor	93
+A	ic2:crafting#fuel_rod	96
+A	ic2:crafting#heat_conductor	94
+A	ic2:crafting#iridium	89
+A	ic2:crafting#iron_rotor_blade	82
+A	ic2:crafting#iron_shaft	78
+A	ic2:crafting#jetpack_attachment_plate	87
+A	ic2:crafting#plant_ball	72
+A	ic2:crafting#power_unit	63
+A	ic2:crafting#raw_crystal_memory	77
+A	ic2:crafting#rubber	59
+A	ic2:crafting#scrap	74
+A	ic2:crafting#scrap_box	75
+A	ic2:crafting#small_power_unit	62
+A	ic2:crafting#steam_turbine	86
+A	ic2:crafting#steam_turbine_blade	85
+A	ic2:crafting#steel_rotor_blade	83
+A	ic2:crafting#steel_shaft	80
+A	ic2:crafting#tin_can	61
+A	ic2:crafting#wood_rotor_blade	81
+A	ic2:crop_res#bobs_yer_uncle_ranks_berry	102
+A	ic2:crop_res#coffee_beans	97
+A	ic2:crop_res#coffee_powder	98
+A	ic2:crop_res#fertilizer	99
+A	ic2:crop_res#grin_powder	100
+A	ic2:crop_res#weed	101
+A	ic2:crushed#copper	106
+A	ic2:crushed#gold	107
+A	ic2:crushed#iron	108
+A	ic2:crushed#lead	109
+A	ic2:crushed#silver	110
+A	ic2:crushed#tin	111
+A	ic2:crushed#uranium	112
+A	ic2:dust#bronze	119
+A	ic2:dust#clay	120
+A	ic2:dust#coal	131
+A	ic2:dust#coal_fuel	142
+A	ic2:dust#copper	149
+A	ic2:dust#diamond	150
+A	ic2:dust#emerald	146
+A	ic2:dust#ender_eye	145
+A	ic2:dust#ender_pearl	144
+A	ic2:dust#energium	151
+A	ic2:dust#gold	152
+A	ic2:dust#iron	153
+A	ic2:dust#lapis	154
+A	ic2:dust#lead	121
+A	ic2:dust#lithium	122
+A	ic2:dust#netherrack	143
+A	ic2:dust#obsidian	123
+A	ic2:dust#silicon_dioxide	124
+A	ic2:dust#silver	125
+A	ic2:dust#small_bronze	129
+A	ic2:dust#small_copper	130
+A	ic2:dust#small_diamond	148
+A	ic2:dust#small_emerald	147
+A	ic2:dust#small_gold	132
+A	ic2:dust#small_iron	133
+A	ic2:dust#small_lapis	134
+A	ic2:dust#small_lead	135
+A	ic2:dust#small_lithium	136
+A	ic2:dust#small_obsidian	137
+A	ic2:dust#small_silver	138
+A	ic2:dust#small_sulfur	139
+A	ic2:dust#small_tin	140
+A	ic2:dust#stone	126
+A	ic2:dust#sulfur	127
+A	ic2:dust#tin	128
+A	ic2:dust#tin_hydrated	141
+A	ic2:fence#iron	162
+A	ic2:fluid_cell	164
+A	ic2:fluid_cell#ic2air	165
+A	ic2:fluid_cell#ic2weed_ex	167
+A	ic2:fluid_cell#lava	168
+A	ic2:fluid_cell#water	169
+A	ic2:glass#reinforced	173
+A	ic2:ingot#alloy	182
+A	ic2:ingot#bronze	183
+A	ic2:ingot#copper	184
+A	ic2:ingot#lead	185
+A	ic2:ingot#silver	186
+A	ic2:ingot#steel	187
+A	ic2:ingot#tin	188
+A	ic2:mining_pipe#pipe	199
+A	ic2:misc_resource#iodine	204
+A	ic2:misc_resource#iridium_ore	200
+A	ic2:misc_resource#iridium_shard	201
+A	ic2:misc_resource#resin	202
+A	ic2:misc_resource#slag	203
+A	ic2:mug#coffee	209
+A	ic2:mug#cold_coffee	207
+A	ic2:mug#dark_coffee	208
+A	ic2:mug#empty	206
+A	ic2:nuclear#depleted_dual_mox	224
+A	ic2:nuclear#depleted_dual_uranium	221
+A	ic2:nuclear#depleted_mox	223
+A	ic2:nuclear#depleted_quad_mox	225
+A	ic2:nuclear#depleted_quad_uranium	222
+A	ic2:nuclear#depleted_uranium	220
+A	ic2:nuclear#mox	228
+A	ic2:nuclear#plutonium	227
+A	ic2:nuclear#rtg_pellet	219
+A	ic2:nuclear#small_plutonium	230
+A	ic2:nuclear#small_uranium_235	229
+A	ic2:nuclear#small_uranium_235@9	231
+A	ic2:nuclear#uranium	217
+A	ic2:nuclear#uranium_235	218
+A	ic2:nuclear#uranium_238	226
+A	ic2:painter#black	235
+A	ic2:painter#blue	243
+A	ic2:painter#brown	244
+A	ic2:painter#cyan	245
+A	ic2:painter#gray	246
+A	ic2:painter#green	247
+A	ic2:painter#light_blue	248
+A	ic2:painter#light_gray	249
+A	ic2:painter#lime	250
+A	ic2:painter#magenta	236
+A	ic2:painter#orange	237
+A	ic2:painter#pink	238
+A	ic2:painter#purple	239
+A	ic2:painter#red	240
+A	ic2:painter#white	241
+A	ic2:painter#yellow	242
+A	ic2:pipe#type:bronze,size:large	254
+A	ic2:pipe#type:bronze,size:medium	253
+A	ic2:pipe#type:bronze,size:small	252
+A	ic2:pipe#type:bronze,size:tiny	251
+A	ic2:pipe#type:steel,size:large	258
+A	ic2:pipe#type:steel,size:medium	257
+A	ic2:pipe#type:steel,size:small	256
+A	ic2:pipe#type:steel,size:tiny	255
+A	ic2:plate#bronze	259
+A	ic2:plate#copper	260
+A	ic2:plate#dense_bronze	276
+A	ic2:plate#dense_copper	261
+A	ic2:plate#dense_gold	262
+A	ic2:plate#dense_iron	263
+A	ic2:plate#dense_lapis	264
+A	ic2:plate#dense_lead	265
+A	ic2:plate#dense_obsidian	266
+A	ic2:plate#dense_steel	267
+A	ic2:plate#dense_tin	268
+A	ic2:plate#gold	269
+A	ic2:plate#iron	270
+A	ic2:plate#lapis	271
+A	ic2:plate#lead	272
+A	ic2:plate#obsidian	273
+A	ic2:plate#steel	274
+A	ic2:plate#tin	275
+A	ic2:purified#copper	278
+A	ic2:purified#gold	279
+A	ic2:purified#iron	280
+A	ic2:purified#lead	281
+A	ic2:purified#silver	282
+A	ic2:purified#tin	283
+A	ic2:purified#uranium	284
+A	ic2:re_battery|ic2:re_battery@*	291,291
+A	ic2:resource#advanced_machine	301
+A	ic2:resource#bronze_block	307
+A	ic2:resource#copper_block	308
+A	ic2:resource#copper_ore	297
+A	ic2:resource#lead_block	309
+A	ic2:resource#lead_ore	304
+A	ic2:resource#machine	300
+A	ic2:resource#reactor_vessel	302
+A	ic2:resource#reinforced_stone	299
+A	ic2:resource#silver_block	303
+A	ic2:resource#steel_block	310
+A	ic2:resource#tin_block	311
+A	ic2:resource#tin_ore	305
+A	ic2:resource#uranium_block	298
+A	ic2:resource#uranium_ore	306
+A	ic2:scaffold#iron	322
+A	ic2:scaffold#wood	321
+A	ic2:sheet#resin	324
+A	ic2:sheet#rubber	325
+A	ic2:sheet#wool	326
+A	ic2:te#advanced_miner	393
+A	ic2:te#batbox	410
+A	ic2:te#batch_crafter	427
+A	ic2:te#blast_furnace	386
+A	ic2:te#block_cutter	387
+A	ic2:te#bronze_storage_box	338
+A	ic2:te#bronze_tank	343
+A	ic2:te#canner	377
+A	ic2:te#centrifuge	388
+A	ic2:te#cesu	411
+A	ic2:te#chargepad_batbox	405
+A	ic2:te#chargepad_cesu	406
+A	ic2:te#chargepad_mfe	408
+A	ic2:te#chargepad_mfsu	409
+A	ic2:te#chunk_loader	421
+A	ic2:te#coke_kiln	332
+A	ic2:te#coke_kiln_grate	334
+A	ic2:te#coke_kiln_hatch	333
+A	ic2:te#compressor	378
+A	ic2:te#condenser	360
+A	ic2:te#crop_harvester	394
+A	ic2:te#cropmatron	395
+A	ic2:te#electric_furnace	379
+A	ic2:te#electric_heat_generator	341
+A	ic2:te#electric_kinetic_generator	349
+A	ic2:te#electrolyzer	414
+A	ic2:te#energy_o_mat	402
+A	ic2:te#ev_transformer	419
+A	ic2:te#extractor	380
+A	ic2:te#fermenter	389
+A	ic2:te#fluid_bottler	361
+A	ic2:te#fluid_distributor	362
+A	ic2:te#fluid_heat_generator	342
+A	ic2:te#fluid_regulator	364
+A	ic2:te#generator	363
+A	ic2:te#geo_generator	374
+A	ic2:te#hv_transformer	417
+A	ic2:te#induction_furnace	390
+A	ic2:te#industrial_workbench	426
+A	ic2:te#iridium_storage_box	340
+A	ic2:te#iridium_tank	346
+A	ic2:te#iron_furnace	381
+A	ic2:te#iron_storage_box	337
+A	ic2:te#iron_tank	344
+A	ic2:te#item_buffer	369
+A	ic2:te#item_buffer_2	422
+A	ic2:te#itnt	330
+A	ic2:te#kinetic_generator	385
+A	ic2:te#liquid_heat_exchanger	365
+A	ic2:te#luminator_flat	370
+A	ic2:te#lv_transformer	415
+A	ic2:te#macerator	382
+A	ic2:te#magnetizer	371
+A	ic2:te#manual_kinetic_generator	350
+A	ic2:te#matter_generator	398
+A	ic2:te#metal_former	391
+A	ic2:te#mfe	412
+A	ic2:te#mfsu	413
+A	ic2:te#miner	397
+A	ic2:te#mv_transformer	416
+A	ic2:te#nuclear_reactor	355
+A	ic2:te#ore_washing_plant	392
+A	ic2:te#pattern_storage	399
+A	ic2:te#personal_chest	403
+A	ic2:te#pump	366
+A	ic2:te#rci_lzh	424
+A	ic2:te#rci_rsh	423
+A	ic2:te#reactor_access_hatch	356
+A	ic2:te#reactor_chamber	357
+A	ic2:te#reactor_fluid_port	358
+A	ic2:te#reactor_redstone_port	359
+A	ic2:te#recycler	383
+A	ic2:te#replicator	400
+A	ic2:te#rt_generator	396
+A	ic2:te#rt_heat_generator	347
+A	ic2:te#scanner	401
+A	ic2:te#semifluid_generator	407
+A	ic2:te#solar_distiller	367
+A	ic2:te#solar_generator	418
+A	ic2:te#solid_canner	384
+A	ic2:te#solid_heat_generator	348
+A	ic2:te#sorting_machine	372
+A	ic2:te#steam_generator	368
+A	ic2:te#steam_kinetic_generator	351
+A	ic2:te#steam_repressurizer	425
+A	ic2:te#steel_storage_box	339
+A	ic2:te#steel_tank	345
+A	ic2:te#stirling_generator	428
+A	ic2:te#stirling_kinetic_generator	352
+A	ic2:te#tank	420
+A	ic2:te#teleporter	373
+A	ic2:te#terraformer	375
+A	ic2:te#tesla_coil	376
+A	ic2:te#trade_o_mat	404
+A	ic2:te#water_generator	331
+A	ic2:te#water_kinetic_generator	353
+A	ic2:te#weighted_fluid_distributor	429
+A	ic2:te#weighted_item_distributor	430
+A	ic2:te#wind_generator	335
+A	ic2:te#wind_kinetic_generator	354
+A	ic2:te#wooden_storage_box	336
+A	ic2:tfbp#blank	431
+A	ic2:tfbp#chilling	432
+A	ic2:tfbp#cultivation	433
+A	ic2:tfbp#desertification	434
+A	ic2:tfbp#flatification	435
+A	ic2:tfbp#irrigation	436
+A	ic2:tfbp#mushroom	437
+A	ic2:upgrade#ejector	446
+A	ic2:upgrade#energy_storage	444
+A	ic2:upgrade#fluid_ejector	448
+A	ic2:upgrade#fluid_pulling	449
+A	ic2:upgrade#overclocker	442
+A	ic2:upgrade#pulling	447
+A	ic2:upgrade#redstone_inverter	445
+A	ic2:upgrade#transformer	443
+A	ic2:upgrade_kit#mfsu	450
+A	minecraft:mycelium@*	
+A	minecraft:obsidian@*|minecraft:iron_block@*|minecraft:brick_block@*	523,695,760
+C
+D	metal_former_cutting	5
+D	metal_former_extruding	8
+D	metal_former_extruding	1
+D	compressor	34
+D	macerator	52
+D	compressor	32
+D	compressor	31
+D	compressor	24
+D	macerator	29
+D	macerator	27
+D	macerator	5
+D	macerator	46
+D	macerator	47
+D	macerator	32
+D	extractor	14
+D	ore_washer	5
+D	thermal_centrifuge	23
+D	macerator	76
+D	ore_washer	7
+D	thermal_centrifuge	8
+D	macerator	75
+D	thermal_centrifuge	11
+D	ore_washer	2
+D	macerator	74
+D	blast_furnace	2
+D	thermal_centrifuge	13
+D	macerator	77
+D	ore_washer	6
+D	thermal_centrifuge	24
+D	macerator	78
+D	ore_washer	1
+D	thermal_centrifuge	15
+D	ore_washer	3
+D	macerator	79
+D	ore_washer	4
+D	thermal_centrifuge	3
+D	thermal_centrifuge	1
+D	compressor	29
+D	compressor	6
+D	compressor	40
+D	compressor	39
+D	compressor	16
+D	compressor	44
+D	compressor	19
+D	compressor	3
+D	compressor	33
+D	compressor	12
+D	compressor	35
+D	compressor	27
+D	extractor	12
+D	extractor	13
+D	compressor	36
+D	blast_furnace	5
+D	compressor	9
+D	macerator	48
+D	extractor	6
+D	compressor	38
+D	extractor	7
+D	compressor	23
+D	macerator	38
+D	metal_former_rolling	8
+D	compressor	48
+D	metal_former_extruding	5
+D	macerator	2
+D	metal_former_rolling	12
+D	compressor	22
+D	macerator	1
+D	metal_former_rolling	13
+D	compressor	41
+D	macerator	42
+D	compressor	11
+D	macerator	4
+D	metal_former_rolling	10
+D	compressor	13
+D	metal_former_extruding	2
+D	macerator	31
+D	metal_former_rolling	1
+D	compressor	4
+D	macerator	6
+D	macerator	57
+D	compressor	51
+D	extractor	5
+D	thermal_centrifuge	20
+D	thermal_centrifuge	26
+D	thermal_centrifuge	6
+D	thermal_centrifuge	12
+D	thermal_centrifuge	5
+D	thermal_centrifuge	7
+D	thermal_centrifuge	17
+D	thermal_centrifuge	18
+D	thermal_centrifuge	2
+D	compressor	47
+D	compressor	14
+D	metal_former_rolling	4
+D	macerator	68
+D	compressor	43
+D	metal_former_cutting	3
+D	metal_former_rolling	11
+D	macerator	71
+D	compressor	5
+D	macerator	59
+D	macerator	60
+D	macerator	61
+D	macerator	62
+D	macerator	63
+D	macerator	64
+D	macerator	65
+D	metal_former_cutting	4
+D	metal_former_rolling	5
+D	macerator	67
+D	compressor	21
+D	metal_former_cutting	1
+D	metal_former_rolling	9
+D	metal_former_extruding	7
+D	macerator	72
+D	compressor	15
+D	macerator	66
+D	compressor	49
+D	metal_former_rolling	2
+D	macerator	70
+D	compressor	25
+D	macerator	73
+D	compressor	2
+D	metal_former_rolling	3
+D	compressor	28
+D	metal_former_cutting	2
+D	metal_former_rolling	14
+D	macerator	69
+D	compressor	10
+D	macerator	58
+D	thermal_centrifuge	25
+D	macerator	82
+D	thermal_centrifuge	4
+D	macerator	81
+D	thermal_centrifuge	16
+D	macerator	80
+D	blast_furnace	4
+D	thermal_centrifuge	21
+D	macerator	83
+D	thermal_centrifuge	22
+D	macerator	84
+D	thermal_centrifuge	14
+D	macerator	85
+D	thermal_centrifuge	9
+D	macerator	21
+D	macerator	43
+D	macerator	3
+D	macerator	54
+D	metal_former_extruding	10
+D	block_cutter	3
+D	block_cutter	9
+D	block_cutter	1
+D	metal_former_extruding	4
+D	block_cutter	6
+D	block_cutter	4
+D	extractor	10
+D	block_cutter_late	2
+D	extractor	4
+D	macerator	36
+D	compressor	50
+D	macerator	14
+D	macerator	51
+D	compressor	7
+D	extractor	8
+D	macerator	56
+D	macerator	55
+D	macerator	33
+D	extractor	9
+D	compressor	1
+D	macerator	7
+D	macerator	23
+D	thermal_centrifuge	10
+D	macerator	53
+D	macerator	19
+D	compressor	8
+D	macerator	89
+D	macerator	88
+D	macerator	87
+D	macerator	11
+D	compressor	17
+D	block_cutter	2
+D	metal_former_extruding	3
+D	macerator	41
+D	metal_former_rolling	6
+D	compressor	20
+D	macerator	9
+D	ore_washer	8
+D	macerator	12
+D	extractor	2
+D	macerator	40
+D	compressor	46
+D	metal_former_extruding	6
+D	block_cutter	7
+D	metal_former_extruding	9
+D	macerator	15
+D	blast_furnace	1
+D	metal_former_rolling	7
+D	compressor	37
+D	macerator	25
+D	blast_furnace	3
+D	macerator	10
+D	block_cutter	8
+D	block_cutter	13
+D	block_cutter	14
+D	block_cutter_late	1
+D	block_cutter	10
+D	block_cutter	11
+D	block_cutter	12
+D	macerator	22
+D	macerator	37
+D	extractor	1
+D	compressor	30
+D	macerator	86
+D	macerator	50
+D	block_cutter	5
+D	block_cutter_late	3
+D	macerator	30
+D	macerator	20
+D	macerator	18
+D	macerator	49
+D	thermal_centrifuge	19
+D	macerator	44
+D	macerator	17
+D	compressor	18
+D	macerator	34
+D	macerator	13
+D	compressor	42
+D	macerator	16
+D	compressor	45
+D	extractor	3
+D	compressor	26
+D	macerator	45
+D	macerator	8
+D	macerator	26
+D	macerator	35
+D	macerator	28
+D	macerator	24
+D	extractor	11
+D	macerator	39
+R	0.0	224:1	117:1
+R	0.0	221:1	118:1
+R	0.0	223:1	205:1
+R	0.0	225:1	285:1
+R	0.0	222:1	286:1
+R	0.0	220:1	451:1
+D	shaped_recipes	144
+D	shaped_recipes	194
+D	shaped_recipes	145
+D	shaped_recipes	235
+D	shaped_recipes	15
+D	shaped_recipes	278
+D	shaped_recipes	17
+D	shaped_recipes	143
+D	shaped_recipes	110
+D	shaped_recipes	135
+D	shapeless_recipes	1
+D	shapeless_recipes	2
+D	shaped_recipes	48
+D	shaped_recipes	234
+D	shaped_recipes	233
+D	shapeless_recipes	31
+D	shaped_recipes	138
+D	shaped_recipes	139
+D	shaped_recipes	140
+D	shaped_recipes	141
+D	shapeless_recipes	78
+D	shaped_recipes	213
+D	shaped_recipes	212
+D	shaped_recipes	109
+D	shaped_recipes	304
+D	shaped_recipes	306
+D	shaped_recipes	308
+D	shaped_recipes	305
+D	shaped_recipes	152
+D	shaped_recipes	103
+D	shaped_recipes	14
+D	shaped_recipes	148
+D	shaped_recipes	239
+D	shaped_recipes	238
+D	shaped_recipes	241
+D	shaped_recipes	240
+D	shaped_recipes	76
+D	shaped_recipes	264
+D	shaped_recipes	197
+D	shaped_recipes	198
+D	shaped_recipes	209
+D	shaped_recipes	50
+D	shapeless_recipes	7
+D	shapeless_recipes	9
+D	shapeless_recipes	8
+D	shapeless_recipes	79
+D	shaped_recipes	236
+D	shaped_recipes	307
+D	shaped_recipes	9
+D	shapeless_recipes	10
+D	shapeless_recipes	11
+D	shapeless_recipes	12
+D	shapeless_recipes	13
+D	shapeless_recipes	14
+D	shapeless_recipes	15
+D	shaped_recipes	149
+D	shaped_recipes	16
+D	shaped_recipes	150
+D	shapeless_recipes	5
+D	shaped_recipes	137
+D	shaped_recipes	8
+D	shaped_recipes	13
+D	shaped_recipes	261
+D	shaped_recipes	339
+D	shaped_recipes	269
+D	shaped_recipes	348
+D	shaped_recipes	347
+D	shaped_recipes	216
+D	shaped_recipes	118
+D	shaped_recipes	51
+D	shaped_recipes	54
+D	shaped_recipes	24
+D	shaped_recipes	57
+D	shaped_recipes	173
+D	shaped_recipes	123
+D	shaped_recipes	124
+D	shaped_recipes	119
+D	shaped_recipes	37
+D	shaped_recipes	32
+D	shaped_recipes	338
+D	shaped_recipes	56
+D	shaped_recipes	324
+D	shaped_recipes	323
+D	shaped_recipes	55
+D	shaped_recipes	39
+D	shaped_recipes	42
+D	shaped_recipes	34
+D	shaped_recipes	64
+D	shaped_recipes	65
+D	shaped_recipes	58
+D	shaped_recipes	59
+D	shaped_recipes	38
+D	shaped_recipes	33
+D	shaped_recipes	31
+D	shaped_recipes	270
+D	shaped_recipes	340
+D	shaped_recipes	41
+D	shaped_recipes	352
+D	shaped_recipes	351
+D	shaped_recipes	210
+D	shaped_recipes	211
+D	shaped_recipes	172
+D	shaped_recipes	87
+D	shapeless_recipes	32
+D	shapeless_recipes	27
+D	shapeless_recipes	26
+D	shaped_recipes	168
+D	shaped_recipes	336
+D	shapeless_recipes	68
+D	shaped_recipes	18
+D	shaped_recipes	19
+D	shaped_recipes	20
+D	shaped_recipes	21
+D	shaped_recipes	262
+D	shaped_recipes	121
+D	shaped_recipes	147
+D	shaped_recipes	215
+D	shaped_recipes	122
+D	shaped_recipes	120
+D	shaped_recipes	133
+D	shaped_recipes	105
+D	shaped_recipes	242
+D	shaped_recipes	69
+D	shaped_recipes	60
+D	shaped_recipes	70
+D	shaped_recipes	89
+D	shaped_recipes	284
+D	shaped_recipes	319
+D	shaped_recipes	113
+D	shaped_recipes	85
+D	shaped_recipes	63
+D	shaped_recipes	101
+D	shaped_recipes	84
+D	shaped_recipes	86
+D	shaped_recipes	83
+D	shaped_recipes	199
+D	shaped_recipes	200
+D	shaped_recipes	74
+D	shaped_recipes	66
+D	shaped_recipes	67
+D	shaped_recipes	26
+D	shaped_recipes	52
+D	shaped_recipes	286
+D	shaped_recipes	88
+D	shaped_recipes	142
+D	shaped_recipes	260
+D	shapeless_recipes	62
+D	shapeless_recipes	60
+D	shapeless_recipes	61
+D	shaped_recipes	254
+D	shaped_recipes	257
+D	shapeless_recipes	34
+D	shaped_recipes	221
+D	shaped_recipes	193
+D	shaped_recipes	327
+D	shaped_recipes	78
+D	shaped_recipes	79
+D	shaped_recipes	127
+D	shaped_recipes	125
+D	shaped_recipes	146
+D	shaped_recipes	128
+D	shaped_recipes	126
+D	shaped_recipes	202
+D	shaped_recipes	203
+D	shaped_recipes	301
+V	1.0	711:1	70:1,597:1	767:8,768:8,769:8,770:8,771:8,772:8
+V	1.0	607:1	70:1,597:1	906:2
+V	1.0	637:1	70:2,597:2	516:1	760:4	
+V	1.0	608:1	70:2,597:2	906:1
+V	1.0	603:1	70:2,597:2	906:2	
+D	shaped_recipes	256
+V	1.0	598:1	70:3,597:3	906:2	
+V	1.0	606:1	70:3,597:3	906:2	
+V	1.0	600:1	70:4,597:4	
+V	1.0	602:1	70:5,597:5	
+V	1.0	605:1	70:7,597:7	
+D	shaped_recipes	232
+V	1.0	601:1	70:8,597:8	
+V	1.0	599:1	70:9,597:9
+D	shaped_recipes	265
+D	shaped_recipes	71
+D	shaped_recipes	10
+D	shaped_recipes	11
+D	shaped_recipes	12
+D	shaped_recipes	28
+D	shaped_recipes	131
+D	shaped_recipes	72
+D	shaped_recipes	136
+D	shaped_recipes	321
+D	shaped_recipes	322
+D	shaped_recipes	81
+D	shapeless_recipes	29
+D	shapeless_recipes	30
+D	shaped_recipes	237
+D	shaped_recipes	224
+D	shaped_recipes	225
+D	shaped_recipes	40
+D	shaped_recipes	43
+D	shapeless_recipes	65
+D	shaped_recipes	130
+D	shapeless_recipes	66
+D	shaped_recipes	5
+D	shaped_recipes	6
+D	shaped_recipes	53
+D	shaped_recipes	111
+D	shaped_recipes	112
+D	shaped_recipes	226
+D	shaped_recipes	222
+D	shaped_recipes	228
+D	shaped_recipes	229
+D	shaped_recipes	332
+D	shaped_recipes	294
+D	shaped_recipes	295
+D	shaped_recipes	129
+D	shaped_recipes	132
+D	shaped_recipes	263
+D	shaped_recipes	345
+D	shaped_recipes	341
+D	shaped_recipes	223
+D	shaped_recipes	68
+D	shaped_recipes	316
+D	shaped_recipes	314
+D	shaped_recipes	299
+D	shaped_recipes	315
+D	shaped_recipes	313
+D	shaped_recipes	35
+D	shaped_recipes	36
+D	shapeless_recipes	24
+D	shaped_recipes	277
+D	shapeless_recipes	25
+D	shaped_recipes	320
+D	shapeless_recipes	3
+D	shapeless_recipes	6
+D	shapeless_recipes	4
+D	shaped_recipes	290
+D	shaped_recipes	298
+D	shaped_recipes	214
+D	shaped_recipes	151
+D	shaped_recipes	195
+D	shaped_recipes	292
+D	shaped_recipes	162
+D	shaped_recipes	157
+D	shaped_recipes	196
+D	shaped_recipes	201
+D	shaped_recipes	158
+D	shaped_recipes	159
+D	shaped_recipes	163
+D	shaped_recipes	155
+D	shaped_recipes	165
+D	shaped_recipes	164
+D	shaped_recipes	160
+D	shaped_recipes	156
+D	shaped_recipes	161
+D	shaped_recipes	167
+D	shaped_recipes	166
+D	shaped_recipes	154
+D	shaped_recipes	171
+D	shaped_recipes	90
+D	shaped_recipes	47
+D	shaped_recipes	3
+D	shapeless_recipes	23
+D	shapeless_recipes	22
+D	shaped_recipes	281
+D	shaped_recipes	61
+D	shaped_recipes	62
+D	shaped_recipes	342
+D	shaped_recipes	343
+D	shaped_recipes	344
+D	shaped_recipes	326
+D	shapeless_recipes	37
+D	shapeless_recipes	35
+D	shapeless_recipes	40
+D	shapeless_recipes	36
+D	shapeless_recipes	18
+D	shapeless_recipes	16
+D	shapeless_recipes	19
+D	shapeless_recipes	20
+D	shapeless_recipes	21
+D	shapeless_recipes	17
+D	shapeless_recipes	38
+D	shapeless_recipes	39
+D	shaped_recipes	73
+D	shaped_recipes	279
+D	shaped_recipes	285
+D	shaped_recipes	287
+D	shaped_recipes	282
+D	shaped_recipes	300
+D	shaped_recipes	303
+D	shaped_recipes	252
+D	shaped_recipes	253
+D	shaped_recipes	250
+D	shaped_recipes	218
+D	shaped_recipes	346
+D	shaped_recipes	249
+D	shaped_recipes	251
+D	shaped_recipes	114
+D	shaped_recipes	116
+D	shaped_recipes	267
+D	shaped_recipes	268
+D	shaped_recipes	117
+D	shaped_recipes	115
+D	shaped_recipes	93
+D	shaped_recipes	80
+D	shaped_recipes	91
+D	shaped_recipes	96
+D	shaped_recipes	97
+D	shaped_recipes	227
+D	shaped_recipes	220
+D	shaped_recipes	98
+D	shaped_recipes	92
+D	shaped_recipes	190
+D	shaped_recipes	274
+D	shaped_recipes	275
+D	shaped_recipes	191
+D	shaped_recipes	95
+D	shaped_recipes	177
+D	shaped_recipes	30
+D	shaped_recipes	106
+D	shapeless_recipes	74
+D	shaped_recipes	288
+D	shaped_recipes	289
+D	shapeless_recipes	33
+D	shaped_recipes	293
+D	shapeless_recipes	63
+D	shaped_recipes	188
+D	shaped_recipes	272
+D	shaped_recipes	273
+D	shaped_recipes	189
+D	shaped_recipes	94
+D	shapeless_recipes	41
+D	shaped_recipes	205
+D	shaped_recipes	206
+D	shaped_recipes	276
+D	shaped_recipes	204
+D	shapeless_recipes	44
+D	shapeless_recipes	57
+D	shapeless_recipes	52
+D	shapeless_recipes	59
+D	shapeless_recipes	47
+D	shapeless_recipes	53
+D	shapeless_recipes	54
+D	shapeless_recipes	58
+D	shapeless_recipes	50
+D	shapeless_recipes	46
+D	shapeless_recipes	45
+D	shapeless_recipes	56
+D	shapeless_recipes	48
+D	shapeless_recipes	51
+D	shapeless_recipes	49
+D	shapeless_recipes	55
+D	shapeless_recipes	43
+D	shaped_recipes	184
+D	shaped_recipes	350
+D	shaped_recipes	349
+D	shaped_recipes	297
+D	shaped_recipes	291
+D	shaped_recipes	207
+D	shaped_recipes	208
+D	shaped_recipes	318
+D	shaped_recipes	310
+D	shaped_recipes	312
+D	shaped_recipes	302
+D	shaped_recipes	283
+D	shapeless_recipes	75
+D	shaped_recipes	296
+D	shaped_recipes	22
+D	shaped_recipes	255
+D	shaped_recipes	75
+D	shaped_recipes	153
+D	shaped_recipes	99
+D	shaped_recipes	219
+D	shaped_recipes	230
+D	shaped_recipes	49
+D	shaped_recipes	104
+D	shaped_recipes	1
+D	shaped_recipes	354
+D	shaped_recipes	353
+D	shaped_recipes	231
+D	shaped_recipes	317
+D	shaped_recipes	309
+D	shaped_recipes	311
+D	shaped_recipes	23
+D	shaped_recipes	280
+D	shapeless_recipes	77
+D	shapeless_recipes	76
+D	shapeless_recipes	64
+D	shaped_recipes	325
+D	shaped_recipes	102
+D	shaped_recipes	44
+D	shapeless_recipes	73
+D	shaped_recipes	331
+D	shaped_recipes	29
+D	shaped_recipes	82
+D	shaped_recipes	4
+D	shaped_recipes	2
+D	shaped_recipes	186
+D	shaped_recipes	183
+D	shaped_recipes	181
+D	shaped_recipes	185
+D	shaped_recipes	187
+D	shaped_recipes	182
+D	shaped_recipes	134
+D	shaped_recipes	178
+D	shaped_recipes	107
+D	shapeless_recipes	28
+D	shaped_recipes	27
+D	shaped_recipes	25
+D	shaped_recipes	77
+D	shaped_recipes	248
+D	shaped_recipes	246
+D	shaped_recipes	245
+D	shaped_recipes	243
+D	shaped_recipes	247
+D	shaped_recipes	244
+D	shapeless_recipes	42
+V	1.0	668:1	463:1	665:8
+V	1.0	849:2	465:1	663:4	
+V	1.0	796:1	466:1	519:1	526:1	546:1	586:1	
+V	1.0	796:1	466:1	519:1	546:1	586:1	810:1	
+V	1.0	491:1	484:1	617:1
+V	1.0	490:1	484:1	618:1
+V	1.0	495:1	484:1	619:1
+V	1.0	494:1	484:1	620:1
+V	1.0	493:1	484:1	621:1
+V	1.0	492:1	484:1	622:1
+V	1.0	485:1	484:1	623:1
+V	1.0	489:1	484:1	625:1
+V	1.0	488:1	484:1	626:1
+V	1.0	487:1	484:1	627:1
+V	1.0	486:1	484:1	628:1
+V	1.0	499:1	484:1	629:1
+V	1.0	498:1	484:1	630:1
+V	1.0	497:1	484:1	631:1
+V	1.0	496:1	484:1	632:1
+V	1.0	618:1	501:1
+V	1.0	503:1	501:6	519:1	
+V	1.0	649:3	510:1	556:1,557:1	686:1
+V	1.0	643:1	510:1	644:1
+V	1.0	739:1	510:1	843:1
+V	1.0	640:4	511:1	552:1
+V	1.0	521:1	511:1	559:3	
+V	1.0	510:2	511:1
+V	1.0	624:3	514:1
+V	1.0	624:9	515:1
+V	1.0	981:1	516:1	617:1	645:1
+V	1.0	517:1	516:3	767:6,768:6,769:6,770:6,771:6,772:6
+V	1.0	611:1	518:1	559:7	816:1
+V	1.0	747:1	519:1	526:1	810:1
+V	1.0	655:1	522:3	
+V	1.0	523:1	522:4
+V	1.0	926:6	523:3
+V	1.0	524:4	523:6	
+V	1.0	648:1	526:1	850:1	937:1
+D	shaped_recipes	176
+V	1.0	547:1	546:1	652:1	
+V	1.0	672:1	546:1	666:8
+V	1.0	690:1	549:1	702:5	
+V	1.0	550:1	549:1	745:1
+V	1.0	785:1	549:1	839:2
+V	1.0	943:1	549:1	944:1
+V	1.0	786:4	552:4
+V	1.0	553:1	554:4
+V	1.0	941:4	556:1,557:1	906:1
+V	1.0	558:1	556:9
+V	1.0	556:9	558:1
+V	1.0	726:1	559:1	906:1
+V	1.0	921:1	559:1	906:2
+V	1.0	913:2	559:1	911:1
+V	1.0	746:1	559:1	945:1
+V	1.0	911:2	559:2	790:2
+V	1.0	931:1	559:2	906:1
+V	1.0	918:1	559:2	906:2	
+V	1.0	915:1	559:3	906:2	
+V	1.0	919:1	559:3	906:2	
+V	1.0	925:6	559:3
+V	1.0	766:1	559:4	702:1	767:3,768:3,769:3,770:3,771:3,772:3	816:1
+V	1.0	759:1	559:6	790:1	816:2
+V	1.0	930:4	559:6	
+V	1.0	560:6	559:6
+V	1.0	616:1	559:7	816:1	
+V	1.0	656:1	559:8	
+V	1.0	740:1	563:1	764:8
+V	1.0	597:9	599:1
+V	1.0	610:4	609:2	683:2
+V	1.0	620:2	612:1
+V	1.0	622:2	613:1
+V	1.0	618:2	614:1
+V	1.0	632:2	615:1
+V	1.0	631:2	617:1	624:1
+V	1.0	630:3	617:1	624:2
+V	1.0	865:8	617:1	659:8
+V	1.0	571:8	617:1	683:4	824:4
+V	1.0	897:8	617:1	687:8
+V	1.0	778:1	617:1	780:8
+V	1.0	972:1	617:1	965:1
+V	1.0	623:2	618:1	620:1
+V	1.0	632:2	618:1	624:1
+V	1.0	622:3	618:1	627:1	632:1
+V	1.0	628:2	618:1	627:1
+V	1.0	864:8	618:1	659:8
+V	1.0	570:8	618:1	683:4	824:4
+V	1.0	896:8	618:1	687:8
+V	1.0	971:1	618:1	965:1
+V	1.0	622:4	618:2	624:1	627:1
+V	1.0	869:8	619:1	659:8
+V	1.0	575:8	619:1	683:4	824:4
+V	1.0	901:8	619:1	687:8
+V	1.0	976:1	619:1	965:1
+V	1.0	868:8	620:1	659:8
+V	1.0	574:8	620:1	683:4	824:4
+V	1.0	900:8	620:1	687:8
+V	1.0	975:1	620:1	965:1
+V	1.0	867:8	621:1	659:8
+V	1.0	573:8	621:1	683:4	824:4
+V	1.0	899:8	621:1	687:8
+V	1.0	974:1	621:1	965:1
+V	1.0	866:8	622:1	659:8
+V	1.0	572:8	622:1	683:4	824:4
+V	1.0	898:8	622:1	687:8
+V	1.0	973:1	622:1	965:1
+V	1.0	859:8	623:1	659:8
+V	1.0	565:8	623:1	683:4	824:4
+V	1.0	891:8	623:1	687:8
+V	1.0	966:1	623:1	965:1
+V	1.0	619:2	624:1	625:1
+V	1.0	621:2	624:1	627:1
+V	1.0	630:2	624:1	631:1
+V	1.0	858:8	624:1	659:8
+V	1.0	564:8	624:1	683:4	824:4
+V	1.0	890:8	624:1	687:8
+V	1.0	515:1	624:9
+V	1.0	629:2	625:1	627:1
+V	1.0	863:8	625:1	659:8
+V	1.0	569:8	625:1	683:4	824:4
+V	1.0	895:8	625:1	687:8
+V	1.0	970:1	625:1	965:1
+V	1.0	862:8	626:1	659:8
+V	1.0	568:8	626:1	683:4	824:4
+V	1.0	894:8	626:1	687:8
+V	1.0	587:8	626:1	948:2
+V	1.0	969:1	626:1	965:1
+V	1.0	861:8	627:1	659:8
+V	1.0	567:8	627:1	683:4	824:4
+V	1.0	893:8	627:1	687:8
+V	1.0	968:1	627:1	965:1
+V	1.0	718:1	627:9
+V	1.0	622:2	628:1	632:1
+V	1.0	860:8	628:1	659:8
+V	1.0	566:8	628:1	683:4	824:4
+V	1.0	892:8	628:1	687:8
+V	1.0	967:1	628:1	965:1
+V	1.0	873:8	629:1	659:8
+V	1.0	579:8	629:1	683:4	824:4
+V	1.0	905:8	629:1	687:8
+V	1.0	980:1	629:1	965:1
+V	1.0	872:8	630:1	659:8
+V	1.0	578:8	630:1	683:4	824:4
+V	1.0	904:8	630:1	687:8
+V	1.0	979:1	630:1	965:1
+V	1.0	871:8	631:1	659:8
+V	1.0	577:8	631:1	683:4	824:4
+V	1.0	903:8	631:1	687:8
+V	1.0	978:1	631:1	965:1
+V	1.0	870:8	632:1	659:8
+V	1.0	576:8	632:1	683:4	824:4
+V	1.0	902:8	632:1	687:8
+V	1.0	977:1	632:1	965:1
+V	1.0	529:1	633:1	744:3	937:2	948:3
+V	1.0	782:1	633:1	781:1	937:1
+V	1.0	635:1	634:9
+V	1.0	634:9	635:1
+V	1.0	638:4	641:4
+V	1.0	639:1	643:1	658:1	659:7
+V	1.0	642:1	643:1	760:8
+V	1.0	465:4	645:1	653:1	906:1
+V	1.0	654:1	653:1	702:1
+D	shaped_recipes	45
+D	shaped_recipes	46
+V	1.0	657:1	656:1	745:1
+V	1.0	595:1	659:3	790:3	958:3,959:3,960:3,961:3,962:3,963:3
+V	1.0	660:3	659:3	
+V	1.0	483:1	659:5	752:1	760:3
+V	1.0	661:16	659:6
+V	1.0	818:1	662:1	816:4	
+V	1.0	662:1	663:4
+V	1.0	665:9	664:1
+V	1.0	680:1	665:1	906:2
+V	1.0	666:9	665:1
+V	1.0	681:1	665:2	906:1
+V	1.0	675:1	665:2	906:2	
+V	1.0	728:1	665:2
+V	1.0	670:1	665:3	906:2	
+V	1.0	678:1	665:3	906:2	
+V	1.0	555:1	665:4	816:1	
+V	1.0	671:1	665:4	
+V	1.0	674:1	665:5	
+V	1.0	679:6	665:6	816:1	906:1	
+V	1.0	677:1	665:7	
+V	1.0	673:1	665:8	
+V	1.0	664:1	665:9
+V	1.0	848:1	666:8	741:1
+V	1.0	665:1	666:9
+V	1.0	939:1	686:5	824:4,825:4
+V	1.0	948:9	688:1
+V	1.0	691:1	690:1	745:1
+V	1.0	702:9	695:1
+V	1.0	462:1	695:3	702:4	
+V	1.0	944:2	702:1	767:1,768:1,769:1,770:1,771:1,772:1	906:1
+V	1.0	838:1	702:1	767:6,768:6,769:6,770:6,771:6,772:6	
+V	1.0	707:1	702:1	906:2
+V	1.0	704:9	702:1
+V	1.0	708:1	702:2	906:1
+V	1.0	700:1	702:2	906:2	
+V	1.0	837:1	702:2	
+V	1.0	689:1	702:2
+V	1.0	693:1	702:3	906:2	
+V	1.0	706:1	702:3	906:2	
+V	1.0	527:1	702:3	
+V	1.0	563:1	702:4	816:1	
+V	1.0	696:1	702:4	
+V	1.0	709:1	702:4
+V	1.0	699:1	702:5	
+V	1.0	745:1	702:5	
+V	1.0	596:6	702:6	816:1	920:1	
+V	1.0	461:6	702:6	819:1	906:2
+V	1.0	797:16	702:6	906:1	
+V	1.0	694:16	702:6
+V	1.0	698:3	702:6
+V	1.0	548:1	702:7	
+V	1.0	703:1	702:7	
+V	1.0	697:1	702:8	
+V	1.0	695:1	702:9
+D	shaped_recipes	266
+D	shaped_recipes	258
+D	shaped_recipes	259
+V	1.0	702:1	704:9
+V	1.0	627:9	718:1
+V	1.0	516:1	721:1	764:3
+V	1.0	710:1	721:1	906:8
+V	1.0	722:1	721:4	
+V	1.0	724:1	721:5	
+V	1.0	725:1	721:7	
+V	1.0	723:1	721:8	
+V	1.0	771:4	731:1
+V	1.0	772:4	732:1
+D	shaped_recipes	217
+D	shaped_recipes	337
+V	1.0	767:4	733:1
+V	1.0	768:4	734:1
+V	1.0	769:4	735:1
+V	1.0	770:4	736:1
+V	1.0	738:1	739:4
+V	1.0	743:1	741:1
+V	1.0	742:1	741:9
+V	1.0	940:1	745:1	939:1
+V	1.0	561:6	746:6
+V	1.0	928:6	749:3
+V	1.0	751:4	749:6	
+V	1.0	750:6	749:6
+V	1.0	811:1	753:2	755:2
+V	1.0	754:1	753:9
+V	1.0	749:1	755:4
+V	1.0	740:1	764:8	
+V	1.0	907:1	766:1	843:1
+V	1.0	957:1	767:1,768:1,769:1,770:1,771:1,772:1	906:2
+V	1.0	952:1	767:1,768:1,769:1,770:1,771:1,772:1
+V	1.0	964:1	767:2,768:2,769:2,770:2,771:2,772:2	906:1
+V	1.0	954:1	767:2,768:2,769:2,770:2,771:2,772:2	906:2	
+V	1.0	906:4	767:2,768:2,769:2,770:2,771:2,772:2
+V	1.0	956:1	767:2,768:2,769:2,770:2,771:2,772:2
+V	1.0	647:1	767:2	906:4
+V	1.0	951:1	767:3,768:3,769:3,770:3,771:3,772:3	906:2	
+V	1.0	955:1	767:3,768:3,769:3,770:3,771:3,772:3	906:2	
+V	1.0	484:1	767:3,768:3,769:3,770:3,771:3,772:3	965:3
+V	1.0	485:1	767:3,768:3,769:3,770:3,771:3,772:3	966:3
+V	1.0	486:1	767:3,768:3,769:3,770:3,771:3,772:3	967:3
+V	1.0	487:1	767:3,768:3,769:3,770:3,771:3,772:3	968:3
+V	1.0	488:1	767:3,768:3,769:3,770:3,771:3,772:3	969:3
+V	1.0	489:1	767:3,768:3,769:3,770:3,771:3,772:3	970:3
+V	1.0	490:1	767:3,768:3,769:3,770:3,771:3,772:3	971:3
+V	1.0	491:1	767:3,768:3,769:3,770:3,771:3,772:3	972:3
+V	1.0	492:1	767:3,768:3,769:3,770:3,771:3,772:3	973:3
+V	1.0	493:1	767:3,768:3,769:3,770:3,771:3,772:3	974:3
+V	1.0	494:1	767:3,768:3,769:3,770:3,771:3,772:3	975:3
+V	1.0	495:1	767:3,768:3,769:3,770:3,771:3,772:3	976:3
+V	1.0	496:1	767:3,768:3,769:3,770:3,771:3,772:3	977:3
+V	1.0	497:1	767:3,768:3,769:3,770:3,771:3,772:3	978:3
+V	1.0	498:1	767:3,768:3,769:3,770:3,771:3,772:3	979:3
+V	1.0	499:1	767:3,768:3,769:3,770:3,771:3,772:3	980:3
+V	1.0	519:4	767:3,768:3,769:3,770:3,771:3,772:3	
+V	1.0	958:6	767:3
+V	1.0	588:1	767:4,768:4,769:4,770:4,771:4,772:4
+V	1.0	646:3	767:4	906:2
+V	1.0	513:1	767:5	
+V	1.0	840:3	767:6,768:6,769:6,770:6,771:6,772:6	906:1	
+V	1.0	942:2	767:6,768:6,769:6,770:6,771:6,772:6
+V	1.0	758:4	767:6	
+V	1.0	953:3	767:6
+V	1.0	757:1	767:8,768:8,769:8,770:8,771:8,772:8	816:1
+V	1.0	549:1	767:8,768:8,769:8,770:8,771:8,772:8	
+V	1.0	856:1	768:2	906:4
+V	1.0	959:6	768:3
+V	1.0	855:3	768:4	906:2
+V	1.0	853:1	768:5	
+V	1.0	857:4	768:6	
+V	1.0	854:3	768:6
+V	1.0	507:1	769:2	906:4
+V	1.0	960:6	769:3
+V	1.0	506:3	769:4	906:2
+V	1.0	504:1	769:5	
+V	1.0	508:4	769:6	
+V	1.0	505:3	769:6
+V	1.0	715:1	770:2	906:4
+V	1.0	961:6	770:3
+V	1.0	714:3	770:4	906:2
+V	1.0	712:1	770:5	
+V	1.0	716:4	770:6	
+V	1.0	713:3	770:6
+D	shaped_recipes	108
+D	shaped_recipes	271
+V	1.0	459:1	771:2	906:4
+V	1.0	962:6	771:3
+V	1.0	458:3	771:4	906:2
+V	1.0	456:1	771:5	
+V	1.0	460:4	771:6	
+V	1.0	457:3	771:6
+V	1.0	593:1	772:2	906:4
+V	1.0	963:6	772:3
+V	1.0	592:3	772:4	906:2
+V	1.0	590:1	772:5	
+V	1.0	594:4	772:6	
+V	1.0	591:3	772:6
+V	1.0	836:1	779:5	780:4
+V	1.0	776:1	780:4
+V	1.0	777:1	780:9
+V	1.0	730:1	781:1	941:1
+V	1.0	783:4	781:1
+V	1.0	788:6	786:3
+V	1.0	789:4	786:6	
+V	1.0	787:1	788:2
+V	1.0	562:1	790:1	819:3	908:3	
+V	1.0	909:1	790:1	911:1
+V	1.0	791:1	790:4
+V	1.0	793:2	791:2
+V	1.0	929:6	791:3,792:3,793:3
+V	1.0	794:4	791:6,792:6,793:6	
+V	1.0	721:1	795:4
+V	1.0	618:1	800:1
+V	1.0	621:1	801:1
+V	1.0	622:1	802:1
+V	1.0	630:1	803:1
+V	1.0	618:1	804:1
+V	1.0	623:1	805:1
+V	1.0	630:1	806:1
+V	1.0	632:1	807:1
+V	1.0	630:1	808:1
+V	1.0	922:6	812:3,813:3,814:3
+V	1.0	814:4	812:4
+V	1.0	815:4	812:6,813:6,814:6	
+V	1.0	821:1	816:1	819:2	908:3
+V	1.0	819:1	816:1	906:1
+V	1.0	817:1	816:9
+V	1.0	816:9	817:1
+V	1.0	937:1	820:1
+V	1.0	764:3	820:3
+D	shaped_recipes	175
+V	1.0	826:1	824:4
+V	1.0	812:1	825:4
+V	1.0	924:6	826:3,827:3,828:3
+V	1.0	828:4	826:4
+V	1.0	829:4	826:6,827:6,828:6	
+V	1.0	843:9	842:1
+V	1.0	720:2	843:1	936:4	
+V	1.0	842:1	843:9
+V	1.0	845:6	844:3
+V	1.0	844:1	846:4
+V	1.0	874:16	858:6
+V	1.0	875:16	859:6
+V	1.0	876:16	860:6
+V	1.0	877:16	861:6
+V	1.0	878:16	862:6
+V	1.0	879:16	863:6
+V	1.0	880:16	864:6
+V	1.0	881:16	865:6
+V	1.0	882:16	866:6
+V	1.0	883:16	867:6
+V	1.0	884:16	868:6
+V	1.0	885:16	869:6
+V	1.0	886:16	870:6
+V	1.0	887:16	871:6
+V	1.0	888:16	872:6
+V	1.0	889:16	873:6
+V	1.0	474:1	906:1	965:6	
+V	1.0	473:1	906:1	966:6	
+V	1.0	478:1	906:1	967:6	
+V	1.0	477:1	906:1	968:6	
+V	1.0	476:1	906:1	969:6	
+V	1.0	475:1	906:1	970:6	
+V	1.0	468:1	906:1	971:6	
+V	1.0	467:1	906:1	972:6	
+V	1.0	472:1	906:1	973:6	
+V	1.0	471:1	906:1	974:6	
+V	1.0	470:1	906:1	975:6	
+V	1.0	469:1	906:1	976:6	
+V	1.0	482:1	906:1	977:6	
+V	1.0	481:1	906:1	978:6	
+V	1.0	480:1	906:1	979:6	
+V	1.0	479:1	906:1	980:6	
+V	1.0	652:1	906:3	936:2	
+V	1.0	518:1	906:3	936:3	
+D	shaped_recipes	7
+V	1.0	464:1	906:6	923:1	
+V	1.0	717:3	906:7	
+V	1.0	763:1	906:8	965:1,966:1,967:1,968:1,969:1,970:1,971:1,972:1,973:1,974:1,975:1,976:1,977:1,978:1,979:1,980:1
+V	1.0	917:1	908:1
+V	1.0	920:1	908:2
+V	1.0	923:6	908:3
+V	1.0	932:4	908:4
+V	1.0	910:4	909:4
+V	1.0	912:4	911:4
+D	shaped_recipes	192
+V	1.0	914:4	913:4
+V	1.0	813:1	922:2
+V	1.0	827:1	924:2
+V	1.0	935:1	927:2
+V	1.0	792:1	929:2
+V	1.0	933:1	932:1	945:1
+V	1.0	927:6	932:3,933:3,934:3,935:3
+V	1.0	916:4	932:6,933:6,934:6,935:6	
+V	1.0	965:1	936:4
+D	shaped_recipes	179
+V	1.0	520:1	948:3
+V	1.0	688:1	948:9
+D	shaped_recipes	174
+D	shaped_recipes	180
+V	1.0	530:3	965:2
+V	1.0	531:3	966:2
+V	1.0	532:3	967:2
+V	1.0	533:3	968:2
+V	1.0	534:3	969:2
+V	1.0	535:3	970:2
+V	1.0	536:3	971:2
+V	1.0	537:3	972:2
+V	1.0	538:3	973:2
+V	1.0	539:3	974:2
+V	1.0	540:3	975:2
+V	1.0	541:3	976:2
+V	1.0	542:3	977:2
+V	1.0	543:3	978:2
+V	1.0	544:3	979:2
+V	1.0	545:3	980:2
+V	1.0	620:1	982:1
+X	11.77	74:1	8	321,661,844,845,846,906
+P
+D	furnace	27
+D	furnace	6
+D	furnace	5
+D	furnace	4
+D	furnace	7
+D	furnace	8
+D	furnace	9
+D	furnace	22
+D	furnace	19
+D	furnace	20
+D	furnace	21
+D	furnace	25
+D	furnace	18
+D	furnace	17
+D	furnace	16
+D	furnace	24
+D	furnace	26
+D	furnace	12
+D	furnace	11
+D	furnace	10
+D	furnace	13
+D	furnace	14
+D	furnace	15
+D	furnace	1
+D	furnace	2
+D	furnace	3
+D	furnace	23
+R	14.0	580:1	500:1
+R	14.0	625:1	528:1
+R	14.0	704:1	
+R	14.0	704:1	
+R	14.0	704:1	
+R	14.0	704:1	
+R	14.0	581:1	551:1
+R	14.0	552:1	
+R	14.0	687:1	553:1
+R	14.0	522:1	554:1
+R	14.0	556:1	
+R	14.0	908:1	559:1
+R	14.0	597:1	
+R	14.0	634:1	
+R	14.0	582:1	650:1
+R	14.0	583:1	651:1
+R	14.0	665:1	667:1
+R	14.0	666:1	670:1
+R	14.0	666:1	671:1
+R	14.0	666:1	673:1
+R	14.0	666:1	674:1
+R	14.0	666:1	675:1
+R	14.0	666:1	676:1
+R	14.0	666:1	677:1
+R	14.0	666:1	678:1
+R	14.0	666:1	680:1
+R	14.0	666:1	681:1
+R	14.0	704:1	693:1
+R	14.0	704:1	696:1
+R	14.0	704:1	697:1
+R	14.0	704:1	699:1
+R	14.0	704:1	700:1
+R	14.0	704:1	701:1
+R	14.0	704:1	703:1
+R	14.0	702:1	705:1
+R	14.0	704:1	706:1
+R	14.0	704:1	707:1
+R	14.0	704:1	708:1
+R	14.0	627:1	
+R	14.0	557:1	731:1,732:1
+R	14.0	557:1	733:1,734:1,735:1,736:1
+R	14.0	584:1	
+R	14.0	755:1	756:1
+R	14.0	585:1	774:1
+R	14.0	466:1	775:1
+R	14.0	790:1	
+R	14.0	586:1	
+R	14.0	816:1	
+R	14.0	659:1	824:1,825:1
+R	14.0	851:1	852:1
+R	14.0	950:1	890:1
+R	14.0	761:1	891:1
+R	14.0	784:1	892:1
+R	14.0	512:1	893:1
+R	14.0	525:1	894:1
+R	14.0	685:1	895:1
+R	14.0	809:1	896:1
+R	14.0	509:1	897:1
+R	14.0	737:1	898:1
+R	14.0	727:1	899:1
+R	14.0	983:1	900:1
+R	14.0	729:1	901:1
+R	14.0	765:1	902:1
+R	14.0	684:1	903:1
+R	14.0	841:1	904:1
+R	14.0	589:1	905:1
+R	14.0	934:1	932:1
+M	ic2:advanced_ejector_upgrade	446	ic2:ejector_upgrade
+M	ic2:advanced_pulling_upgrade	447	ic2:pulling_upgrade
+M	ic2:air	-1	
+M	ic2:air_cell	165	ic2:air_cell
+M	ic2:ashes	200	ic2:iridium_ore
+M	ic2:basalt	297	minecraft:copper_ore
+M	ic2:biogas	-1	
+M	ic2:biogas_cell	165	ic2:biogas_cell
+M	ic2:biomass	-1	
+M	ic2:biomass_cell	165	ic2:biomass_cell
+M	ic2:cf_cell	165	ic2:cf_cell
+M	ic2:coke	-1	
+M	ic2:construction_foam	-1	
+M	ic2:coolant	-1	
+M	ic2:creative_generator	425	ic2:steam_repressurizer
+M	ic2:creosote	-1	
+M	ic2:creosote_cell	165	ic2:creosote_cell
+M	ic2:crop_seed_bag	-1	
+M	ic2:distilled_water	-1	
+M	ic2:distilled_water_cell	165	ic2:distilled_water_cell
+M	ic2:filled_fuel_can	-1	
+M	ic2:foam	-1	
+M	ic2:heavy_water	-1	
+M	ic2:heavy_water_cell	165	ic2:heavy_water_cell
+M	ic2:hops	100	ic2:grin_powder
+M	ic2:hot_coolant	-1	
+M	ic2:hot_coolant_cell	165	ic2:hot_coolant_cell
+M	ic2:hot_water	-1	
+M	ic2:hot_water_cell	165	ic2:hot_water_cell
+M	ic2:hydrogen	-1	
+M	ic2:hydrogen_cell	165	ic2:hydrogen_cell
+M	ic2:lava_sheet	204	ic2:iodine
+M	ic2:legacy_uranium_pellet	230	ic2:tiny_plutonium
+M	ic2:lithium_fuel_rod	-1	
+M	ic2:mass_fabricator	430	ic2:weighted_item_distributor
+M	ic2:matter	202	ic2:resin
+M	ic2:milk	-1	
+M	ic2:milk_cell	165	ic2:milk_cell
+M	ic2:milk_dust	145	ic2:ender_eye_dust
+M	ic2:milk_wart	101	ic2:weed
+M	ic2:nuke	363	ic2:generator
+M	ic2:oil_berry	102	ic2:bobs_yer_uncle_ranks_berry
+M	ic2:oxygen	-1	
+M	ic2:oxygen_cell	165	ic2:oxygen_cell
+M	ic2:pahoehoe_lava	-1	
+M	ic2:pahoehoe_lava_cell	165	ic2:pahoehoe_lava_cell
+M	ic2:reinforced_foam	-1	
+M	ic2:reinforced_iron_scaffold	322	ic2:iron_scaffold
+M	ic2:reinforced_wood_scaffold	322	ic2:iron_scaffold
+M	ic2:remote_interface_upgrade	449	ic2:fluid_pulling_upgrade
+M	ic2:rubber_leaves	-1	
+M	ic2:steam	-1	
+M	ic2:steam_cell	165	ic2:steam_cell
+M	ic2:superheated_steam	-1	
+M	ic2:superheated_steam_cell	165	ic2:superheated_steam_cell
+M	ic2:terra_wart	-1	
+M	ic2:tiny_uranium_238	229	ic2:tiny_uranium_235
+M	ic2:trading_terminal	430	ic2:weighted_item_distributor
+M	ic2:uu_assembly_bench	430	ic2:weighted_item_distributor
+M	ic2:uu_matter	-1	
+M	ic2:wall	-1	
+M	ic2:water_sheet	204	ic2:iodine
+M	ic2:weed_ex	-1	

@@ -1,0 +1,673 @@
+{
+  "variants": {
+    "frame=0": {
+      "model": "ic2:block/crops/stick"
+    },
+    "frame=1": {
+      "model": "ic2:block/crops/stick_upgraded"
+    },
+    "frame=2": {
+      "model": "ic2:block/crops/weed_1"
+    },
+    "frame=3": {
+      "model": "ic2:block/crops/weed_2"
+    },
+    "frame=4": {
+      "model": "ic2:block/crops/weed_3"
+    },
+    "frame=5": {
+      "model": "ic2:block/crops/weed_4"
+    },
+    "frame=6": {
+      "model": "ic2:block/crops/weed_5"
+    },
+    "frame=7": {
+      "model": "ic2:block/crops/wheat_1"
+    },
+    "frame=8": {
+      "model": "ic2:block/crops/wheat_2"
+    },
+    "frame=9": {
+      "model": "ic2:block/crops/wheat_3"
+    },
+    "frame=10": {
+      "model": "ic2:block/crops/wheat_4"
+    },
+    "frame=11": {
+      "model": "ic2:block/crops/wheat_5"
+    },
+    "frame=12": {
+      "model": "ic2:block/crops/wheat_6"
+    },
+    "frame=13": {
+      "model": "ic2:block/crops/wheat_7"
+    },
+    "frame=14": {
+      "model": "ic2:block/crops/pumpkin_1"
+    },
+    "frame=15": {
+      "model": "ic2:block/crops/pumpkin_2"
+    },
+    "frame=16": {
+      "model": "ic2:block/crops/pumpkin_3"
+    },
+    "frame=17": {
+      "model": "ic2:block/crops/pumpkin_4"
+    },
+    "frame=18": {
+      "model": "ic2:block/crops/melon_1"
+    },
+    "frame=19": {
+      "model": "ic2:block/crops/melon_2"
+    },
+    "frame=20": {
+      "model": "ic2:block/crops/melon_3"
+    },
+    "frame=21": {
+      "model": "ic2:block/crops/melon_4"
+    },
+    "frame=22": {
+      "model": "ic2:block/crops/dandelion_1"
+    },
+    "frame=23": {
+      "model": "ic2:block/crops/dandelion_2"
+    },
+    "frame=24": {
+      "model": "ic2:block/crops/dandelion_3"
+    },
+    "frame=25": {
+      "model": "ic2:block/crops/dandelion_4"
+    },
+    "frame=26": {
+      "model": "ic2:block/crops/rose_1"
+    },
+    "frame=27": {
+      "model": "ic2:block/crops/rose_2"
+    },
+    "frame=28": {
+      "model": "ic2:block/crops/rose_3"
+    },
+    "frame=29": {
+      "model": "ic2:block/crops/rose_4"
+    },
+    "frame=30": {
+      "model": "ic2:block/crops/blackthorn_1"
+    },
+    "frame=31": {
+      "model": "ic2:block/crops/blackthorn_2"
+    },
+    "frame=32": {
+      "model": "ic2:block/crops/blackthorn_3"
+    },
+    "frame=33": {
+      "model": "ic2:block/crops/blackthorn_4"
+    },
+    "frame=34": {
+      "model": "ic2:block/crops/tulip_1"
+    },
+    "frame=35": {
+      "model": "ic2:block/crops/tulip_2"
+    },
+    "frame=36": {
+      "model": "ic2:block/crops/tulip_3"
+    },
+    "frame=37": {
+      "model": "ic2:block/crops/tulip_4"
+    },
+    "frame=38": {
+      "model": "ic2:block/crops/cyazint_1"
+    },
+    "frame=39": {
+      "model": "ic2:block/crops/cyazint_2"
+    },
+    "frame=40": {
+      "model": "ic2:block/crops/cyazint_3"
+    },
+    "frame=41": {
+      "model": "ic2:block/crops/cyazint_4"
+    },
+    "frame=42": {
+      "model": "ic2:block/crops/venomilia_1"
+    },
+    "frame=43": {
+      "model": "ic2:block/crops/venomilia_2"
+    },
+    "frame=44": {
+      "model": "ic2:block/crops/venomilia_3"
+    },
+    "frame=45": {
+      "model": "ic2:block/crops/venomilia_4"
+    },
+    "frame=46": {
+      "model": "ic2:block/crops/venomilia_5"
+    },
+    "frame=47": {
+      "model": "ic2:block/crops/venomilia_6"
+    },
+    "frame=48": {
+      "model": "ic2:block/crops/reed_1"
+    },
+    "frame=49": {
+      "model": "ic2:block/crops/reed_2"
+    },
+    "frame=50": {
+      "model": "ic2:block/crops/reed_3"
+    },
+    "frame=51": {
+      "model": "ic2:block/crops/stickreed_1"
+    },
+    "frame=52": {
+      "model": "ic2:block/crops/stickreed_2"
+    },
+    "frame=53": {
+      "model": "ic2:block/crops/stickreed_3"
+    },
+    "frame=54": {
+      "model": "ic2:block/crops/stickreed_4"
+    },
+    "frame=55": {
+      "model": "ic2:block/crops/cocoa_1"
+    },
+    "frame=56": {
+      "model": "ic2:block/crops/cocoa_2"
+    },
+    "frame=57": {
+      "model": "ic2:block/crops/cocoa_3"
+    },
+    "frame=58": {
+      "model": "ic2:block/crops/cocoa_4"
+    },
+    "frame=59": {
+      "model": "ic2:block/crops/flax_1"
+    },
+    "frame=60": {
+      "model": "ic2:block/crops/flax_2"
+    },
+    "frame=61": {
+      "model": "ic2:block/crops/flax_3"
+    },
+    "frame=62": {
+      "model": "ic2:block/crops/flax_4"
+    },
+    "frame=63": {
+      "model": "ic2:block/crops/ferru_1"
+    },
+    "frame=64": {
+      "model": "ic2:block/crops/ferru_2"
+    },
+    "frame=65": {
+      "model": "ic2:block/crops/ferru_3"
+    },
+    "frame=66": {
+      "model": "ic2:block/crops/ferru_4"
+    },
+    "frame=67": {
+      "model": "ic2:block/crops/aurelia_1"
+    },
+    "frame=68": {
+      "model": "ic2:block/crops/aurelia_2"
+    },
+    "frame=69": {
+      "model": "ic2:block/crops/aurelia_3"
+    },
+    "frame=70": {
+      "model": "ic2:block/crops/aurelia_4"
+    },
+    "frame=71": {
+      "model": "ic2:block/crops/aurelia_5"
+    },
+    "frame=72": {
+      "model": "ic2:block/crops/redwheat_1"
+    },
+    "frame=73": {
+      "model": "ic2:block/crops/redwheat_2"
+    },
+    "frame=74": {
+      "model": "ic2:block/crops/redwheat_3"
+    },
+    "frame=75": {
+      "model": "ic2:block/crops/redwheat_4"
+    },
+    "frame=76": {
+      "model": "ic2:block/crops/redwheat_5"
+    },
+    "frame=77": {
+      "model": "ic2:block/crops/redwheat_6"
+    },
+    "frame=78": {
+      "model": "ic2:block/crops/redwheat_7"
+    },
+    "frame=79": {
+      "model": "ic2:block/crops/nether_wart_1"
+    },
+    "frame=80": {
+      "model": "ic2:block/crops/nether_wart_2"
+    },
+    "frame=81": {
+      "model": "ic2:block/crops/nether_wart_3"
+    },
+    "frame=82": {
+      "model": "ic2:block/crops/terra_wart_1"
+    },
+    "frame=83": {
+      "model": "ic2:block/crops/terra_wart_2"
+    },
+    "frame=84": {
+      "model": "ic2:block/crops/terra_wart_3"
+    },
+    "frame=85": {
+      "model": "ic2:block/crops/coffee_1"
+    },
+    "frame=86": {
+      "model": "ic2:block/crops/coffee_2"
+    },
+    "frame=87": {
+      "model": "ic2:block/crops/coffee_3"
+    },
+    "frame=88": {
+      "model": "ic2:block/crops/coffee_4"
+    },
+    "frame=89": {
+      "model": "ic2:block/crops/coffee_5"
+    },
+    "frame=90": {
+      "model": "ic2:block/crops/hops_1"
+    },
+    "frame=91": {
+      "model": "ic2:block/crops/hops_2"
+    },
+    "frame=92": {
+      "model": "ic2:block/crops/hops_3"
+    },
+    "frame=93": {
+      "model": "ic2:block/crops/hops_4"
+    },
+    "frame=94": {
+      "model": "ic2:block/crops/hops_5"
+    },
+    "frame=95": {
+      "model": "ic2:block/crops/hops_6"
+    },
+    "frame=96": {
+      "model": "ic2:block/crops/hops_7"
+    },
+    "frame=97": {
+      "model": "ic2:block/crops/carrots_1"
+    },
+    "frame=98": {
+      "model": "ic2:block/crops/carrots_2"
+    },
+    "frame=99": {
+      "model": "ic2:block/crops/carrots_3"
+    },
+    "frame=100": {
+      "model": "ic2:block/crops/potato_1"
+    },
+    "frame=101": {
+      "model": "ic2:block/crops/potato_2"
+    },
+    "frame=102": {
+      "model": "ic2:block/crops/potato_3"
+    },
+    "frame=103": {
+      "model": "ic2:block/crops/potato_4"
+    },
+    "frame=104": {
+      "model": "ic2:block/crops/red_mushroom_1"
+    },
+    "frame=105": {
+      "model": "ic2:block/crops/red_mushroom_2"
+    },
+    "frame=106": {
+      "model": "ic2:block/crops/red_mushroom_3"
+    },
+    "frame=107": {
+      "model": "ic2:block/crops/brown_mushroom_1"
+    },
+    "frame=108": {
+      "model": "ic2:block/crops/brown_mushroom_2"
+    },
+    "frame=109": {
+      "model": "ic2:block/crops/brown_mushroom_3"
+    },
+    "frame=110": {
+      "model": "ic2:block/crops/eatingplant_1"
+    },
+    "frame=111": {
+      "model": "ic2:block/crops/eatingplant_2"
+    },
+    "frame=112": {
+      "model": "ic2:block/crops/eatingplant_3"
+    },
+    "frame=113": {
+      "model": "ic2:block/crops/eatingplant_4"
+    },
+    "frame=114": {
+      "model": "ic2:block/crops/eatingplant_5"
+    },
+    "frame=115": {
+      "model": "ic2:block/crops/eatingplant_6"
+    },
+    "frame=116": {
+      "model": "ic2:block/crops/cyprium_1"
+    },
+    "frame=117": {
+      "model": "ic2:block/crops/cyprium_2"
+    },
+    "frame=118": {
+      "model": "ic2:block/crops/cyprium_3"
+    },
+    "frame=119": {
+      "model": "ic2:block/crops/cyprium_4"
+    },
+    "frame=120": {
+      "model": "ic2:block/crops/stagnium_1"
+    },
+    "frame=121": {
+      "model": "ic2:block/crops/stagnium_2"
+    },
+    "frame=122": {
+      "model": "ic2:block/crops/stagnium_3"
+    },
+    "frame=123": {
+      "model": "ic2:block/crops/stagnium_4"
+    },
+    "frame=124": {
+      "model": "ic2:block/crops/plumbiscus_1"
+    },
+    "frame=125": {
+      "model": "ic2:block/crops/plumbiscus_2"
+    },
+    "frame=126": {
+      "model": "ic2:block/crops/plumbiscus_3"
+    },
+    "frame=127": {
+      "model": "ic2:block/crops/plumbiscus_4"
+    },
+    "frame=128": {
+      "model": "ic2:block/crops/shining_1"
+    },
+    "frame=129": {
+      "model": "ic2:block/crops/shining_2"
+    },
+    "frame=130": {
+      "model": "ic2:block/crops/shining_3"
+    },
+    "frame=131": {
+      "model": "ic2:block/crops/shining_4"
+    },
+    "frame=132": {
+      "model": "ic2:block/crops/shining_5"
+    },
+    "frame=133": {
+      "model": "ic2:block/crops/beetroots_1"
+    },
+    "frame=134": {
+      "model": "ic2:block/crops/beetroots_2"
+    },
+    "frame=135": {
+      "model": "ic2:block/crops/beetroots_3"
+    },
+    "frame=136": {
+      "model": "ic2:block/crops/oak_sapling_1"
+    },
+    "frame=137": {
+      "model": "ic2:block/crops/oak_sapling_2"
+    },
+    "frame=138": {
+      "model": "ic2:block/crops/oak_sapling_3"
+    },
+    "frame=139": {
+      "model": "ic2:block/crops/oak_sapling_4"
+    },
+    "frame=140": {
+      "model": "ic2:block/crops/oak_sapling_5"
+    },
+    "frame=141": {
+      "model": "ic2:block/crops/spruce_sapling_1"
+    },
+    "frame=142": {
+      "model": "ic2:block/crops/spruce_sapling_2"
+    },
+    "frame=143": {
+      "model": "ic2:block/crops/spruce_sapling_3"
+    },
+    "frame=144": {
+      "model": "ic2:block/crops/spruce_sapling_4"
+    },
+    "frame=145": {
+      "model": "ic2:block/crops/spruce_sapling_5"
+    },
+    "frame=146": {
+      "model": "ic2:block/crops/birch_sapling_1"
+    },
+    "frame=147": {
+      "model": "ic2:block/crops/birch_sapling_2"
+    },
+    "frame=148": {
+      "model": "ic2:block/crops/birch_sapling_3"
+    },
+    "frame=149": {
+      "model": "ic2:block/crops/birch_sapling_4"
+    },
+    "frame=150": {
+      "model": "ic2:block/crops/birch_sapling_5"
+    },
+    "frame=151": {
+      "model": "ic2:block/crops/jungle_sapling_1"
+    },
+    "frame=152": {
+      "model": "ic2:block/crops/jungle_sapling_2"
+    },
+    "frame=153": {
+      "model": "ic2:block/crops/jungle_sapling_3"
+    },
+    "frame=154": {
+      "model": "ic2:block/crops/jungle_sapling_4"
+    },
+    "frame=155": {
+      "model": "ic2:block/crops/jungle_sapling_5"
+    },
+    "frame=156": {
+      "model": "ic2:block/crops/acacia_sapling_1"
+    },
+    "frame=157": {
+      "model": "ic2:block/crops/acacia_sapling_2"
+    },
+    "frame=158": {
+      "model": "ic2:block/crops/acacia_sapling_3"
+    },
+    "frame=159": {
+      "model": "ic2:block/crops/acacia_sapling_4"
+    },
+    "frame=160": {
+      "model": "ic2:block/crops/acacia_sapling_5"
+    },
+    "frame=161": {
+      "model": "ic2:block/crops/dark_oak_sapling_1"
+    },
+    "frame=162": {
+      "model": "ic2:block/crops/dark_oak_sapling_2"
+    },
+    "frame=163": {
+      "model": "ic2:block/crops/dark_oak_sapling_3"
+    },
+    "frame=164": {
+      "model": "ic2:block/crops/dark_oak_sapling_4"
+    },
+    "frame=165": {
+      "model": "ic2:block/crops/dark_oak_sapling_5"
+    },
+    "frame=166": {
+      "model": "ic2:block/crops/blazereed_1"
+    },
+    "frame=167": {
+      "model": "ic2:block/crops/blazereed_2"
+    },
+    "frame=168": {
+      "model": "ic2:block/crops/blazereed_3"
+    },
+    "frame=169": {
+      "model": "ic2:block/crops/blazereed_4"
+    },
+    "frame=170": {
+      "model": "ic2:block/crops/bobs_yer_uncle_ranks_berries_1"
+    },
+    "frame=171": {
+      "model": "ic2:block/crops/bobs_yer_uncle_ranks_berries_2"
+    },
+    "frame=172": {
+      "model": "ic2:block/crops/bobs_yer_uncle_ranks_berries_3"
+    },
+    "frame=173": {
+      "model": "ic2:block/crops/bobs_yer_uncle_ranks_berries_4"
+    },
+    "frame=174": {
+      "model": "ic2:block/crops/corium_1"
+    },
+    "frame=175": {
+      "model": "ic2:block/crops/corium_2"
+    },
+    "frame=176": {
+      "model": "ic2:block/crops/corium_3"
+    },
+    "frame=177": {
+      "model": "ic2:block/crops/corium_4"
+    },
+    "frame=178": {
+      "model": "ic2:block/crops/corpse_plant_1"
+    },
+    "frame=179": {
+      "model": "ic2:block/crops/corpse_plant_2"
+    },
+    "frame=180": {
+      "model": "ic2:block/crops/corpse_plant_3"
+    },
+    "frame=181": {
+      "model": "ic2:block/crops/corpse_plant_4"
+    },
+    "frame=182": {
+      "model": "ic2:block/crops/creeper_weed_1"
+    },
+    "frame=183": {
+      "model": "ic2:block/crops/creeper_weed_2"
+    },
+    "frame=184": {
+      "model": "ic2:block/crops/creeper_weed_3"
+    },
+    "frame=185": {
+      "model": "ic2:block/crops/creeper_weed_4"
+    },
+    "frame=186": {
+      "model": "ic2:block/crops/diareed_1"
+    },
+    "frame=187": {
+      "model": "ic2:block/crops/diareed_2"
+    },
+    "frame=188": {
+      "model": "ic2:block/crops/diareed_3"
+    },
+    "frame=189": {
+      "model": "ic2:block/crops/diareed_4"
+    },
+    "frame=190": {
+      "model": "ic2:block/crops/egg_plant_1"
+    },
+    "frame=191": {
+      "model": "ic2:block/crops/egg_plant_2"
+    },
+    "frame=192": {
+      "model": "ic2:block/crops/egg_plant_3"
+    },
+    "frame=193": {
+      "model": "ic2:block/crops/ender_blossom_1"
+    },
+    "frame=194": {
+      "model": "ic2:block/crops/ender_blossom_2"
+    },
+    "frame=195": {
+      "model": "ic2:block/crops/ender_blossom_3"
+    },
+    "frame=196": {
+      "model": "ic2:block/crops/ender_blossom_4"
+    },
+    "frame=197": {
+      "model": "ic2:block/crops/meat_rose_1"
+    },
+    "frame=198": {
+      "model": "ic2:block/crops/meat_rose_2"
+    },
+    "frame=199": {
+      "model": "ic2:block/crops/meat_rose_3"
+    },
+    "frame=200": {
+      "model": "ic2:block/crops/meat_rose_4"
+    },
+    "frame=201": {
+      "model": "ic2:block/crops/milk_wart_1"
+    },
+    "frame=202": {
+      "model": "ic2:block/crops/milk_wart_2"
+    },
+    "frame=203": {
+      "model": "ic2:block/crops/milk_wart_3"
+    },
+    "frame=204": {
+      "model": "ic2:block/crops/oil_berries_1"
+    },
+    "frame=205": {
+      "model": "ic2:block/crops/oil_berries_2"
+    },
+    "frame=206": {
+      "model": "ic2:block/crops/oil_berries_3"
+    },
+    "frame=207": {
+      "model": "ic2:block/crops/slime_plant_1"
+    },
+    "frame=208": {
+      "model": "ic2:block/crops/slime_plant_2"
+    },
+    "frame=209": {
+      "model": "ic2:block/crops/slime_plant_3"
+    },
+    "frame=210": {
+      "model": "ic2:block/crops/slime_plant_4"
+    },
+    "frame=211": {
+      "model": "ic2:block/crops/spidernip_1"
+    },
+    "frame=212": {
+      "model": "ic2:block/crops/spidernip_2"
+    },
+    "frame=213": {
+      "model": "ic2:block/crops/spidernip_3"
+    },
+    "frame=214": {
+      "model": "ic2:block/crops/spidernip_4"
+    },
+    "frame=215": {
+      "model": "ic2:block/crops/tearstalks_1"
+    },
+    "frame=216": {
+      "model": "ic2:block/crops/tearstalks_2"
+    },
+    "frame=217": {
+      "model": "ic2:block/crops/tearstalks_3"
+    },
+    "frame=218": {
+      "model": "ic2:block/crops/tearstalks_4"
+    },
+    "frame=219": {
+      "model": "ic2:block/crops/withereed_1"
+    },
+    "frame=220": {
+      "model": "ic2:block/crops/withereed_2"
+    },
+    "frame=221": {
+      "model": "ic2:block/crops/withereed_3"
+    },
+    "frame=222": {
+      "model": "ic2:block/crops/withereed_4"
+    }
+  }
+}

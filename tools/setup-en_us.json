@@ -1,0 +1,18 @@
+{
+  "ic2.setup.title": "IC² recipes, menus and resources",
+  "ic2.setup.download": "Open CurseForge",
+  "ic2.setup.folder": "Open folder",
+  "ic2.setup.retry": "Check again",
+  "ic2.setup.later": "Later",
+  "ic2.setup.later_hint": "Finish setup before playing. Use the IC² button at the top left of the title screen.",
+  "ic2.setup.missing": "IC² file missing. Install the resources below.",
+  "ic2.setup.wrong_file": "Wrong or damaged file. Check the IC² version.",
+  "ic2.setup.unavailable": "Download failed. Install the JAR manually.",
+  "ic2.setup.disk_error": "Could not read or save the resource pack.",
+  "ic2.setup.checking": "Checking the file and fetching resources…",
+  "ic2.setup.loading": "Applying resources…",
+  "ic2.setup.ready": "Resources ready",
+  "ic2.setup.step1": "Get the Minecraft 1.12.2 file from CurseForge",
+  "ic2.setup.step2": "Copy the JAR into ic2/import",
+  "ic2.setup.hint": "Keep the old JAR out of the mods folder."
+}

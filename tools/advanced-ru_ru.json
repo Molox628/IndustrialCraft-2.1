@@ -1,0 +1,5 @@
+{
+  "gui.ic2.upgrade.filters": "Фильтров %s / 9",
+  "gui.ic2.upgrade.invalid": "Некорректный фильтр",
+  "gui.ic2.upgrade.configure": "Настроить %s"
+}

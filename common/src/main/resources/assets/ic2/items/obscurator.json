@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "ic2:item/obscurator"
+      },
+      {
+        "type": "ic2:obscurator_preview"
+      }
+    ]
+  }
+}

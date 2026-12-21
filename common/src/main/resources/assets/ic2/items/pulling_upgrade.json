@@ -1,0 +1,54 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "ic2:upgrade_direction",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "ic2:item/pulling_upgrade"
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/pulling_upgrade_down"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/pulling_upgrade_up"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/pulling_upgrade_north"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/pulling_upgrade_south"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/pulling_upgrade_west"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/pulling_upgrade_east"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/ore_washing_plant_top",
+    "down": "ic2:block/ore_washing_plant_bottom",
+    "north": "ic2:block/ore_washing_plant_front",
+    "west": "ic2:block/ore_washing_plant_right",
+    "east": "ic2:block/ore_washing_plant_left",
+    "south": "ic2:block/ore_washing_plant_back",
+    "particle": "ic2:block/ore_washing_plant_left"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

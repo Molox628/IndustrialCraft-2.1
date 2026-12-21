@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:scrap",
+    {
+      "id": "#c:material_scrap",
+      "required": false
+    }
+  ]
+}

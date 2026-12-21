@@ -1,0 +1,9 @@
+{
+  "gui.ic2.transport.cells": "Fluid Containers",
+  "gui.ic2.transport.recovery": "Stored Items",
+  "gui.ic2.transport.empty": "No Fluid",
+  "gui.ic2.transport.amount": "Amount: %s / %s mB",
+  "gui.ic2.transport.capacity": "Capacity: %s mB",
+  "gui.ic2.transport.gas": "Type: Gas",
+  "gui.ic2.transport.liquid": "Type: Liquid"
+}

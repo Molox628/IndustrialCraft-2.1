@@ -1,0 +1,11 @@
+{
+  "parent": "ic2:block/steam_repressurizer",
+  "textures": {
+    "down": "ic2:block/steam/tank_bottom",
+    "up": "ic2:block/steam/tank_top",
+    "north": "ic2:block/steam/tank_side",
+    "east": "ic2:block/steam/tank_side",
+    "south": "ic2:block/steam/tank_side",
+    "west": "ic2:block/steam/tank_side"
+  }
+}

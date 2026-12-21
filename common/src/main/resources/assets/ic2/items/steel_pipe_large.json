@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "ic2:item/steel_pipe_large",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": 11119017
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 9145227
+            },
+            {
+              "type": "minecraft:constant",
+              "value": 8224125
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "ic2:item/steel_pipe_large",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": 8421504
+        },
+        {
+          "type": "minecraft:constant",
+          "value": 8421504
+        },
+        {
+          "type": "minecraft:constant",
+          "value": 8421504
+        }
+      ]
+    }
+  }
+}

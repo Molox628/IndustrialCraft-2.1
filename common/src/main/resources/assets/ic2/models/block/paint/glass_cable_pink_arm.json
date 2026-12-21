@@ -1,0 +1,7 @@
+{
+  "parent": "ic2:block/glass_cable_arm",
+  "textures": {
+    "wire": "ic2:block/energy/glass_cable_pink",
+    "particle": "ic2:block/energy/glass_cable_pink"
+  }
+}

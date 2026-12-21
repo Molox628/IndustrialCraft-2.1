@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:lead_dust",
+    {
+      "id": "#c:dusts/lead",
+      "required": false
+    }
+  ]
+}

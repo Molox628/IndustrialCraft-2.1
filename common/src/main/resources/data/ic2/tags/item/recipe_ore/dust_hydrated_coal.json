@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:coal_fuel_dust",
+    {
+      "id": "#c:dusts/hydrated_coal",
+      "required": false
+    }
+  ]
+}

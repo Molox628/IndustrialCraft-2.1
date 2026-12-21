@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "ic2:block/manual_kinetic_generator"
+  }
+}

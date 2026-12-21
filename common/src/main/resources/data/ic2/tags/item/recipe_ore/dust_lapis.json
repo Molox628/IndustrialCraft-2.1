@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:lapis_dust",
+    {
+      "id": "#c:dusts/lapis",
+      "required": false
+    }
+  ]
+}

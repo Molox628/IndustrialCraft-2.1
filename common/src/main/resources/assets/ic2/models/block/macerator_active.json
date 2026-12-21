@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/macerator_top_active",
+    "down": "ic2:block/macerator_bottom",
+    "north": "ic2:block/macerator_front_active",
+    "west": "ic2:block/macerator_leftrightback",
+    "east": "ic2:block/macerator_leftrightback",
+    "south": "ic2:block/macerator_leftrightback",
+    "particle": "ic2:block/macerator_leftrightback"
+  }
+}

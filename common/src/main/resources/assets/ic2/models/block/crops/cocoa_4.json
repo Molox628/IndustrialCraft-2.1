@@ -1,0 +1,6 @@
+{
+  "parent": "ic2:block/crop_planes",
+  "textures": {
+    "crop": "ic2:block/crops/cocoa_4"
+  }
+}

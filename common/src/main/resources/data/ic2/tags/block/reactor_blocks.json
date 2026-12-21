@@ -1,0 +1,13 @@
+{
+  "values": [
+    "ic2:nuclear_reactor",
+    "ic2:reactor_chamber",
+    "ic2:reactor_vessel",
+    "ic2:reactor_access_hatch",
+    "ic2:reactor_fluid_port",
+    "ic2:reactor_redstone_port",
+    "ic2:liquid_heat_exchanger",
+    "ic2:rci_rsh",
+    "ic2:rci_lzh"
+  ]
+}

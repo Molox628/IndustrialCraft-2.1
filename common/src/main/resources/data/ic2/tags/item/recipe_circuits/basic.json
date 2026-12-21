@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:circuit",
+    {
+      "id": "#c:circuits/basic",
+      "required": false
+    }
+  ]
+}

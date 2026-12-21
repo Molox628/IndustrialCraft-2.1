@@ -1,0 +1,7 @@
+{
+  "parent": "ic2:block/triple_insulated_iron_cable_arm",
+  "textures": {
+    "wire": "ic2:block/energy/iron_cable_3_green",
+    "particle": "ic2:block/energy/iron_cable_3_green"
+  }
+}

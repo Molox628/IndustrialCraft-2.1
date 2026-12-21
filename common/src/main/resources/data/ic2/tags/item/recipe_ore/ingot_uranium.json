@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:uranium_238",
+    {
+      "id": "#c:ingots/uranium",
+      "required": false
+    }
+  ]
+}

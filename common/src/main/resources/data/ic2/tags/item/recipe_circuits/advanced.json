@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:advanced_circuit",
+    {
+      "id": "#c:circuits/advanced",
+      "required": false
+    }
+  ]
+}

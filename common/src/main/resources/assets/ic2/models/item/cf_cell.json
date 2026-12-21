@@ -1,0 +1,6 @@
+{
+  "parent": "ic2:item/fluid/cell_window",
+  "textures": {
+    "fluid": "ic2:block/fluid/construction_foam_still"
+  }
+}

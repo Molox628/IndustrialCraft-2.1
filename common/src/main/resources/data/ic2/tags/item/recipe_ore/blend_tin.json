@@ -1,0 +1,11 @@
+{
+  "values": [
+    "ic2:tin_dust",
+    "ic2:crushed_tin",
+    "ic2:purified_tin",
+    {
+      "id": "#c:dusts/tin",
+      "required": false
+    }
+  ]
+}

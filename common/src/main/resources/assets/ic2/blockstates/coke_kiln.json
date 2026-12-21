@@ -1,0 +1,44 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "ic2:block/coke_kiln",
+      "y": 0,
+      "uvlock": true
+    },
+    "facing=east,lit=false": {
+      "model": "ic2:block/coke_kiln",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=south,lit=false": {
+      "model": "ic2:block/coke_kiln",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=west,lit=false": {
+      "model": "ic2:block/coke_kiln",
+      "y": 270,
+      "uvlock": true
+    },
+    "facing=north,lit=true": {
+      "model": "ic2:block/coke_kiln_active",
+      "y": 0,
+      "uvlock": true
+    },
+    "facing=east,lit=true": {
+      "model": "ic2:block/coke_kiln_active",
+      "y": 90,
+      "uvlock": true
+    },
+    "facing=south,lit=true": {
+      "model": "ic2:block/coke_kiln_active",
+      "y": 180,
+      "uvlock": true
+    },
+    "facing=west,lit=true": {
+      "model": "ic2:block/coke_kiln_active",
+      "y": 270,
+      "uvlock": true
+    }
+  }
+}

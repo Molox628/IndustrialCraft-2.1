@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:silver_dust",
+    {
+      "id": "#c:dusts/silver",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "message.ic2.attachment_placed": "Накладка установлена",
+  "message.ic2.attachment_removed": "Накладка снята",
+  "tooltip.ic2.cable_rating": "%s EU/т",
+  "tooltip.ic2.pipe_rate": "Скорость передачи: %s мБ/с",
+  "tooltip.ic2.pipe_capacity": "Вместимость: %s мБ",
+  "tooltip.ic2.pipe_wrench": "Для соединения труб используйте гаечный ключ",
+  "tooltip.ic2.crowbar": " Снять накладку с блока",
+  "tooltip.ic2.pump_cover": "Скорость откачки: %s мБ/с"
+}

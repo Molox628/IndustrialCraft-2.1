@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:lapis_plate",
+    {
+      "id": "#c:plates/lapis",
+      "required": false
+    }
+  ]
+}

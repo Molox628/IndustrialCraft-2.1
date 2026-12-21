@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:tin_ingot",
+    {
+      "id": "#c:ingots/tin",
+      "required": false
+    }
+  ]
+}

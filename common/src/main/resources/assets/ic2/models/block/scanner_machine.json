@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/scanner_top",
+    "down": "ic2:block/scanner_bottom",
+    "north": "ic2:block/scanner_front",
+    "west": "ic2:block/scanner_leftright",
+    "east": "ic2:block/scanner_leftright",
+    "south": "ic2:block/scanner_back",
+    "particle": "ic2:block/scanner_leftright"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

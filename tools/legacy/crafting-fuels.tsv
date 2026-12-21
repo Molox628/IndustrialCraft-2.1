@@ -1,0 +1,41 @@
+index	stack	noLava	withLava	energy	remainder
+131	ic2:rubber_wood@0*1	300	300	0	
+132	ic2:sapling@0*1	80	80	0	
+133	ic2:scaffold@0*1	300	300	0	
+134	ic2:scaffold@1*1	300	300	0	
+251	ic2:dust@6*1	0	0	16000	
+362	ic2:crafting@23*1	350	350	0	
+363	ic2:crafting@24*1	3150	3150	0	
+403	ic2:single_use_battery@0*1	0	0	1200	
+578	ic2:fluid_cell@0*1{Fluid:{FluidName:"lava",Amount:1000}}	0	2000	0	ic2:fluid_cell@0*1
+627	ic2:coke@0*1	3200	3200	0	
+628	minecraft:coal@0*1	1600	1600	0	
+629	minecraft:coal_block@0*1	16000	16000	0	
+630	minecraft:stick@0*1	100	100	0	
+631	minecraft:blaze_rod@0*1	2400	2400	0	
+632	minecraft:sapling@0*1	100	100	0	
+633	minecraft:log@0*1	300	300	0	
+634	minecraft:planks@0*1	300	300	0	
+635	minecraft:wooden_slab@0*1	150	150	0	
+636	minecraft:wooden_pickaxe@0*1	200	200	0	
+637	minecraft:reeds@0*1	50	50	0	
+638	minecraft:cactus@0*1	50	50	0	
+639	minecraft:lava_bucket@0*1	0	2000	0	minecraft:bucket@0*1
+640	minecraft:redstone@0*1	0	0	800	
+641	minecraft:boat@0*1	400	400	0	
+642	minecraft:bowl@0*1	100	100	0	
+643	minecraft:ladder@0*1	300	300	0	
+644	minecraft:bow@0*1	300	300	0	
+645	minecraft:wool@0*1	100	100	0	
+646	minecraft:wooden_pressure_plate@0*1	300	300	0	
+647	minecraft:chest@0*1	300	300	0	
+648	minecraft:bookshelf@0*1	300	300	0	
+649	minecraft:carpet@0*1	67	67	0	
+650	minecraft:trapdoor@0*1	300	300	0	
+651	minecraft:wooden_door@0*1	200	200	0	
+652	minecraft:sign@0*1	200	200	0	
+653	minecraft:fence@0*1	300	300	0	
+654	minecraft:fence_gate@0*1	300	300	0	
+655	minecraft:banner@0*1	300	300	0	
+656	minecraft:fishing_rod@0*1	300	300	0	
+657	minecraft:wooden_button@0*1	100	100	0	

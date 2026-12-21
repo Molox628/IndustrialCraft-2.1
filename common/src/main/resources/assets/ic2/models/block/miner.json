@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/mining/miner_leftright",
+    "down": "ic2:block/mining/miner_bottom",
+    "up": "ic2:block/mining/miner_top",
+    "north": "ic2:block/mining/miner_front",
+    "east": "ic2:block/mining/miner_leftright",
+    "south": "ic2:block/mining/miner_back",
+    "west": "ic2:block/mining/miner_leftright"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

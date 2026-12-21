@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:silicon_dioxide_dust",
+    {
+      "id": "#c:dusts/silicon_dioxide",
+      "required": false
+    }
+  ]
+}

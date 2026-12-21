@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:gold_dust",
+    {
+      "id": "#c:dusts/gold",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+registry	original	original_meta	lookup_only	candidate_26_4	original_te_source	recipe_files_26_4	original_output
+BLOCKS	ic2:air		cell_only	air_cell			
+BLOCKS	ic2:biogas		cell_only	biogas_cell			
+BLOCKS	ic2:biomass		cell_only	biomass_cell			
+BLOCKS	ic2:construction_foam		cell_only	cf_cell			
+BLOCKS	ic2:coolant		cell_only	coolant_cell			
+BLOCKS	ic2:creosote		cell_only	creosote_cell			
+BLOCKS	ic2:distilled_water		cell_only	distilled_water_cell			
+BLOCKS	ic2:dynamite		same_id	dynamite			
+BLOCKS	ic2:fence		renamed	iron_fence			
+BLOCKS	ic2:foam		same_id	foam			
+BLOCKS	ic2:glass		renamed	reinforced_glass			
+BLOCKS	ic2:heavy_water		cell_only	heavy_water_cell			
+BLOCKS	ic2:hot_coolant		cell_only	hot_coolant_cell			
+BLOCKS	ic2:hot_water		cell_only	hot_water_cell			
+BLOCKS	ic2:hydrogen		cell_only	hydrogen_cell			
+BLOCKS	ic2:leaves		renamed	rubber_leaves			
+BLOCKS	ic2:milk		cell_only	milk_cell			
+BLOCKS	ic2:mining_pipe		same_id	mining_pipe			
+BLOCKS	ic2:oxygen		cell_only	oxygen_cell			
+BLOCKS	ic2:pahoehoe_lava		cell_only	pahoehoe_lava_cell			
+BLOCKS	ic2:refractory_bricks		same_id	refractory_bricks			
+BLOCKS	ic2:reinforced_door		same_id	reinforced_door			
+BLOCKS	ic2:resource		family	advanced_machine,basalt,bronze_block,lead_block,lead_ore,machine,reactor_vessel,reinforced_stone,silver_block,steel_block,tin_block,tin_ore,uranium_block,uranium_ore			
+BLOCKS	ic2:rubber_wood		same_id	rubber_wood			
+BLOCKS	ic2:sapling		renamed	rubber_sapling			
+BLOCKS	ic2:scaffold		family	iron_scaffold,reinforced_iron_scaffold,reinforced_wood_scaffold,wood_scaffold			
+BLOCKS	ic2:sheet		family	resin_sheet,rubber_sheet,wool_sheet			
+BLOCKS	ic2:steam		cell_only	steam_cell			
+BLOCKS	ic2:superheated_steam		cell_only	superheated_steam_cell			
+BLOCKS	ic2:te		see_TE_BLOCKS				
+BLOCKS	ic2:uu_matter		cell_only	uu_matter_cell			
+BLOCKS	ic2:wall		same_id	wall			
+BLOCKS	ic2:weed_ex		cell_only	weed_ex_cell			
+CROPS	ic2:acacia_sapling		crop_card	acacia_sapling			
+CROPS	ic2:aurelia		crop_card	aurelia			
+CROPS	ic2:beetroots		crop_card	beetroots			
+CROPS	ic2:birch_sapling		crop_card	birch_sapling			
+CROPS	ic2:blackthorn		crop_card	blackthorn			
+CROPS	ic2:blazereed		crop_card	blazereed			
+CROPS	ic2:bobs_yer_uncle_ranks_berries		crop_card	bobs_yer_uncle_ranks_berries			
+CROPS	ic2:brown_mushroom		crop_card	brown_mushroom			
+CROPS	ic2:carrots		crop_card	carrots			
+CROPS	ic2:cocoa		crop_card	cocoa			
+CROPS	ic2:coffee		crop_card	coffee			
+CROPS	ic2:corium		crop_card	corium			
+CROPS	ic2:corpse_plant		crop_card	corpse_plant			
+CROPS	ic2:creeper_weed		crop_card	creeper_weed			
+CROPS	ic2:cyazint		crop_card	cyazint			
+CROPS	ic2:cyprium		crop_card	cyprium			
+CROPS	ic2:dandelion		crop_card	dandelion			
+CROPS	ic2:dark_oak_sapling		crop_card	dark_oak_sapling			
+CROPS	ic2:diareed		crop_card	diareed			
+CROPS	ic2:eatingplant		crop_card	eatingplant			
+CROPS	ic2:egg_plant		crop_card	egg_plant			
+CROPS	ic2:ender_blossom		crop_card	ender_blossom			
+CROPS	ic2:ferru		crop_card	ferru			
+CROPS	ic2:flax		crop_card	flax			
+CROPS	ic2:hops		crop_card	hops			
+CROPS	ic2:jungle_sapling		crop_card	jungle_sapling			
+CROPS	ic2:meat_rose		crop_card	meat_rose			
+CROPS	ic2:melon		crop_card	melon			
+CROPS	ic2:milk_wart		crop_card	milk_wart			
+CROPS	ic2:nether_wart		crop_card	nether_wart			
+CROPS	ic2:oak_sapling		crop_card	oak_sapling			
+CROPS	ic2:oil_berries		crop_card	oil_berries			
+CROPS	ic2:plumbiscus		crop_card	plumbiscus			
+CROPS	ic2:potato		crop_card	potato			
+CROPS	ic2:pumpkin		crop_card	pumpkin			
+CROPS	ic2:red_mushroom		crop_card	red_mushroom			
+CROPS	ic2:redwheat		crop_card	redwheat			
+CROPS	ic2:reed		crop_card	reed			
+CROPS	ic2:rose		crop_card	rose			
+CROPS	ic2:shining		crop_card	shining			
+CROPS	ic2:slime_plant		crop_card	slime_plant			
+CROPS	ic2:spidernip		crop_card	spidernip			
+CROPS	ic2:spruce_sapling		crop_card	spruce_sapling			
+CROPS	ic2:stagnium		crop_card	stagnium			
+CROPS	ic2:stickreed		crop_card	stickreed			
+CROPS	ic2:tearstalks		crop_card	tearstalks			
+CROPS	ic2:terra_wart		crop_card	terra_wart			
+CROPS	ic2:tulip		crop_card	tulip			
+CROPS	ic2:venomilia		crop_card	venomilia			
+CROPS	ic2:weed		crop_card	weed			
+CROPS	ic2:wheat		crop_card	wheat			
+CROPS	ic2:withereed		crop_card	withereed			
+ENTITIES	ic2:carbon_boat		entity_id	carbon_boat			
+ENTITIES	ic2:dynamite		entity_id	dynamite			
+ENTITIES	ic2:electric_boat		entity_id	electric_boat			
+ENTITIES	ic2:fireproof_item		entity_review				
+ENTITIES	ic2:itnt		entity_review				
+ENTITIES	ic2:mining_laser		entity_review				
+ENTITIES	ic2:nuke		entity_review				
+ENTITIES	ic2:particle		entity_review				
+ENTITIES	ic2:rubber_boat		entity_id	rubber_boat			
+ENTITIES	ic2:sticky_dynamite		entity_id	dynamite_sticky			
+ITEMS	ic2:advanced_batpack		same_id	advanced_batpack			
+ITEMS	ic2:advanced_charging_re_battery		same_id	advanced_charging_re_battery			
+ITEMS	ic2:advanced_heat_exchanger		same_id	advanced_heat_exchanger			
+ITEMS	ic2:advanced_heat_vent		same_id	advanced_heat_vent			
+ITEMS	ic2:advanced_re_battery		same_id	advanced_re_battery			
+ITEMS	ic2:advanced_scanner		same_id	advanced_scanner			
+ITEMS	ic2:air		cell_only	air_cell			
+ITEMS	ic2:alloy_chestplate		same_id	alloy_chestplate			
+ITEMS	ic2:barrel		same_id	barrel			
+ITEMS	ic2:batpack		same_id	batpack			
+ITEMS	ic2:biogas		cell_only	biogas_cell			
+ITEMS	ic2:biomass		cell_only	biomass_cell			
+ITEMS	ic2:block_cutting_blade		family	diamond_block_cutting_blade,iron_block_cutting_blade,steel_block_cutting_blade			
+ITEMS	ic2:boat		family	broken_rubber_boat,carbon_boat,electric_boat,rubber_boat			
+ITEMS	ic2:booze_mug		family	booze_mug_beer_ale,booze_mug_beer_beer,booze_mug_beer_black_stuff,booze_mug_beer_brew,booze_mug_beer_dragon_blood,booze_mug_beer_youngster,booze_mug_rum			
+ITEMS	ic2:bronze_axe		same_id	bronze_axe			
+ITEMS	ic2:bronze_boots		same_id	bronze_boots			
+ITEMS	ic2:bronze_chestplate		same_id	bronze_chestplate			
+ITEMS	ic2:bronze_helmet		same_id	bronze_helmet			
+ITEMS	ic2:bronze_hoe		same_id	bronze_hoe			
+ITEMS	ic2:bronze_leggings		same_id	bronze_leggings			
+ITEMS	ic2:bronze_pickaxe		same_id	bronze_pickaxe			
+ITEMS	ic2:bronze_shovel		same_id	bronze_shovel			
+ITEMS	ic2:bronze_sword		same_id	bronze_sword			
+ITEMS	ic2:cable		family	copper_cable,detector_cable,double_insulated_gold_cable,double_insulated_iron_cable,glass_cable,gold_cable,insulated_copper_cable,insulated_gold_cable,insulated_iron_cable,insulated_tin_cable,iron_cable,splitter_cable,tin_cable,triple_insulated_iron_cable			
+ITEMS	ic2:casing		family	bronze_casing,copper_casing,gold_casing,iron_casing,lead_casing,steel_casing,tin_casing			
+ITEMS	ic2:cell		family	air_cell,biogas_cell,biomass_cell,cf_cell,coolant_cell,creosote_cell,distilled_water_cell,fluid_cell,heavy_water_cell,hot_coolant_cell,hot_water_cell,hydrogen_cell,lava_cell,milk_cell,oxygen_cell,pahoehoe_lava_cell,partial_water_cell,partial_weed_ex_cell,steam_cell,superheated_steam_cell,universal_cell,uu_matter_cell,water_cell,weed_ex_cell			
+ITEMS	ic2:cf_pack		same_id	cf_pack			
+ITEMS	ic2:chainsaw		same_id	chainsaw			
+ITEMS	ic2:charging_energy_crystal		same_id	charging_energy_crystal			
+ITEMS	ic2:charging_lapotron_crystal		same_id	charging_lapotron_crystal			
+ITEMS	ic2:charging_re_battery		same_id	charging_re_battery			
+ITEMS	ic2:coke		same_id	coke			
+ITEMS	ic2:component_heat_exchanger		same_id	component_heat_exchanger			
+ITEMS	ic2:component_heat_vent		same_id	component_heat_vent			
+ITEMS	ic2:construction_foam		cell_only	cf_cell			
+ITEMS	ic2:containment_box		same_id	containment_box			
+ITEMS	ic2:containment_plating		same_id	containment_plating			
+ITEMS	ic2:coolant		cell_only	coolant_cell			
+ITEMS	ic2:cover		family	pump_lv_cover,pump_mv_cover			
+ITEMS	ic2:crafting		family	advanced_circuit,alloy,bio_chaff,bronze_rotor_blade,bronze_shaft,carbon_fibre,carbon_mesh,carbon_plate,carbon_rotor_blade,cf_powder,circuit,coal_ball,coal_chunk,coil,coin,compressed_coal_ball,copper_boiler,electric_motor,fuel_rod,heat_conductor,industrial_diamond,iridium_plate,iron_rotor_blade,iron_shaft,jetpack_attachment_plate,plant_ball,power_unit,raw_crystal_memory,rubber,scrap,scrap_box,small_power_unit,steam_turbine,steam_turbine_blade,steel_rotor_blade,steel_shaft,tin_can,wood_rotor_blade			
+ITEMS	ic2:creosote		cell_only	creosote_cell			
+ITEMS	ic2:crop_res		family	bobs_yer_uncle_ranks_berry,coffee_beans,coffee_powder,fertilizer,grin_powder,hops,milk_wart,oil_berry,weed			
+ITEMS	ic2:crop_seed_bag		same_id	crop_seed_bag			
+ITEMS	ic2:crop_stick		same_id	crop_stick			
+ITEMS	ic2:cropnalyzer		same_id	cropnalyzer			
+ITEMS	ic2:crowbar		same_id	crowbar			
+ITEMS	ic2:crushed		family	crushed_copper,crushed_gold,crushed_iron,crushed_lead,crushed_silver,crushed_tin,crushed_uranium			
+ITEMS	ic2:crystal_memory		same_id	crystal_memory			
+ITEMS	ic2:cutter		same_id	cutter			
+ITEMS	ic2:debug_item		same_id	debug_item			
+ITEMS	ic2:depleted_isotope_fuel_rod		same_id	depleted_isotope_fuel_rod			
+ITEMS	ic2:diamond_drill		same_id	diamond_drill			
+ITEMS	ic2:distilled_water		cell_only	distilled_water_cell			
+ITEMS	ic2:drill		same_id	drill			
+ITEMS	ic2:dual_mox_fuel_rod		same_id	dual_mox_fuel_rod			
+ITEMS	ic2:dual_uranium_fuel_rod		same_id	dual_uranium_fuel_rod			
+ITEMS	ic2:dust		family	bronze_dust,clay_dust,coal_dust,coal_fuel_dust,copper_dust,diamond_dust,emerald_dust,ender_eye_dust,ender_pearl_dust,energium_dust,gold_dust,iron_dust,lapis_dust,lead_dust,lithium_dust,milk_dust,netherrack_dust,obsidian_dust,silicon_dioxide_dust,silver_dust,small_bronze_dust,small_copper_dust,small_diamond_dust,small_emerald_dust,small_gold_dust,small_iron_dust,small_lapis_dust,small_lead_dust,small_lithium_dust,small_obsidian_dust,small_silver_dust,small_sulfur_dust,small_tin_dust,stone_dust,sulfur_dust,tin_dust,tin_hydrated_dust			
+ITEMS	ic2:dynamite		same_id	dynamite			
+ITEMS	ic2:dynamite_sticky		same_id	dynamite_sticky			
+ITEMS	ic2:electric_hoe		same_id	electric_hoe			
+ITEMS	ic2:electric_treetap		same_id	electric_treetap			
+ITEMS	ic2:electric_wrench		same_id	electric_wrench			
+ITEMS	ic2:energy_crystal		same_id	energy_crystal			
+ITEMS	ic2:energy_pack		same_id	energy_pack			
+ITEMS	ic2:fence		renamed	iron_fence			
+ITEMS	ic2:filled_fuel_can		same_id	filled_fuel_can			
+ITEMS	ic2:filled_tin_can		same_id	filled_tin_can			
+ITEMS	ic2:fluid_cell		same_id	fluid_cell			
+ITEMS	ic2:foam		same_id	foam			
+ITEMS	ic2:foam_sprayer		same_id	foam_sprayer			
+ITEMS	ic2:forge_hammer		same_id	forge_hammer			
+ITEMS	ic2:frequency_transmitter		same_id	frequency_transmitter			
+ITEMS	ic2:glass		renamed	reinforced_glass			
+ITEMS	ic2:hazmat_chestplate		same_id	hazmat_chestplate			
+ITEMS	ic2:hazmat_helmet		same_id	hazmat_helmet			
+ITEMS	ic2:hazmat_leggings		same_id	hazmat_leggings			
+ITEMS	ic2:heat_exchanger		same_id	heat_exchanger			
+ITEMS	ic2:heat_plating		same_id	heat_plating			
+ITEMS	ic2:heat_storage		same_id	heat_storage			
+ITEMS	ic2:heat_vent		same_id	heat_vent			
+ITEMS	ic2:heatpack		same_id	heatpack			
+ITEMS	ic2:heavy_water		cell_only	heavy_water_cell			
+ITEMS	ic2:hex_heat_storage		same_id	hex_heat_storage			
+ITEMS	ic2:hot_coolant		cell_only	hot_coolant_cell			
+ITEMS	ic2:hot_water		cell_only	hot_water_cell			
+ITEMS	ic2:hydrogen		cell_only	hydrogen_cell			
+ITEMS	ic2:ingot		family	alloy_ingot,bronze_ingot,lead_ingot,silver_ingot,steel_ingot,tin_ingot			
+ITEMS	ic2:iodine_tablet		same_id	iodine_tablet			
+ITEMS	ic2:iridium_drill		same_id	iridium_drill			
+ITEMS	ic2:iridium_reflector		same_id	iridium_reflector			
+ITEMS	ic2:jetpack		same_id	jetpack			
+ITEMS	ic2:jetpack_electric		same_id	jetpack_electric			
+ITEMS	ic2:lapotron_crystal		same_id	lapotron_crystal			
+ITEMS	ic2:lappack		same_id	lappack			
+ITEMS	ic2:leaves		renamed	rubber_leaves			
+ITEMS	ic2:lithium_fuel_rod		same_id	lithium_fuel_rod			
+ITEMS	ic2:lzh_condensator		same_id	lzh_condensator			
+ITEMS	ic2:meter		same_id	meter			
+ITEMS	ic2:milk		cell_only	milk_cell			
+ITEMS	ic2:mining_laser		same_id	mining_laser			
+ITEMS	ic2:mining_pipe		same_id	mining_pipe			
+ITEMS	ic2:misc_resource		family	ashes,iodine,iridium_ore,iridium_shard,lava_sheet,matter,resin,slag,water_sheet			
+ITEMS	ic2:mox_fuel_rod		same_id	mox_fuel_rod			
+ITEMS	ic2:mug		family	coffee,cold_coffee,dark_coffee,empty_mug			
+ITEMS	ic2:nano_boots		same_id	nano_boots			
+ITEMS	ic2:nano_chestplate		same_id	nano_chestplate			
+ITEMS	ic2:nano_helmet		same_id	nano_helmet			
+ITEMS	ic2:nano_leggings		same_id	nano_leggings			
+ITEMS	ic2:nano_saber		same_id	nano_saber			
+ITEMS	ic2:neutron_reflector		same_id	neutron_reflector			
+ITEMS	ic2:nightvision_goggles		same_id	nightvision_goggles			
+ITEMS	ic2:nuclear		family	depleted_dual_mox,depleted_dual_uranium,depleted_mox,depleted_quad_mox,depleted_quad_uranium,depleted_uranium,legacy_mox_pellet,legacy_uranium_pellet,mox_pellet,plutonium,rtg_pellet,tiny_plutonium,tiny_uranium_235,tiny_uranium_238,uranium_235,uranium_238,uranium_pellet			
+ITEMS	ic2:obscurator		same_id	obscurator			
+ITEMS	ic2:overclocked_heat_vent		same_id	overclocked_heat_vent			
+ITEMS	ic2:oxygen		cell_only	oxygen_cell			
+ITEMS	ic2:pahoehoe_lava		cell_only	pahoehoe_lava_cell			
+ITEMS	ic2:painter		family	painter,painter_black,painter_blue,painter_brown,painter_cyan,painter_gray,painter_green,painter_light_blue,painter_light_gray,painter_lime,painter_magenta,painter_orange,painter_pink,painter_purple,painter_red,painter_white,painter_yellow			
+ITEMS	ic2:pipe		family	bronze_pipe_large,bronze_pipe_medium,bronze_pipe_small,bronze_pipe_tiny,steel_pipe_large,steel_pipe_medium,steel_pipe_small,steel_pipe_tiny			
+ITEMS	ic2:plate		family	bronze_plate,copper_plate,dense_bronze_plate,dense_copper_plate,dense_gold_plate,dense_iron_plate,dense_lapis_plate,dense_lead_plate,dense_obsidian_plate,dense_steel_plate,dense_tin_plate,gold_plate,iron_plate,lapis_plate,lead_plate,obsidian_plate,steel_plate,tin_plate			
+ITEMS	ic2:plating		same_id	plating			
+ITEMS	ic2:purified		family	purified_copper,purified_gold,purified_iron,purified_lead,purified_silver,purified_tin,purified_uranium			
+ITEMS	ic2:quad_mox_fuel_rod		same_id	quad_mox_fuel_rod			
+ITEMS	ic2:quad_uranium_fuel_rod		same_id	quad_uranium_fuel_rod			
+ITEMS	ic2:quantum_boots		same_id	quantum_boots			
+ITEMS	ic2:quantum_chestplate		same_id	quantum_chestplate			
+ITEMS	ic2:quantum_helmet		same_id	quantum_helmet			
+ITEMS	ic2:quantum_leggings		same_id	quantum_leggings			
+ITEMS	ic2:re_battery		same_id	re_battery			
+ITEMS	ic2:reactor_heat_exchanger		same_id	reactor_heat_exchanger			
+ITEMS	ic2:reactor_heat_vent		same_id	reactor_heat_vent			
+ITEMS	ic2:refractory_bricks		same_id	refractory_bricks			
+ITEMS	ic2:reinforced_door		same_id	reinforced_door			
+ITEMS	ic2:remote		same_id	remote			
+ITEMS	ic2:resource		family	advanced_machine,basalt,bronze_block,lead_block,lead_ore,machine,reactor_vessel,reinforced_stone,silver_block,steel_block,tin_block,tin_ore,uranium_block,uranium_ore			
+ITEMS	ic2:rotor_bronze		same_id	rotor_bronze			
+ITEMS	ic2:rotor_carbon		same_id	rotor_carbon			
+ITEMS	ic2:rotor_iron		same_id	rotor_iron			
+ITEMS	ic2:rotor_steel		same_id	rotor_steel			
+ITEMS	ic2:rotor_wood		same_id	rotor_wood			
+ITEMS	ic2:rsh_condensator		same_id	rsh_condensator			
+ITEMS	ic2:rubber_boots		same_id	rubber_boots			
+ITEMS	ic2:rubber_wood		same_id	rubber_wood			
+ITEMS	ic2:sapling		renamed	rubber_sapling			
+ITEMS	ic2:scaffold		family	iron_scaffold,reinforced_iron_scaffold,reinforced_wood_scaffold,wood_scaffold			
+ITEMS	ic2:scanner		same_id	scanner			
+ITEMS	ic2:sheet		family	resin_sheet,rubber_sheet,wool_sheet			
+ITEMS	ic2:single_use_battery		same_id	single_use_battery			
+ITEMS	ic2:solar_helmet		same_id	solar_helmet			
+ITEMS	ic2:static_boots		same_id	static_boots			
+ITEMS	ic2:steam		cell_only	steam_cell			
+ITEMS	ic2:superheated_steam		cell_only	superheated_steam_cell			
+ITEMS	ic2:te		see_TE_BLOCKS				
+ITEMS	ic2:terra_wart		same_id	terra_wart			
+ITEMS	ic2:tfbp		family	tfbp_blank,tfbp_chilling,tfbp_cultivation,tfbp_desertification,tfbp_flatification,tfbp_irrigation,tfbp_mushroom			
+ITEMS	ic2:thick_neutron_reflector		same_id	thick_neutron_reflector			
+ITEMS	ic2:tool_box		same_id	tool_box			
+ITEMS	ic2:treetap		same_id	treetap			
+ITEMS	ic2:tri_heat_storage		same_id	tri_heat_storage			
+ITEMS	ic2:upgrade		family	advanced_ejector_upgrade,advanced_pulling_upgrade,ejector_upgrade,energy_storage_upgrade,fluid_ejector_upgrade,fluid_pulling_upgrade,overclocker_upgrade,pulling_upgrade,redstone_inverter_upgrade,remote_interface_upgrade,transformer_upgrade			
+ITEMS	ic2:upgrade_kit		same_id	upgrade_kit			
+ITEMS	ic2:uranium_fuel_rod		same_id	uranium_fuel_rod			
+ITEMS	ic2:uu_matter		cell_only	uu_matter_cell			
+ITEMS	ic2:wall		same_id	wall			
+ITEMS	ic2:weed_ex		cell_only	weed_ex_cell			
+ITEMS	ic2:weeding_trowel		same_id	weeding_trowel			
+ITEMS	ic2:wind_meter		same_id	wind_meter			
+ITEMS	ic2:wrench		same_id	wrench			
+ITEMS	ic2:wrench_new		same_id	wrench_new			
+RECIPES	ic2:0		slot_pattern	reactor_vessel		reactor/reactor_vessel	ic2:resource@14*4
+RECIPES	ic2:1		slot_pattern	reactor_access_hatch		reactor/reactor_access_hatch	ic2:te@23*1
+RECIPES	ic2:10		slot_pattern	upgrade_kit		progression/upgrade_kit,progression/upgrade_kit_alternate	ic2:upgrade_kit@0*1
+RECIPES	ic2:100		slot_pattern	personal_chest		personal_chest	ic2:te@66*1
+RECIPES	ic2:101		slot_pattern	trade_o_mat		trade_o_mat	ic2:te@67*1
+RECIPES	ic2:102		slot_pattern	energy_o_mat		energy_o_mat	ic2:te@65*1
+RECIPES	ic2:103		slot_pattern	reactor_chamber		reactor/reactor_chamber	ic2:te@24*1
+RECIPES	ic2:104		slot_pattern	rubber_sheet		progression/rubber_sheet	ic2:sheet@1*3
+RECIPES	ic2:105		slot_pattern	resin_sheet		progression/resin_sheet	ic2:sheet@0*3
+RECIPES	ic2:106		slot_pattern	wool_sheet		progression/wool_sheet	ic2:sheet@2*1
+RECIPES	ic2:107		slot_pattern	wood_scaffold		progression/wood_scaffold	ic2:scaffold@0*4
+RECIPES	ic2:108		slot_pattern	advanced_re_battery		advanced_re_battery	ic2:advanced_re_battery@0*1
+RECIPES	ic2:109		slot_pattern	advanced_batpack		advanced_batpack	ic2:advanced_batpack@0*1
+RECIPES	ic2:11		slot_pattern	upgrade_kit		progression/upgrade_kit,progression/upgrade_kit_alternate	ic2:upgrade_kit@0*1
+RECIPES	ic2:110		slot_pattern	alloy_chestplate		progression/alloy_chestplate,progression/alloy_chestplate_alternate	ic2:alloy_chestplate@0*1
+RECIPES	ic2:111		slot_pattern	alloy_chestplate		progression/alloy_chestplate,progression/alloy_chestplate_alternate	ic2:alloy_chestplate@0*1
+RECIPES	ic2:112		slot_pattern	batpack		batpack	ic2:batpack@0*1
+RECIPES	ic2:113		slot_pattern	bronze_boots		bronze_boots	ic2:bronze_boots@0*1
+RECIPES	ic2:114		slot_pattern	bronze_chestplate		bronze_chestplate	ic2:bronze_chestplate@0*1
+RECIPES	ic2:115		slot_pattern	bronze_helmet		bronze_helmet	ic2:bronze_helmet@0*1
+RECIPES	ic2:116		slot_pattern	bronze_leggings		bronze_leggings	ic2:bronze_leggings@0*1
+RECIPES	ic2:117		slot_pattern	cf_pack		progression/cf_pack	ic2:cf_pack@27*1
+RECIPES	ic2:118		slot_pattern	energy_pack		energy_pack	ic2:energy_pack@0*1
+RECIPES	ic2:119		slot_pattern	hazmat_chestplate		hazmat_chestplate	ic2:hazmat_chestplate@0*1
+RECIPES	ic2:12		slot_pattern	lv_transformer		lv_transformer	ic2:te@77*1
+RECIPES	ic2:120		slot_pattern	hazmat_helmet		hazmat_helmet	ic2:hazmat_helmet@0*1
+RECIPES	ic2:121		slot_pattern	hazmat_leggings		hazmat_leggings	ic2:hazmat_leggings@0*1
+RECIPES	ic2:122		slot_pattern	jetpack		progression/jetpack	ic2:jetpack@27*1
+RECIPES	ic2:123		slot_pattern	jetpack_electric		jetpack_electric	ic2:jetpack_electric@0*1
+RECIPES	ic2:124		slot_pattern	nano_boots		nano_boots	ic2:nano_boots@0*1
+RECIPES	ic2:125		slot_pattern	nano_chestplate		nano_chestplate	ic2:nano_chestplate@0*1
+RECIPES	ic2:126		slot_pattern	nano_helmet		nano_helmet	ic2:nano_helmet@0*1
+RECIPES	ic2:127		slot_pattern	nano_leggings		nano_leggings	ic2:nano_leggings@0*1
+RECIPES	ic2:128		slot_pattern	quantum_boots		quantum_boots	ic2:quantum_boots@0*1
+RECIPES	ic2:129		slot_pattern	quantum_chestplate		quantum_chestplate	ic2:quantum_chestplate@0*1
+RECIPES	ic2:13		slot_pattern	mv_transformer		mv_transformer	ic2:te@78*1
+RECIPES	ic2:130		slot_pattern	quantum_helmet		quantum_helmet	ic2:quantum_helmet@0*1
+RECIPES	ic2:131		slot_pattern	quantum_leggings		quantum_leggings	ic2:quantum_leggings@0*1
+RECIPES	ic2:132		slot_pattern	rubber_boots		rubber_boots	ic2:rubber_boots@0*1
+RECIPES	ic2:133		slot_pattern	barrel		barrel	ic2:barrel@0*1
+RECIPES	ic2:134		slot_pattern	barrel		barrel_2	ic2:barrel@0*1
+RECIPES	ic2:135		slot_pattern	lapotron_crystal		lapotron_crystal	ic2:lapotron_crystal@0*1
+RECIPES	ic2:136		slot_pattern	re_battery		re_battery	ic2:re_battery@0*1
+RECIPES	ic2:137		slot_pattern	single_use_battery		single_use_battery,single_use_battery_2	ic2:single_use_battery@0*5
+RECIPES	ic2:138		slot_pattern	single_use_battery		single_use_battery,single_use_battery_2	ic2:single_use_battery@0*5
+RECIPES	ic2:139		slot_pattern	single_use_battery		single_use_battery_3,single_use_battery_4	ic2:single_use_battery@0*8
+RECIPES	ic2:14		slot_pattern	hv_transformer		hv_transformer	ic2:te@79*1
+RECIPES	ic2:140		slot_pattern	single_use_battery		single_use_battery_3,single_use_battery_4	ic2:single_use_battery@0*8
+RECIPES	ic2:141		slot_pattern	charging_re_battery		charging_re_battery	ic2:charging_re_battery@0*1
+RECIPES	ic2:142		slot_pattern	advanced_charging_re_battery		advanced_charging_re_battery	ic2:advanced_charging_re_battery@0*1
+RECIPES	ic2:143		slot_pattern	charging_energy_crystal		charging_energy_crystal	ic2:charging_energy_crystal@0*1
+RECIPES	ic2:144		slot_pattern	charging_lapotron_crystal		charging_lapotron_crystal	ic2:charging_lapotron_crystal@0*1
+RECIPES	ic2:145		slot_pattern	carbon_boat		progression/carbon_boat	ic2:boat@2*1
+RECIPES	ic2:146		slot_pattern	rubber_boat		progression/rubber_boat	ic2:boat@1*1
+RECIPES	ic2:147		slot_pattern	electric_boat		progression/electric_boat	ic2:boat@3*1
+RECIPES	ic2:148		slot_pattern	detector_cable		detector_cable	ic2:cable@5*1
+RECIPES	ic2:149		slot_pattern	splitter_cable		splitter_cable	ic2:cable@6*1
+RECIPES	ic2:15		slot_pattern	ev_transformer		ev_transformer	ic2:te@80*1
+RECIPES	ic2:150		slot_pattern	glass_cable		glass_cable	ic2:cable@1*6
+RECIPES	ic2:151		slot_pattern	cropnalyzer		cropnalyzer	ic2:cropnalyzer@0*1
+RECIPES	ic2:152		slot_pattern	reinforced_door		progression/reinforced_door	ic2:reinforced_door@0*1
+RECIPES	ic2:153		slot_pattern	energium_dust		energium_dust	ic2:dust@6*9
+RECIPES	ic2:154		slot_pattern	lead_dust		lead_dust	ic2:dust@10*1
+RECIPES	ic2:155		slot_pattern	sulfur_dust		sulfur_dust	ic2:dust@16*1
+RECIPES	ic2:156		slot_pattern	copper_dust		copper_dust	ic2:dust@4*1
+RECIPES	ic2:157		slot_pattern	gold_dust		gold_dust	ic2:dust@7*1
+RECIPES	ic2:158		slot_pattern	iron_dust		iron_dust	ic2:dust@8*1
+RECIPES	ic2:159		slot_pattern	silver_dust		silver_dust	ic2:dust@14*1
+RECIPES	ic2:16		slot_pattern	cesu		cesu	ic2:te@73*1
+RECIPES	ic2:160		slot_pattern	tin_dust		tin_dust	ic2:dust@17*1
+RECIPES	ic2:161		slot_pattern	bronze_dust		bronze_dust	ic2:dust@0*1
+RECIPES	ic2:162		slot_pattern	lapis_dust		lapis_dust	ic2:dust@9*1
+RECIPES	ic2:163		slot_pattern	obsidian_dust		obsidian_dust	ic2:dust@12*1
+RECIPES	ic2:164		slot_pattern	lithium_dust		lithium_dust	ic2:dust@11*1
+RECIPES	ic2:165		slot_pattern	diamond_dust		diamond_dust	ic2:dust@5*1
+RECIPES	ic2:166		slot_pattern	emerald_dust		emerald_dust	ic2:dust@34*1
+RECIPES	ic2:167		slot_pattern	coal_fuel_dust		coal_fuel_dust	ic2:dust@3*8
+RECIPES	ic2:168		slot_pattern	small_iron_dust		progression/small_iron_dust_hidden,progression/small_iron_dust_hidden_reverse	ic2:dust@21*1
+RECIPES	ic2:169		slot_pattern	small_iron_dust		progression/small_iron_dust_hidden,progression/small_iron_dust_hidden_reverse	ic2:dust@21*1
+RECIPES	ic2:17		slot_pattern	chargepad_batbox		chargepad_batbox	ic2:te@68*1
+RECIPES	ic2:170		slot_pattern	dynamite_sticky		progression/dynamite_sticky	ic2:dynamite_sticky@0*8
+RECIPES	ic2:171		slot_pattern	fluid_cell		fluid_cell	ic2:fluid_cell@0*1
+RECIPES	ic2:172		slot_pattern	foam_sprayer		foam_sprayer	ic2:foam_sprayer@0*1
+RECIPES	ic2:173		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:174		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:175		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:176		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:177		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:178		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:179		slot_pattern	plant_ball		plant_ball,plant_ball_2,plant_ball_3,plant_ball_4,plant_ball_5,plant_ball_6,plant_ball_7	ic2:crafting@20*1
+RECIPES	ic2:18		slot_pattern	chargepad_cesu		chargepad_cesu	ic2:te@69*1
+RECIPES	ic2:180		vanilla_copper	minecraft:copper_ingot			ic2:ingot@2*9
+RECIPES	ic2:181		slot_pattern	tin_ingot		tin_ingot	ic2:ingot@6*9
+RECIPES	ic2:182		slot_pattern	bronze_ingot		bronze_ingot	ic2:ingot@1*9
+RECIPES	ic2:183		slot_pattern	alloy_ingot		alloy_ingot	ic2:ingot@0*2
+RECIPES	ic2:184		slot_pattern	lead_ingot		lead_ingot	ic2:ingot@3*9
+RECIPES	ic2:185		slot_pattern	silver_ingot		silver_ingot	ic2:ingot@4*9
+RECIPES	ic2:186		slot_pattern	steel_ingot		steel_ingot	ic2:ingot@5*9
+RECIPES	ic2:187		slot_pattern	mox_pellet		mox_pellet	ic2:nuclear@4*1
+RECIPES	ic2:188		slot_pattern	mox_pellet		mox_pellet	ic2:nuclear@4*1
+RECIPES	ic2:189		slot_pattern	mox_pellet		mox_pellet	ic2:nuclear@4*1
+RECIPES	ic2:19		slot_pattern	chargepad_mfe		chargepad_mfe	ic2:te@70*1
+RECIPES	ic2:190		slot_pattern	mox_pellet		mox_pellet	ic2:nuclear@4*1
+RECIPES	ic2:191		slot_pattern	empty_mug		empty_mug	ic2:mug@0*1
+RECIPES	ic2:192		slot_pattern	nano_saber		nano_saber	ic2:nano_saber@0*1
+RECIPES	ic2:193		slot_pattern	nightvision_goggles		nightvision_goggles	ic2:nightvision_goggles@0*1
+RECIPES	ic2:194		slot_pattern	cf_powder		cf_powder	ic2:crafting@25*1
+RECIPES	ic2:195		slot_pattern	carbon_fibre		carbon_fibre	ic2:crafting@13*1
+RECIPES	ic2:196		slot_pattern	circuit		circuit,circuit_2	ic2:crafting@1*1
+RECIPES	ic2:197		slot_pattern	circuit		circuit,circuit_2	ic2:crafting@1*1
+RECIPES	ic2:198		slot_pattern	advanced_circuit		advanced_circuit,advanced_circuit_2	ic2:crafting@2*1
+RECIPES	ic2:199		slot_pattern	advanced_circuit		advanced_circuit,advanced_circuit_2	ic2:crafting@2*1
+RECIPES	ic2:2		slot_pattern	reactor_fluid_port		reactor/reactor_fluid_port	ic2:te@25*1
+RECIPES	ic2:20		slot_pattern	chargepad_mfsu		chargepad_mfsu	ic2:te@71*1
+RECIPES	ic2:200		slot_pattern	coal_ball		coal_ball	ic2:crafting@16*1
+RECIPES	ic2:201		slot_pattern	coal_chunk		coal_chunk	ic2:crafting@18*1
+RECIPES	ic2:202		slot_pattern	iridium_plate		iridium_plate	ic2:crafting@4*1
+RECIPES	ic2:203		slot_pattern	plutonium		plutonium	ic2:nuclear@3*1
+RECIPES	ic2:204		slot_pattern	rtg_pellet		rtg_pellet,rtg_pellet_2	ic2:nuclear@10*1
+RECIPES	ic2:205		slot_pattern	rtg_pellet		rtg_pellet,rtg_pellet_2	ic2:nuclear@10*1
+RECIPES	ic2:206		slot_pattern	rtg_pellet		rtg_pellet,rtg_pellet_2	ic2:nuclear@10*1
+RECIPES	ic2:207		slot_pattern	rtg_pellet		rtg_pellet,rtg_pellet_2	ic2:nuclear@10*1
+RECIPES	ic2:208		slot_pattern	coil		coil	ic2:crafting@5*1
+RECIPES	ic2:209		slot_pattern	electric_motor		electric_motor,electric_motor_2	ic2:crafting@6*1
+RECIPES	ic2:21		slot_pattern	generator		generator	ic2:te@3*1
+RECIPES	ic2:210		slot_pattern	electric_motor		electric_motor,electric_motor_2	ic2:crafting@6*1
+RECIPES	ic2:211		slot_pattern	power_unit		power_unit	ic2:crafting@12*1
+RECIPES	ic2:212		slot_pattern	small_power_unit		small_power_unit	ic2:crafting@11*1
+RECIPES	ic2:213		slot_pattern	raw_crystal_memory		raw_crystal_memory	ic2:crafting@27*1
+RECIPES	ic2:214		slot_pattern	heat_conductor		reactor/heat_conductor	ic2:crafting@7*1
+RECIPES	ic2:215		slot_pattern	copper_boiler		copper_boiler	ic2:crafting@8*1
+RECIPES	ic2:216		slot_pattern	wood_rotor_blade		wood_rotor_blade	ic2:crafting@31*1
+RECIPES	ic2:217		slot_pattern	bronze_rotor_blade		bronze_rotor_blade	ic2:crafting@41*1
+RECIPES	ic2:218		slot_pattern	iron_rotor_blade		iron_rotor_blade	ic2:crafting@32*1
+RECIPES	ic2:219		slot_pattern	steel_rotor_blade		steel_rotor_blade	ic2:crafting@33*1
+RECIPES	ic2:22		slot_pattern	generator		generator_2	ic2:te@3*1
+RECIPES	ic2:220		slot_pattern	carbon_rotor_blade		carbon_rotor_blade	ic2:crafting@34*1
+RECIPES	ic2:221		slot_pattern	rotor_wood		rotor_wood	ic2:rotor_wood@0*1
+RECIPES	ic2:222		slot_pattern	rotor_bronze		rotor_bronze	ic2:rotor_bronze@0*1
+RECIPES	ic2:223		slot_pattern	rotor_iron		rotor_iron	ic2:rotor_iron@0*1
+RECIPES	ic2:224		slot_pattern	rotor_steel		rotor_steel	ic2:rotor_steel@0*1
+RECIPES	ic2:225		slot_pattern	rotor_carbon		rotor_carbon	ic2:rotor_carbon@0*1
+RECIPES	ic2:226		slot_pattern	steam_turbine_blade		steam_turbine_blade	ic2:crafting@35*1
+RECIPES	ic2:227		slot_pattern	steam_turbine		steam_turbine	ic2:crafting@36*1
+RECIPES	ic2:228		slot_pattern	steam_turbine		steam_turbine_2	ic2:crafting@36*1
+RECIPES	ic2:229		slot_pattern	iron_block_cutting_blade		iron_block_cutting_blade	ic2:block_cutting_blade@0*1
+RECIPES	ic2:23		slot_pattern	geo_generator		geo_generator	ic2:te@4*1
+RECIPES	ic2:230		slot_pattern	steel_block_cutting_blade		steel_block_cutting_blade	ic2:block_cutting_blade@1*1
+RECIPES	ic2:231		slot_pattern	diamond_block_cutting_blade		diamond_block_cutting_blade	ic2:block_cutting_blade@2*1
+RECIPES	ic2:232		slot_pattern	remote		progression/remote	ic2:remote@0*1
+RECIPES	ic2:233		slot_pattern	remote		progression/remote_alternate	ic2:remote@0*1
+RECIPES	ic2:234		slot_pattern	scanner		scanner	ic2:scanner@0*1
+RECIPES	ic2:235		slot_pattern	advanced_scanner		advanced_scanner	ic2:advanced_scanner@0*1
+RECIPES	ic2:236		slot_pattern	scrap_box		scrap_box	ic2:crafting@24*1
+RECIPES	ic2:237		slot_pattern	solar_helmet		solar_helmet	ic2:solar_helmet@0*1
+RECIPES	ic2:238		slot_pattern	solar_helmet		solar_helmet_2	ic2:solar_helmet@0*1
+RECIPES	ic2:239		slot_pattern	static_boots		static_boots	ic2:static_boots@0*1
+RECIPES	ic2:24		slot_pattern	water_generator		water_generator	ic2:te@10*2
+RECIPES	ic2:240		slot_pattern	static_boots		static_boots_2	ic2:static_boots@0*1
+RECIPES	ic2:241		slot_pattern	tfbp_blank		tfbp_blank	ic2:tfbp@0*1
+RECIPES	ic2:242		slot_pattern	tfbp_chilling		tfbp_chilling	ic2:tfbp@1*1
+RECIPES	ic2:243		slot_pattern	tfbp_cultivation		tfbp_cultivation	ic2:tfbp@2*1
+RECIPES	ic2:244		slot_pattern	tfbp_desertification		tfbp_desertification	ic2:tfbp@3*1
+RECIPES	ic2:245		slot_pattern	tfbp_flatification		tfbp_flatification	ic2:tfbp@4*1
+RECIPES	ic2:246		slot_pattern	tfbp_irrigation		tfbp_irrigation	ic2:tfbp@5*1
+RECIPES	ic2:247		slot_pattern	tfbp_mushroom		tfbp_mushroom	ic2:tfbp@6*1
+RECIPES	ic2:248		slot_pattern	bronze_axe		bronze_axe	ic2:bronze_axe@0*1
+RECIPES	ic2:249		slot_pattern	bronze_hoe		bronze_hoe	ic2:bronze_hoe@0*1
+RECIPES	ic2:25		slot_pattern	solar_generator		solar_generator	ic2:te@8*1
+RECIPES	ic2:250		slot_pattern	bronze_pickaxe		bronze_pickaxe	ic2:bronze_pickaxe@0*1
+RECIPES	ic2:251		slot_pattern	bronze_shovel		bronze_shovel	ic2:bronze_shovel@0*1
+RECIPES	ic2:252		slot_pattern	bronze_sword		bronze_sword	ic2:bronze_sword@0*1
+RECIPES	ic2:253		slot_pattern	chainsaw		chainsaw	ic2:chainsaw@0*1
+RECIPES	ic2:254		slot_pattern	cutter		cutter	ic2:cutter@0*1
+RECIPES	ic2:255		slot_pattern	diamond_drill		diamond_drill	ic2:diamond_drill@0*1
+RECIPES	ic2:256		slot_pattern	drill		drill	ic2:drill@0*1
+RECIPES	ic2:257		slot_pattern	forge_hammer		forge_hammer	ic2:forge_hammer@0*1
+RECIPES	ic2:258		slot_pattern	forge_hammer		forge_hammer_2	ic2:forge_hammer@0*1
+RECIPES	ic2:259		slot_pattern	electric_hoe		electric_hoe	ic2:electric_hoe@0*1
+RECIPES	ic2:26		slot_pattern	wind_generator		wind_generator	ic2:te@11*1
+RECIPES	ic2:260		slot_pattern	wind_meter		progression/wind_meter	ic2:wind_meter@0*1
+RECIPES	ic2:261		slot_pattern	weeding_trowel		weeding_trowel	ic2:weeding_trowel@0*1
+RECIPES	ic2:262		slot_pattern	iridium_drill		iridium_drill	ic2:iridium_drill@0*1
+RECIPES	ic2:263		slot_pattern	meter		progression/meter	ic2:meter@0*1
+RECIPES	ic2:264		slot_pattern	mining_laser		mining_laser	ic2:mining_laser@0*1
+RECIPES	ic2:265		slot_pattern	painter		painter	ic2:painter@0*1
+RECIPES	ic2:266		slot_pattern	wrench		wrench	ic2:wrench@0*1
+RECIPES	ic2:267		slot_pattern	wrench_new		wrench_new	ic2:wrench_new@0*1
+RECIPES	ic2:268		slot_pattern	tool_box		tool_box	ic2:tool_box@0*1
+RECIPES	ic2:269		slot_pattern	containment_box		progression/containment_box	ic2:containment_box@0*1
+RECIPES	ic2:27		slot_pattern	nuclear_reactor		reactor/nuclear_reactor	ic2:te@22*1
+RECIPES	ic2:270		slot_pattern	treetap		treetap	ic2:treetap@0*1
+RECIPES	ic2:271		slot_pattern	uranium_pellet		uranium_pellet	ic2:nuclear@0*1
+RECIPES	ic2:272		slot_pattern	uranium_pellet		uranium_pellet	ic2:nuclear@0*1
+RECIPES	ic2:273		slot_pattern	uranium_pellet		uranium_pellet	ic2:nuclear@0*1
+RECIPES	ic2:274		slot_pattern	uranium_pellet		uranium_pellet	ic2:nuclear@0*1
+RECIPES	ic2:275		slot_pattern	uranium_235		uranium_235	ic2:nuclear@1*1
+RECIPES	ic2:276		slot_pattern	weed_ex_cell		weed_ex_cell	ic2:fluid_cell@0*1
+RECIPES	ic2:277		slot_pattern	obscurator		progression/obscurator	ic2:obscurator@0*1
+RECIPES	ic2:278		slot_pattern	rsh_condensator		reactor/rsh_condensator	ic2:rsh_condensator@0*1
+RECIPES	ic2:279		slot_pattern	lzh_condensator		reactor/lzh_condensator	ic2:lzh_condensator@0*1
+RECIPES	ic2:28		slot_pattern	rci_rsh		rci_rsh	ic2:te@84*1
+RECIPES	ic2:280		slot_pattern	heat_storage		reactor/heat_storage	ic2:heat_storage@0*1
+RECIPES	ic2:281		slot_pattern	tri_heat_storage		reactor/tri_heat_storage	ic2:tri_heat_storage@0*1
+RECIPES	ic2:282		slot_pattern	hex_heat_storage		reactor/hex_heat_storage	ic2:hex_heat_storage@0*1
+RECIPES	ic2:283		slot_pattern	heat_exchanger		reactor/heat_exchanger	ic2:heat_exchanger@0*1
+RECIPES	ic2:284		slot_pattern	reactor_heat_exchanger		reactor/reactor_heat_exchanger	ic2:reactor_heat_exchanger@0*1
+RECIPES	ic2:285		slot_pattern	advanced_heat_exchanger		reactor/advanced_heat_exchanger	ic2:advanced_heat_exchanger@0*1
+RECIPES	ic2:286		slot_pattern	component_heat_exchanger		reactor/component_heat_exchanger	ic2:component_heat_exchanger@0*1
+RECIPES	ic2:287		slot_pattern	dual_mox_fuel_rod		reactor/dual_mox_fuel_rod	ic2:dual_mox_fuel_rod@0*1
+RECIPES	ic2:288		slot_pattern	quad_mox_fuel_rod		reactor/quad_mox_fuel_rod	ic2:quad_mox_fuel_rod@0*1
+RECIPES	ic2:289		slot_pattern	quad_mox_fuel_rod		reactor/quad_mox_fuel_rod_2	ic2:quad_mox_fuel_rod@0*1
+RECIPES	ic2:29		slot_pattern	rci_lzh		rci_lzh	ic2:te@85*1
+RECIPES	ic2:290		slot_pattern	heat_plating		reactor/heat_plating	ic2:heat_plating@0*1
+RECIPES	ic2:291		slot_pattern	neutron_reflector		reactor/neutron_reflector	ic2:neutron_reflector@0*1
+RECIPES	ic2:292		slot_pattern	thick_neutron_reflector		reactor/thick_neutron_reflector	ic2:thick_neutron_reflector@0*1
+RECIPES	ic2:293		slot_pattern	iridium_reflector		reactor/iridium_reflector,reactor/iridium_reflector_2	ic2:iridium_reflector@0*1
+RECIPES	ic2:294		slot_pattern	iridium_reflector		reactor/iridium_reflector,reactor/iridium_reflector_2	ic2:iridium_reflector@0*1
+RECIPES	ic2:295		slot_pattern	dual_uranium_fuel_rod		reactor/dual_uranium_fuel_rod	ic2:dual_uranium_fuel_rod@0*1
+RECIPES	ic2:296		slot_pattern	quad_uranium_fuel_rod		reactor/quad_uranium_fuel_rod	ic2:quad_uranium_fuel_rod@0*1
+RECIPES	ic2:297		slot_pattern	quad_uranium_fuel_rod		reactor/quad_uranium_fuel_rod_2	ic2:quad_uranium_fuel_rod@0*1
+RECIPES	ic2:298		slot_pattern	heat_vent		reactor/heat_vent	ic2:heat_vent@0*1
+RECIPES	ic2:299		slot_pattern	reactor_heat_vent		reactor/reactor_heat_vent	ic2:reactor_heat_vent@0*1
+RECIPES	ic2:3		slot_pattern	reactor_redstone_port		reactor/reactor_redstone_port	ic2:te@26*1
+RECIPES	ic2:30		slot_pattern	rt_generator		rt_generator	ic2:te@6*1
+RECIPES	ic2:300		slot_pattern	advanced_heat_vent		reactor/advanced_heat_vent	ic2:advanced_heat_vent@0*1
+RECIPES	ic2:301		slot_pattern	overclocked_heat_vent		reactor/overclocked_heat_vent	ic2:overclocked_heat_vent@0*1
+RECIPES	ic2:302		slot_pattern	component_heat_vent		reactor/component_heat_vent	ic2:component_heat_vent@0*1
+RECIPES	ic2:303		slot_pattern	overclocker_upgrade		overclocker_upgrade	ic2:upgrade@0*2
+RECIPES	ic2:304		slot_pattern	overclocker_upgrade		overclocker_upgrade_2	ic2:upgrade@0*6
+RECIPES	ic2:305		slot_pattern	overclocker_upgrade		overclocker_upgrade_3	ic2:upgrade@0*12
+RECIPES	ic2:306		slot_pattern	transformer_upgrade		transformer_upgrade	ic2:upgrade@1*1
+RECIPES	ic2:307		slot_pattern	energy_storage_upgrade		energy_storage_upgrade	ic2:upgrade@2*1
+RECIPES	ic2:308		slot_pattern	ejector_upgrade		ejector_upgrade	ic2:upgrade@4*1
+RECIPES	ic2:309		slot_pattern	ejector_upgrade		ejector_upgrade_2	ic2:upgrade@4*9
+RECIPES	ic2:31		slot_pattern	semifluid_generator		semifluid_generator	ic2:te@7*1
+RECIPES	ic2:310		slot_pattern	pulling_upgrade		pulling_upgrade	ic2:upgrade@6*1
+RECIPES	ic2:311		slot_pattern	pulling_upgrade		pulling_upgrade_2	ic2:upgrade@6*9
+RECIPES	ic2:312		slot_pattern	fluid_ejector_upgrade		fluid_ejector_upgrade	ic2:upgrade@8*1
+RECIPES	ic2:313		slot_pattern	fluid_ejector_upgrade		fluid_ejector_upgrade_2	ic2:upgrade@8*9
+RECIPES	ic2:314		slot_pattern	fluid_pulling_upgrade		fluid_pulling_upgrade	ic2:upgrade@9*1
+RECIPES	ic2:315		slot_pattern	fluid_pulling_upgrade		fluid_pulling_upgrade_2	ic2:upgrade@9*9
+RECIPES	ic2:316		slot_pattern	redstone_inverter_upgrade		progression/redstone_inverter_upgrade	ic2:upgrade@3*1
+RECIPES	ic2:317		slot_pattern	redstone_inverter_upgrade		progression/redstone_inverter_upgrade_alternate	ic2:upgrade@3*9
+RECIPES	ic2:318		slot_pattern	chunk_loader		chunk_loader	ic2:te@82*1
+RECIPES	ic2:319		slot_pattern	industrial_workbench		industrial_workbench	ic2:te@88*1
+RECIPES	ic2:32		slot_pattern	stirling_generator		stirling_generator	ic2:te@9*1
+RECIPES	ic2:320		slot_pattern	batch_crafter		batch_crafter,batch_crafter_2	ic2:te@89*1
+RECIPES	ic2:321		slot_pattern	batch_crafter		batch_crafter,batch_crafter_2	ic2:te@89*1
+RECIPES	ic2:322		slot_pattern	steam_repressurizer		steam_repressurizer,steam_repressurizer_2	ic2:te@87*1
+RECIPES	ic2:323		slot_pattern	steam_repressurizer		steam_repressurizer,steam_repressurizer_2	ic2:te@87*1
+RECIPES	ic2:324		slot_pattern	weighted_item_distributor		weighted_item_distributor	ic2:te@91*1
+RECIPES	ic2:325		slot_pattern	weighted_fluid_distributor		weighted_fluid_distributor	ic2:te@90*1
+RECIPES	ic2:326		slot_pattern	jetpack_attachment_plate		special/jetpack_attachment_plate	ic2:crafting@37*1
+RECIPES	ic2:327		slot_pattern	minecraft:bucket		vanilla_bucket	minecraft:bucket@0*1
+RECIPES	ic2:328		slot_pattern	minecraft:glowstone_dust		vanilla_glowstone_dust	minecraft:glowstone_dust@0*1
+RECIPES	ic2:329		slot_pattern	minecraft:gunpowder		vanilla_gunpowder	minecraft:gunpowder@0*3
+RECIPES	ic2:33		slot_pattern	kinetic_generator		kinetic_generator	ic2:te@5*1
+RECIPES	ic2:330		slot_pattern	minecraft:iron_ingot		vanilla_iron_ingot	minecraft:iron_ingot@0*8
+RECIPES	ic2:331		slot_pattern	minecraft:iron_ingot		vanilla_iron_ingot_2	minecraft:iron_ingot@0*2
+RECIPES	ic2:332		slot_pattern	minecraft:piston		vanilla_piston	minecraft:piston@0*1
+RECIPES	ic2:333		slot_pattern	minecraft:rail		vanilla_rail	minecraft:rail@0*8
+RECIPES	ic2:334		slot_pattern	minecraft:torch		vanilla_torch	minecraft:torch@0*4
+RECIPES	ic2:335		slot_pattern	refractory_bricks		refractory_bricks	ic2:refractory_bricks@0*1
+RECIPES	ic2:336		slot_pattern	wooden_storage_box		wooden_storage_box	ic2:te@111*1
+RECIPES	ic2:337		slot_pattern	iron_storage_box		iron_storage_box	ic2:te@112*1
+RECIPES	ic2:338		slot_pattern	bronze_storage_box		bronze_storage_box	ic2:te@113*1
+RECIPES	ic2:339		slot_pattern	steel_storage_box		steel_storage_box	ic2:te@114*1
+RECIPES	ic2:34		slot_pattern	solid_heat_generator		solid_heat_generator	ic2:te@15*1
+RECIPES	ic2:340		slot_pattern	iridium_storage_box		iridium_storage_box	ic2:te@115*1
+RECIPES	ic2:341		slot_pattern	bronze_tank		bronze_tank	ic2:te@131*1
+RECIPES	ic2:342		slot_pattern	iron_tank		iron_tank	ic2:te@132*1
+RECIPES	ic2:343		slot_pattern	steel_tank		steel_tank	ic2:te@133*1
+RECIPES	ic2:344		slot_pattern	iridium_tank		iridium_tank	ic2:te@134*1
+RECIPES	ic2:345		slot_pattern	crowbar		progression/crowbar	ic2:crowbar@0*1
+RECIPES	ic2:346		slot_pattern	bronze_pipe_tiny		bronze_pipe_tiny	ic2:pipe@0*6
+RECIPES	ic2:347		slot_pattern	bronze_pipe_small		bronze_pipe_small	ic2:pipe@0*3
+RECIPES	ic2:348		slot_pattern	bronze_pipe_medium		bronze_pipe_medium	ic2:pipe@0*2
+RECIPES	ic2:349		slot_pattern	bronze_pipe_large		bronze_pipe_large	ic2:pipe@0*1
+RECIPES	ic2:35		slot_pattern	solid_heat_generator		solid_heat_generator_2	ic2:te@15*1
+RECIPES	ic2:350		slot_pattern	steel_pipe_tiny		steel_pipe_tiny	ic2:pipe@1*6
+RECIPES	ic2:351		slot_pattern	steel_pipe_small		steel_pipe_small	ic2:pipe@1*3
+RECIPES	ic2:352		slot_pattern	steel_pipe_medium		steel_pipe_medium	ic2:pipe@1*2
+RECIPES	ic2:353		slot_pattern	steel_pipe_large		steel_pipe_large	ic2:pipe@1*1
+RECIPES	ic2:354		slot_pattern	rubber_boat		progression/rubber_boat_alternate	ic2:boat@1*1
+RECIPES	ic2:355		slot_pattern	insulated_copper_cable		insulated_copper_cable	ic2:cable@0*1
+RECIPES	ic2:356		slot_pattern	copper_cable		copper_cable	ic2:cable@0*2
+RECIPES	ic2:357		slot_pattern	tin_cable		tin_cable	ic2:cable@4*3
+RECIPES	ic2:358		slot_pattern	insulated_tin_cable		insulated_tin_cable	ic2:cable@4*1
+RECIPES	ic2:359		slot_pattern	gold_cable		gold_cable	ic2:cable@2*4
+RECIPES	ic2:36		slot_pattern	fluid_heat_generator		fluid_heat_generator	ic2:te@13*1
+RECIPES	ic2:360		slot_pattern	insulated_gold_cable		insulated_gold_cable	ic2:cable@2*1
+RECIPES	ic2:361		slot_pattern	double_insulated_gold_cable		double_insulated_gold_cable_from_1	ic2:cable@2*1
+RECIPES	ic2:362		slot_pattern	double_insulated_gold_cable		double_insulated_gold_cable	ic2:cable@2*1
+RECIPES	ic2:363		slot_pattern	insulated_iron_cable		insulated_iron_cable	ic2:cable@3*1
+RECIPES	ic2:364		slot_pattern	double_insulated_iron_cable		double_insulated_iron_cable	ic2:cable@3*1
+RECIPES	ic2:365		slot_pattern	triple_insulated_iron_cable		triple_insulated_iron_cable	ic2:cable@3*1
+RECIPES	ic2:366		slot_pattern	double_insulated_iron_cable		double_insulated_iron_cable_from_1	ic2:cable@3*1
+RECIPES	ic2:367		slot_pattern	triple_insulated_iron_cable		triple_insulated_iron_cable_from_1	ic2:cable@3*1
+RECIPES	ic2:368		slot_pattern	triple_insulated_iron_cable		triple_insulated_iron_cable_from_2	ic2:cable@3*1
+RECIPES	ic2:369		slot_pattern	copper_casing		copper_casing	ic2:casing@1*2
+RECIPES	ic2:37		slot_pattern	rt_heat_generator		rt_heat_generator	ic2:te@14*1
+RECIPES	ic2:370		slot_pattern	tin_casing		tin_casing	ic2:casing@6*2
+RECIPES	ic2:371		slot_pattern	bronze_casing		bronze_casing	ic2:casing@0*2
+RECIPES	ic2:372		slot_pattern	gold_casing		gold_casing	ic2:casing@2*2
+RECIPES	ic2:373		slot_pattern	iron_casing		iron_casing	ic2:casing@3*2
+RECIPES	ic2:374		slot_pattern	lead_casing		lead_casing	ic2:casing@4*2
+RECIPES	ic2:375		slot_pattern	water_cell		water_cell	ic2:fluid_cell@0*1
+RECIPES	ic2:376		slot_pattern	lava_cell		lava_cell	ic2:fluid_cell@0*1
+RECIPES	ic2:377		slot_pattern	coffee_powder		coffee_powder	ic2:crop_res@1*1
+RECIPES	ic2:378		slot_pattern	bronze_dust		bronze_dust_2	ic2:dust@0*4
+RECIPES	ic2:379		slot_pattern	coal_fuel_dust		coal_fuel_dust_2	ic2:dust@3*1
+RECIPES	ic2:38		slot_pattern	electric_heat_generator		electric_heat_generator	ic2:te@12*1
+RECIPES	ic2:380		slot_pattern	tin_hydrated_dust		tin_hydrated_dust	ic2:dust@29*1
+RECIPES	ic2:381		slot_pattern	dynamite		progression/dynamite	ic2:dynamite@0*8
+RECIPES	ic2:382		slot_pattern	fertilizer		fertilizer	ic2:crop_res@2*2
+RECIPES	ic2:383		slot_pattern	fertilizer		fertilizer_2	ic2:crop_res@2*2
+RECIPES	ic2:384		slot_pattern	frequency_transmitter		frequency_transmitter	ic2:frequency_transmitter@0*1
+RECIPES	ic2:385		slot_pattern	cold_coffee		cold_coffee	ic2:mug@1*1
+RECIPES	ic2:386		slot_pattern	coffee		coffee	ic2:mug@3*1
+RECIPES	ic2:387		slot_pattern	carbon_mesh		carbon_mesh	ic2:crafting@14*1
+RECIPES	ic2:388		slot_pattern	copper_plate		copper_plate	ic2:plate@1*1
+RECIPES	ic2:389		slot_pattern	tin_plate		tin_plate	ic2:plate@8*1
+RECIPES	ic2:39		slot_pattern	wind_kinetic_generator		wind_kinetic_generator	ic2:te@21*1
+RECIPES	ic2:390		slot_pattern	bronze_plate		bronze_plate	ic2:plate@0*1
+RECIPES	ic2:391		slot_pattern	gold_plate		gold_plate	ic2:plate@2*1
+RECIPES	ic2:392		slot_pattern	iron_plate		iron_plate	ic2:plate@3*1
+RECIPES	ic2:393		slot_pattern	lead_plate		lead_plate	ic2:plate@5*1
+RECIPES	ic2:394		slot_pattern	tiny_plutonium		tiny_plutonium	ic2:nuclear@7*9
+RECIPES	ic2:395		slot_pattern	tfbp_blank		tfbp_blank_2	ic2:tfbp@0*1
+RECIPES	ic2:396		slot_pattern	painter		painter_reset	ic2:painter@0*1
+RECIPES	ic2:397		slot_pattern	painter_black		painter_black	ic2:painter@1*1
+RECIPES	ic2:398		slot_pattern	painter_blue		painter_blue	ic2:painter@2*1
+RECIPES	ic2:399		slot_pattern	painter_brown		painter_brown	ic2:painter@3*1
+RECIPES	ic2:4		slot_pattern	reinforced_glass		reinforced_glass,reinforced_glass_2	ic2:glass@0*7
+RECIPES	ic2:40		slot_pattern	steam_kinetic_generator		steam_kinetic_generator	ic2:te@18*1
+RECIPES	ic2:400		slot_pattern	painter_light_blue		painter_light_blue	ic2:painter@7*1
+RECIPES	ic2:401		slot_pattern	painter_cyan		painter_cyan	ic2:painter@4*1
+RECIPES	ic2:402		slot_pattern	painter_gray		painter_gray	ic2:painter@5*1
+RECIPES	ic2:403		slot_pattern	painter_green		painter_green	ic2:painter@6*1
+RECIPES	ic2:404		slot_pattern	painter_light_gray		painter_light_gray	ic2:painter@8*1
+RECIPES	ic2:405		slot_pattern	painter_lime		painter_lime	ic2:painter@9*1
+RECIPES	ic2:406		slot_pattern	painter_magenta		painter_magenta	ic2:painter@10*1
+RECIPES	ic2:407		slot_pattern	painter_orange		painter_orange	ic2:painter@11*1
+RECIPES	ic2:408		slot_pattern	painter_pink		painter_pink	ic2:painter@12*1
+RECIPES	ic2:409		slot_pattern	painter_purple		painter_purple	ic2:painter@13*1
+RECIPES	ic2:41		slot_pattern	electric_kinetic_generator		electric_kinetic_generator	ic2:te@16*1
+RECIPES	ic2:410		slot_pattern	painter_red		painter_red	ic2:painter@14*1
+RECIPES	ic2:411		slot_pattern	painter_white		painter_white	ic2:painter@15*1
+RECIPES	ic2:412		slot_pattern	painter_yellow		painter_yellow	ic2:painter@16*1
+RECIPES	ic2:413		slot_pattern	electric_wrench		electric_wrench,electric_wrench_2	ic2:electric_wrench@0*1
+RECIPES	ic2:414		slot_pattern	electric_wrench		electric_wrench,electric_wrench_2	ic2:electric_wrench@0*1
+RECIPES	ic2:415		slot_pattern	electric_treetap		electric_treetap	ic2:electric_treetap@0*1
+RECIPES	ic2:416		slot_pattern	tiny_uranium_235		tiny_uranium_235	ic2:nuclear@5*9
+RECIPES	ic2:417		slot_pattern	uranium_238		uranium_238	ic2:nuclear@2*9
+RECIPES	ic2:418		slot_pattern	plating		reactor/plating	ic2:plating@0*1
+RECIPES	ic2:419		slot_pattern	containment_plating		reactor/containment_plating	ic2:containment_plating@0*1
+RECIPES	ic2:42		slot_pattern	water_kinetic_generator		water_kinetic_generator	ic2:te@20*1
+RECIPES	ic2:420		slot_pattern	minecraft:diamond		progression/industrial_diamond_exchange	minecraft:diamond@0*1
+RECIPES	ic2:421		slot_pattern	minecraft:obsidian		vanilla_obsidian	minecraft:obsidian@0*1
+RECIPES	ic2:422		slot_pattern	minecraft:sticky_piston		vanilla_sticky_piston	minecraft:sticky_piston@0*1
+RECIPES	ic2:423		recharge	rsh_condensator		special/repair_rsh	ic2:rsh_condensator@0*1
+RECIPES	ic2:424		recharge	lzh_condensator		special/repair_lzh_redstone	ic2:lzh_condensator@0*1
+RECIPES	ic2:425		recharge	lzh_condensator		special/repair_lzh_lapis	ic2:lzh_condensator@0*1
+RECIPES	ic2:426		slot_pattern	manual_kinetic_generator		manual_kinetic_generator	ic2:te@17*1
+RECIPES	ic2:427		slot_pattern	iodine_tablet		progression/iodine_tablet	ic2:iodine_tablet@0*1
+RECIPES	ic2:428		slot_pattern	coke_kiln		coke_kiln	ic2:te@100*1
+RECIPES	ic2:429		slot_pattern	coke_kiln_hatch		coke_kiln_hatch	ic2:te@101*1
+RECIPES	ic2:43		slot_pattern	stirling_kinetic_generator		stirling_kinetic_generator	ic2:te@19*1
+RECIPES	ic2:430		slot_pattern	coke_kiln_grate		coke_kiln_grate	ic2:te@102*1
+RECIPES	ic2:431		slot_pattern	pump_lv_cover		progression/pump_lv_cover	ic2:cover@0*1
+RECIPES	ic2:432		slot_pattern	pump_mv_cover		progression/pump_mv_cover	ic2:cover@1*1
+RECIPES	ic2:433		dynamic			special/dye_quantum	empty
+RECIPES	ic2:434		dynamic			special/attach_jetpack	empty
+RECIPES	ic2:44		slot_pattern	itnt		itnt,itnt_2	ic2:te@1*4
+RECIPES	ic2:45		slot_pattern	itnt		itnt,itnt_2	ic2:te@1*4
+RECIPES	ic2:46		slot_pattern	iron_scaffold		iron_scaffold	ic2:scaffold@2*16
+RECIPES	ic2:47		slot_pattern	luminator_flat		luminator_flat	ic2:te@36*8
+RECIPES	ic2:48		slot_pattern	machine		machine	ic2:resource@12*1
+RECIPES	ic2:49		slot_pattern	teleporter		teleporter	ic2:te@39*1
+RECIPES	ic2:5		slot_pattern	reinforced_glass		reinforced_glass,reinforced_glass_2	ic2:glass@0*7
+RECIPES	ic2:50		slot_pattern	tesla_coil		tesla_coil	ic2:te@41*1
+RECIPES	ic2:51		slot_pattern	fluid_bottler		fluid_bottler	ic2:te@28*1
+RECIPES	ic2:52		slot_pattern	advanced_miner		advanced_miner	ic2:te@57*1
+RECIPES	ic2:53		slot_pattern	liquid_heat_exchanger		reactor/liquid_heat_exchanger	ic2:te@31*1
+RECIPES	ic2:54		slot_pattern	fermenter		fermenter	ic2:te@53*1
+RECIPES	ic2:55		slot_pattern	fluid_regulator		fluid_regulator	ic2:te@30*1
+RECIPES	ic2:56		slot_pattern	condenser		condenser	ic2:te@27*1
+RECIPES	ic2:57		slot_pattern	steam_generator		steam_generator	ic2:te@34*1
+RECIPES	ic2:58		slot_pattern	blast_furnace		blast_furnace	ic2:te@50*1
+RECIPES	ic2:59		slot_pattern	block_cutter		block_cutter	ic2:te@51*1
+RECIPES	ic2:6		slot_pattern	crop_stick		crop_stick	ic2:crop_stick@0*2
+RECIPES	ic2:60		slot_pattern	solar_distiller		solar_distiller	ic2:te@33*1
+RECIPES	ic2:61		slot_pattern	fluid_distributor		fluid_distributor	ic2:te@29*1
+RECIPES	ic2:62		slot_pattern	sorting_machine		sorting_machine	ic2:te@38*1
+RECIPES	ic2:63		slot_pattern	item_buffer		item_buffer	ic2:te@35*1
+RECIPES	ic2:64		slot_pattern	item_buffer_2		item_buffer_2	ic2:te@83*1
+RECIPES	ic2:65		slot_pattern	cropmatron		cropmatron	ic2:te@59*1
+RECIPES	ic2:66		slot_pattern	crop_harvester		crop_harvester	ic2:te@58*1
+RECIPES	ic2:67		slot_pattern	centrifuge		centrifuge	ic2:te@52*1
+RECIPES	ic2:68		slot_pattern	metal_former		metal_former	ic2:te@55*1
+RECIPES	ic2:69		slot_pattern	ore_washing_plant		ore_washing_plant	ic2:te@56*1
+RECIPES	ic2:7		slot_pattern	batbox		batbox	ic2:te@72*1
+RECIPES	ic2:70		slot_pattern	pattern_storage		pattern_storage	ic2:te@62*1
+RECIPES	ic2:71		slot_pattern	scanner_machine		scanner_machine	ic2:te@64*1
+RECIPES	ic2:72		slot_pattern	replicator		replicator	ic2:te@63*1
+RECIPES	ic2:73		slot_pattern	solid_canner		solid_canner	ic2:te@49*1
+RECIPES	ic2:74		slot_pattern	iron_furnace		iron_furnace	ic2:te@46*1
+RECIPES	ic2:75		slot_pattern	electrolyzer		electrolyzer	ic2:te@76*1
+RECIPES	ic2:76		slot_pattern	recycler		recycler	ic2:te@48*1
+RECIPES	ic2:77		slot_pattern	advanced_machine		advanced_machine,advanced_machine_2	ic2:resource@13*1
+RECIPES	ic2:78		slot_pattern	advanced_machine		advanced_machine,advanced_machine_2	ic2:resource@13*1
+RECIPES	ic2:79		slot_pattern	induction_furnace		induction_furnace	ic2:te@54*1
+RECIPES	ic2:8		slot_pattern	mfe		mfe	ic2:te@74*1
+RECIPES	ic2:80		slot_pattern	matter_generator		matter_generator	ic2:te@61*1
+RECIPES	ic2:81		slot_pattern	terraformer		terraformer	ic2:te@40*1
+RECIPES	ic2:82		slot_pattern	electric_furnace		electric_furnace	ic2:te@44*1
+RECIPES	ic2:83		slot_pattern	macerator		macerator	ic2:te@47*1
+RECIPES	ic2:84		slot_pattern	extractor		extractor	ic2:te@45*1
+RECIPES	ic2:85		slot_pattern	compressor		compressor	ic2:te@43*1
+RECIPES	ic2:86		slot_pattern	canner		canner	ic2:te@42*1
+RECIPES	ic2:87		slot_pattern	miner		miner	ic2:te@60*1
+RECIPES	ic2:88		slot_pattern	pump		pump	ic2:te@32*1
+RECIPES	ic2:89		slot_pattern	magnetizer		magnetizer	ic2:te@37*1
+RECIPES	ic2:9		slot_pattern	mfsu		mfsu	ic2:te@75*1
+RECIPES	ic2:90		vanilla_copper	minecraft:copper_block			ic2:resource@6*1
+RECIPES	ic2:91		slot_pattern	tin_block		tin_block	ic2:resource@9*1
+RECIPES	ic2:92		slot_pattern	bronze_block		bronze_block	ic2:resource@5*1
+RECIPES	ic2:93		slot_pattern	uranium_block		uranium_block	ic2:resource@10*1
+RECIPES	ic2:94		slot_pattern	uranium_block		uranium_block	ic2:resource@10*1
+RECIPES	ic2:95		slot_pattern	lead_block		lead_block	ic2:resource@7*1
+RECIPES	ic2:96		slot_pattern	silver_block		silver_block	ic2:resource@15*1
+RECIPES	ic2:97		slot_pattern	steel_block		steel_block	ic2:resource@8*1
+RECIPES	ic2:98		slot_pattern	mining_pipe		mining_pipe	ic2:mining_pipe@0*16
+RECIPES	ic2:99		slot_pattern	nuke		nuke	ic2:te@2*1
+TE_BLOCKS	advanced_miner	57	same_id	advanced_miner	shaped_recipes.ini#146	advanced_miner	
+TE_BLOCKS	barrel	-1	same_id	barrel			
+TE_BLOCKS	batbox	72	same_id	batbox	shaped_recipes.ini#53	batbox	
+TE_BLOCKS	batch_crafter	89	same_id	batch_crafter	shaped_recipes.ini#676,shaped_recipes.ini#677	batch_crafter,batch_crafter_2	
+TE_BLOCKS	blast_furnace	50	same_id	blast_furnace	shaped_recipes.ini#158	blast_furnace	
+TE_BLOCKS	block_cutter	51	same_id	block_cutter	shaped_recipes.ini#160	block_cutter	
+TE_BLOCKS	bronze_storage_box	113	same_id	bronze_storage_box	shaped_recipes.ini#713	bronze_storage_box	
+TE_BLOCKS	bronze_tank	131	same_id	bronze_tank	shaped_recipes.ini#718	bronze_tank	
+TE_BLOCKS	cable	-1	family	copper_cable,detector_cable,double_insulated_gold_cable,double_insulated_iron_cable,glass_cable,gold_cable,insulated_copper_cable,insulated_gold_cable,insulated_iron_cable,insulated_tin_cable,iron_cable,splitter_cable,tin_cable,triple_insulated_iron_cable			
+TE_BLOCKS	canner	42	same_id	canner	shaped_recipes.ini#222	canner	
+TE_BLOCKS	centrifuge	52	same_id	centrifuge	shaped_recipes.ini#185	centrifuge	
+TE_BLOCKS	cesu	73	same_id	cesu	shaped_recipes.ini#70	cesu	
+TE_BLOCKS	chargepad_batbox	68	same_id	chargepad_batbox	shaped_recipes.ini#74	chargepad_batbox	
+TE_BLOCKS	chargepad_cesu	69	same_id	chargepad_cesu	shaped_recipes.ini#76	chargepad_cesu	
+TE_BLOCKS	chargepad_mfe	70	same_id	chargepad_mfe	shaped_recipes.ini#78	chargepad_mfe	
+TE_BLOCKS	chargepad_mfsu	71	same_id	chargepad_mfsu	shaped_recipes.ini#80	chargepad_mfsu	
+TE_BLOCKS	chunk_loader	82	same_id	chunk_loader	shaped_recipes.ini#672	chunk_loader	
+TE_BLOCKS	coke_kiln	100	same_id	coke_kiln	shapeless_recipes.ini#181	coke_kiln	
+TE_BLOCKS	coke_kiln_grate	102	same_id	coke_kiln_grate	shapeless_recipes.ini#187	coke_kiln_grate	
+TE_BLOCKS	coke_kiln_hatch	101	same_id	coke_kiln_hatch	shapeless_recipes.ini#184	coke_kiln_hatch	
+TE_BLOCKS	compressor	43	same_id	compressor	shaped_recipes.ini#220	compressor	
+TE_BLOCKS	condenser	27	same_id	condenser	shaped_recipes.ini#154	condenser	
+TE_BLOCKS	creative_generator	86	same_id	creative_generator			
+TE_BLOCKS	crop	-1	renamed	crop_stick			
+TE_BLOCKS	crop_harvester	58	same_id	crop_harvester	shaped_recipes.ini#179	crop_harvester	
+TE_BLOCKS	cropmatron	59	same_id	cropmatron	shaped_recipes.ini#177	cropmatron	
+TE_BLOCKS	detector_cable	-1	same_id	detector_cable			
+TE_BLOCKS	electric_furnace	44	same_id	electric_furnace	shaped_recipes.ini#214	electric_furnace	
+TE_BLOCKS	electric_heat_generator	12	same_id	electric_heat_generator	shaped_recipes.ini#118	electric_heat_generator	
+TE_BLOCKS	electric_kinetic_generator	16	same_id	electric_kinetic_generator	shaped_recipes.ini#124	electric_kinetic_generator	
+TE_BLOCKS	electrolyzer	76	same_id	electrolyzer	shaped_recipes.ini#201	electrolyzer	
+TE_BLOCKS	energy_o_mat	65	same_id	energy_o_mat	shaped_recipes.ini#254	energy_o_mat	
+TE_BLOCKS	ev_transformer	80	same_id	ev_transformer	shaped_recipes.ini#68	ev_transformer	
+TE_BLOCKS	extractor	45	same_id	extractor	shaped_recipes.ini#218	extractor	
+TE_BLOCKS	fermenter	53	same_id	fermenter	shaped_recipes.ini#150	fermenter	
+TE_BLOCKS	fluid_bottler	28	same_id	fluid_bottler	shaped_recipes.ini#144	fluid_bottler	
+TE_BLOCKS	fluid_distributor	29	same_id	fluid_distributor	shaped_recipes.ini#165	fluid_distributor	
+TE_BLOCKS	fluid_heat_generator	13	same_id	fluid_heat_generator	shaped_recipes.ini#114	fluid_heat_generator	
+TE_BLOCKS	fluid_pipe	-1	family	bronze_pipe_large,bronze_pipe_medium,bronze_pipe_small,bronze_pipe_tiny,steel_pipe_large,steel_pipe_medium,steel_pipe_small,steel_pipe_tiny			
+TE_BLOCKS	fluid_regulator	30	same_id	fluid_regulator	shaped_recipes.ini#152	fluid_regulator	
+TE_BLOCKS	generator	3	same_id	generator	shaped_recipes.ini#84,shaped_recipes.ini#85	generator,generator_2	
+TE_BLOCKS	geo_generator	4	same_id	geo_generator	shaped_recipes.ini#87	geo_generator	
+TE_BLOCKS	hv_transformer	79	same_id	hv_transformer	shaped_recipes.ini#66	hv_transformer	
+TE_BLOCKS	induction_furnace	54	same_id	induction_furnace	shaped_recipes.ini#208	induction_furnace	
+TE_BLOCKS	industrial_workbench	88	same_id	industrial_workbench	shaped_recipes.ini#674	industrial_workbench	
+TE_BLOCKS	invalid	0	sentinel				
+TE_BLOCKS	iridium_storage_box	115	same_id	iridium_storage_box	shaped_recipes.ini#715	iridium_storage_box	
+TE_BLOCKS	iridium_tank	134	same_id	iridium_tank	shaped_recipes.ini#721	iridium_tank	
+TE_BLOCKS	iron_furnace	46	same_id	iron_furnace	shaped_recipes.ini#199	iron_furnace	
+TE_BLOCKS	iron_storage_box	112	same_id	iron_storage_box	shaped_recipes.ini#712	iron_storage_box	
+TE_BLOCKS	iron_tank	132	same_id	iron_tank	shaped_recipes.ini#719	iron_tank	
+TE_BLOCKS	item_buffer	35	same_id	item_buffer	shaped_recipes.ini#171	item_buffer	
+TE_BLOCKS	item_buffer_2	83	same_id	item_buffer_2	shaped_recipes.ini#174	item_buffer_2	
+TE_BLOCKS	itnt	1	same_id	itnt	shaped_recipes.ini#131,shaped_recipes.ini#132	itnt,itnt_2	
+TE_BLOCKS	kinetic_generator	5	same_id	kinetic_generator	shaped_recipes.ini#108	kinetic_generator	
+TE_BLOCKS	liquid_heat_exchanger	31	same_id	liquid_heat_exchanger	shaped_recipes.ini#148	reactor/liquid_heat_exchanger	
+TE_BLOCKS	luminator_flat	36	same_id	luminator_flat	shaped_recipes.ini#136	luminator_flat	
+TE_BLOCKS	lv_transformer	77	same_id	lv_transformer	shaped_recipes.ini#62	lv_transformer	
+TE_BLOCKS	macerator	47	same_id	macerator	shaped_recipes.ini#216	macerator	
+TE_BLOCKS	magnetizer	37	same_id	magnetizer	shaped_recipes.ini#228	magnetizer	
+TE_BLOCKS	manual_kinetic_generator	17	same_id	manual_kinetic_generator	shapeless_recipes.ini#175	manual_kinetic_generator	
+TE_BLOCKS	mass_fabricator	92	same_id	mass_fabricator			
+TE_BLOCKS	matter_generator	61	same_id	matter_generator	shaped_recipes.ini#210	matter_generator	
+TE_BLOCKS	metal_former	55	same_id	metal_former	shaped_recipes.ini#187	metal_former	
+TE_BLOCKS	mfe	74	same_id	mfe	shaped_recipes.ini#55	mfe	
+TE_BLOCKS	mfsu	75	same_id	mfsu	shaped_recipes.ini#57	mfsu	
+TE_BLOCKS	miner	60	same_id	miner	shaped_recipes.ini#224	miner	
+TE_BLOCKS	mv_transformer	78	same_id	mv_transformer	shaped_recipes.ini#64	mv_transformer	
+TE_BLOCKS	nuclear_reactor	22	same_id	nuclear_reactor	shaped_recipes.ini#95	reactor/nuclear_reactor	
+TE_BLOCKS	nuke	2	same_id	nuke	shaped_recipes.ini#248	nuke	
+TE_BLOCKS	ore_washing_plant	56	same_id	ore_washing_plant	shaped_recipes.ini#189	ore_washing_plant	
+TE_BLOCKS	pattern_storage	62	same_id	pattern_storage	shaped_recipes.ini#191	pattern_storage	
+TE_BLOCKS	personal_chest	66	same_id	personal_chest	shaped_recipes.ini#250	personal_chest	
+TE_BLOCKS	pump	32	same_id	pump	shaped_recipes.ini#226	pump	
+TE_BLOCKS	rci_lzh	85	same_id	rci_lzh	shaped_recipes.ini#99	rci_lzh	
+TE_BLOCKS	rci_rsh	84	same_id	rci_rsh	shaped_recipes.ini#97	rci_rsh	
+TE_BLOCKS	reactor_access_hatch	23	same_id	reactor_access_hatch	shaped_recipes.ini#41	reactor/reactor_access_hatch	
+TE_BLOCKS	reactor_chamber	24	same_id	reactor_chamber	shaped_recipes.ini#256	reactor/reactor_chamber	
+TE_BLOCKS	reactor_fluid_port	25	same_id	reactor_fluid_port	shaped_recipes.ini#43	reactor/reactor_fluid_port	
+TE_BLOCKS	reactor_redstone_port	26	same_id	reactor_redstone_port	shaped_recipes.ini#45	reactor/reactor_redstone_port	
+TE_BLOCKS	recycler	48	same_id	recycler	shaped_recipes.ini#203	recycler	
+TE_BLOCKS	replicator	63	same_id	replicator	shaped_recipes.ini#195	replicator	
+TE_BLOCKS	rt_generator	6	same_id	rt_generator	shaped_recipes.ini#101	rt_generator	
+TE_BLOCKS	rt_heat_generator	14	same_id	rt_heat_generator	shaped_recipes.ini#116	rt_heat_generator	
+TE_BLOCKS	scanner	64	renamed	scanner_machine	shaped_recipes.ini#193	scanner_machine	
+TE_BLOCKS	semifluid_generator	7	same_id	semifluid_generator	shaped_recipes.ini#103	semifluid_generator	
+TE_BLOCKS	solar_distiller	33	same_id	solar_distiller	shaped_recipes.ini#162	solar_distiller	
+TE_BLOCKS	solar_generator	8	same_id	solar_generator	shaped_recipes.ini#91	solar_generator	
+TE_BLOCKS	solid_canner	49	same_id	solid_canner	shaped_recipes.ini#197	solid_canner	
+TE_BLOCKS	solid_heat_generator	15	same_id	solid_heat_generator	shaped_recipes.ini#111,shaped_recipes.ini#112	solid_heat_generator,solid_heat_generator_2	
+TE_BLOCKS	sorting_machine	38	same_id	sorting_machine	shaped_recipes.ini#168	sorting_machine	
+TE_BLOCKS	splitter_cable	-1	same_id	splitter_cable			
+TE_BLOCKS	steam_generator	34	same_id	steam_generator	shaped_recipes.ini#156	steam_generator	
+TE_BLOCKS	steam_kinetic_generator	18	same_id	steam_kinetic_generator	shaped_recipes.ini#122	steam_kinetic_generator	
+TE_BLOCKS	steam_repressurizer	87	same_id	steam_repressurizer	shaped_recipes.ini#680,shaped_recipes.ini#681	steam_repressurizer,steam_repressurizer_2	
+TE_BLOCKS	steel_storage_box	114	same_id	steel_storage_box	shaped_recipes.ini#714	steel_storage_box	
+TE_BLOCKS	steel_tank	133	same_id	steel_tank	shaped_recipes.ini#720	steel_tank	
+TE_BLOCKS	stirling_generator	9	same_id	stirling_generator	shaped_recipes.ini#105	stirling_generator	
+TE_BLOCKS	stirling_kinetic_generator	19	same_id	stirling_kinetic_generator	shaped_recipes.ini#128	stirling_kinetic_generator	
+TE_BLOCKS	tank	81	same_id	tank			
+TE_BLOCKS	teleporter	39	same_id	teleporter	shaped_recipes.ini#140	teleporter	
+TE_BLOCKS	terraformer	40	same_id	terraformer	shaped_recipes.ini#212	terraformer	
+TE_BLOCKS	tesla_coil	41	same_id	tesla_coil	shaped_recipes.ini#142	tesla_coil	
+TE_BLOCKS	trade_o_mat	67	same_id	trade_o_mat	shaped_recipes.ini#252	trade_o_mat	
+TE_BLOCKS	trading_terminal	94	same_id	trading_terminal			
+TE_BLOCKS	uu_assembly_bench	93	same_id	uu_assembly_bench			
+TE_BLOCKS	wall	-1	same_id	wall			
+TE_BLOCKS	water_generator	10	same_id	water_generator	shaped_recipes.ini#89	water_generator	
+TE_BLOCKS	water_kinetic_generator	20	same_id	water_kinetic_generator	shaped_recipes.ini#126	water_kinetic_generator	
+TE_BLOCKS	weighted_fluid_distributor	90	same_id	weighted_fluid_distributor	shaped_recipes.ini#686	weighted_fluid_distributor	
+TE_BLOCKS	weighted_item_distributor	91	same_id	weighted_item_distributor	shaped_recipes.ini#684	weighted_item_distributor	
+TE_BLOCKS	wind_generator	11	same_id	wind_generator	shaped_recipes.ini#93	wind_generator	
+TE_BLOCKS	wind_kinetic_generator	21	same_id	wind_kinetic_generator	shaped_recipes.ini#120	wind_kinetic_generator	
+TE_BLOCKS	wooden_storage_box	111	same_id	wooden_storage_box	shaped_recipes.ini#711	wooden_storage_box	

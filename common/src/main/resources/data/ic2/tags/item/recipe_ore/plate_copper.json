@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:copper_plate",
+    {
+      "id": "#c:plates/copper",
+      "required": false
+    }
+  ]
+}

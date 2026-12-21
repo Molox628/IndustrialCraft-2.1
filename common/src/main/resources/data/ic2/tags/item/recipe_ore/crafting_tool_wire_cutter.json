@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:cutter",
+    {
+      "id": "#c:crafting_tool_wire_cutter",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:pink_dye",
+    {
+      "id": "#c:dyes/pink",
+      "required": false
+    }
+  ]
+}

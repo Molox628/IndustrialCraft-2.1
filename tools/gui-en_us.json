@@ -1,0 +1,14 @@
+{
+  "gui.ic2.heat": "Heat",
+  "gui.ic2.slot.input": "Input",
+  "gui.ic2.slot.output": "Output",
+  "gui.ic2.slot.fuel": "Fuel",
+  "gui.ic2.slot.discharge": "Discharge",
+  "gui.ic2.slot.charge": "Charge",
+  "gui.ic2.slot.upgrade": "Upgrade",
+  "gui.ic2.slot.cellInput": "Compressed air cell",
+  "gui.ic2.slot.cellOutput": "Empty container",
+  "gui.ic2.slot.cell": "Empty container",
+  "gui.ic2.slot.fluid": "Water container",
+  "gui.ic2.slot.canInput": "Container"
+}

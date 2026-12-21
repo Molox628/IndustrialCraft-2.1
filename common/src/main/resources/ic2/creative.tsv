@@ -1,0 +1,628 @@
+ic2:itnt
+ic2:nuke
+ic2:generator
+ic2:geo_generator
+ic2:kinetic_generator
+ic2:rt_generator
+ic2:semifluid_generator
+ic2:solar_generator
+ic2:stirling_generator
+ic2:water_generator
+ic2:wind_generator
+ic2:electric_heat_generator
+ic2:fluid_heat_generator
+ic2:rt_heat_generator
+ic2:solid_heat_generator
+ic2:electric_kinetic_generator
+ic2:manual_kinetic_generator
+ic2:steam_kinetic_generator
+ic2:stirling_kinetic_generator
+ic2:water_kinetic_generator
+ic2:wind_kinetic_generator
+ic2:nuclear_reactor
+ic2:reactor_access_hatch
+ic2:reactor_chamber
+ic2:reactor_fluid_port
+ic2:reactor_redstone_port
+ic2:condenser
+ic2:fluid_bottler
+ic2:fluid_distributor
+ic2:fluid_regulator
+ic2:liquid_heat_exchanger
+ic2:pump
+ic2:solar_distiller
+ic2:steam_generator
+ic2:item_buffer
+ic2:luminator_flat
+ic2:magnetizer
+ic2:sorting_machine
+ic2:teleporter
+ic2:terraformer
+ic2:tesla_coil
+ic2:canner
+ic2:compressor
+ic2:electric_furnace
+ic2:extractor
+ic2:iron_furnace
+ic2:macerator
+ic2:recycler
+ic2:solid_canner
+ic2:blast_furnace
+ic2:block_cutter
+ic2:centrifuge
+ic2:fermenter
+ic2:induction_furnace
+ic2:metal_former
+ic2:ore_washing_plant
+ic2:advanced_miner
+ic2:crop_harvester
+ic2:cropmatron
+ic2:miner
+ic2:mass_fabricator
+ic2:uu_assembly_bench
+ic2:matter_generator
+ic2:pattern_storage
+ic2:replicator
+ic2:scanner_machine
+ic2:energy_o_mat
+ic2:personal_chest
+ic2:trade_o_mat
+ic2:trading_terminal
+ic2:chargepad_batbox
+ic2:chargepad_batbox	energy=40000
+ic2:chargepad_cesu
+ic2:chargepad_cesu	energy=300000
+ic2:chargepad_mfe
+ic2:chargepad_mfe	energy=4000000
+ic2:chargepad_mfsu
+ic2:chargepad_mfsu	energy=40000000
+ic2:batbox
+ic2:batbox	energy=40000
+ic2:cesu
+ic2:cesu	energy=300000
+ic2:mfe
+ic2:mfe	energy=4000000
+ic2:mfsu
+ic2:mfsu	energy=40000000
+ic2:electrolyzer
+ic2:lv_transformer
+ic2:mv_transformer
+ic2:hv_transformer
+ic2:ev_transformer
+ic2:tank
+ic2:chunk_loader
+ic2:item_buffer_2
+ic2:creative_generator
+ic2:steam_repressurizer
+ic2:weighted_fluid_distributor
+ic2:weighted_item_distributor
+ic2:rci_rsh
+ic2:rci_lzh
+ic2:industrial_workbench
+ic2:batch_crafter
+ic2:coke_kiln
+ic2:coke_kiln_hatch
+ic2:coke_kiln_grate
+ic2:wooden_storage_box
+ic2:iron_storage_box
+ic2:bronze_storage_box
+ic2:steel_storage_box
+ic2:iridium_storage_box
+ic2:bronze_tank
+ic2:iron_tank
+ic2:steel_tank
+ic2:iridium_tank
+ic2:basalt
+minecraft:copper_ore
+ic2:lead_ore
+ic2:tin_ore
+ic2:uranium_ore
+ic2:bronze_block
+minecraft:copper_block
+ic2:lead_block
+ic2:steel_block
+ic2:tin_block
+ic2:uranium_block
+ic2:reinforced_stone
+ic2:machine
+ic2:advanced_machine
+ic2:reactor_vessel
+ic2:silver_block
+ic2:rubber_leaves
+ic2:rubber_wood
+ic2:rubber_sapling
+ic2:wood_scaffold
+ic2:reinforced_wood_scaffold
+ic2:iron_scaffold
+ic2:reinforced_iron_scaffold
+ic2:iron_fence
+ic2:resin_sheet
+ic2:rubber_sheet
+ic2:wool_sheet
+ic2:reinforced_glass
+ic2:foam
+ic2:reinforced_foam
+ic2:wall	wall=black
+ic2:wall	wall=blue
+ic2:wall	wall=brown
+ic2:wall	wall=cyan
+ic2:wall	wall=gray
+ic2:wall	wall=green
+ic2:wall	wall=light_blue
+ic2:wall	wall=light_gray
+ic2:wall	wall=lime
+ic2:wall	wall=magenta
+ic2:wall	wall=orange
+ic2:wall	wall=pink
+ic2:wall	wall=purple
+ic2:wall	wall=red
+ic2:wall	wall=white
+ic2:wall	wall=yellow
+ic2:mining_pipe
+ic2:reinforced_door
+ic2:refractory_bricks
+ic2:uu_matter
+ic2:construction_foam
+ic2:coolant
+ic2:creosote
+ic2:hot_coolant
+ic2:pahoehoe_lava
+ic2:biomass
+ic2:biogas
+ic2:distilled_water
+ic2:superheated_steam
+ic2:steam
+ic2:hot_water
+ic2:weed_ex
+ic2:air
+ic2:hydrogen
+ic2:oxygen
+ic2:heavy_water
+ic2:milk
+ic2:advanced_batpack
+ic2:advanced_batpack	charge=600000
+ic2:alloy_chestplate
+ic2:batpack
+ic2:batpack	charge=60000
+ic2:bronze_boots
+ic2:bronze_chestplate
+ic2:bronze_helmet
+ic2:bronze_leggings
+ic2:cf_pack	tank=80000
+ic2:cf_pack
+ic2:energy_pack
+ic2:energy_pack	charge=2000000
+ic2:hazmat_chestplate
+ic2:hazmat_helmet
+ic2:hazmat_leggings
+ic2:jetpack	tank=30000
+ic2:jetpack
+ic2:jetpack_electric
+ic2:jetpack_electric	charge=30000
+ic2:nano_boots
+ic2:nano_boots	charge=1000000
+ic2:nano_chestplate
+ic2:nano_chestplate	charge=1000000
+ic2:nano_helmet
+ic2:nano_helmet	charge=1000000
+ic2:nano_leggings
+ic2:nano_leggings	charge=1000000
+ic2:nightvision_goggles
+ic2:nightvision_goggles	charge=200000
+ic2:quantum_boots
+ic2:quantum_boots	charge=10000000
+ic2:quantum_chestplate
+ic2:quantum_chestplate	charge=10000000
+ic2:quantum_helmet
+ic2:quantum_helmet	charge=10000000
+ic2:quantum_leggings
+ic2:quantum_leggings	charge=10000000
+ic2:rubber_boots
+ic2:solar_helmet
+ic2:static_boots
+ic2:broken_rubber_boat
+ic2:rubber_boat
+ic2:carbon_boat
+ic2:electric_boat
+ic2:barrel
+ic2:empty_mug
+ic2:cold_coffee
+ic2:dark_coffee
+ic2:coffee
+ic2:crushed_copper
+ic2:crushed_gold
+ic2:crushed_iron
+ic2:crushed_lead
+ic2:crushed_silver
+ic2:crushed_tin
+ic2:crushed_uranium
+ic2:purified_copper
+ic2:purified_gold
+ic2:purified_iron
+ic2:purified_lead
+ic2:purified_silver
+ic2:purified_tin
+ic2:purified_uranium
+ic2:bronze_dust
+ic2:clay_dust
+ic2:coal_dust
+ic2:coal_fuel_dust
+ic2:copper_dust
+ic2:diamond_dust
+ic2:energium_dust
+ic2:gold_dust
+ic2:iron_dust
+ic2:lapis_dust
+ic2:lead_dust
+ic2:lithium_dust
+ic2:obsidian_dust
+ic2:silicon_dioxide_dust
+ic2:silver_dust
+ic2:stone_dust
+ic2:sulfur_dust
+ic2:tin_dust
+ic2:small_bronze_dust
+ic2:small_copper_dust
+ic2:small_gold_dust
+ic2:small_iron_dust
+ic2:small_lapis_dust
+ic2:small_lead_dust
+ic2:small_lithium_dust
+ic2:small_obsidian_dust
+ic2:small_silver_dust
+ic2:small_sulfur_dust
+ic2:small_tin_dust
+ic2:tin_hydrated_dust
+ic2:netherrack_dust
+ic2:ender_pearl_dust
+ic2:ender_eye_dust
+ic2:milk_dust
+ic2:emerald_dust
+ic2:small_emerald_dust
+ic2:small_diamond_dust
+ic2:alloy_ingot
+ic2:bronze_ingot
+minecraft:copper_ingot
+ic2:lead_ingot
+ic2:silver_ingot
+ic2:steel_ingot
+ic2:tin_ingot
+ic2:bronze_plate
+ic2:copper_plate
+ic2:gold_plate
+ic2:iron_plate
+ic2:lapis_plate
+ic2:lead_plate
+ic2:obsidian_plate
+ic2:steel_plate
+ic2:tin_plate
+ic2:dense_bronze_plate
+ic2:dense_copper_plate
+ic2:dense_gold_plate
+ic2:dense_iron_plate
+ic2:dense_lapis_plate
+ic2:dense_lead_plate
+ic2:dense_obsidian_plate
+ic2:dense_steel_plate
+ic2:dense_tin_plate
+ic2:bronze_casing
+ic2:copper_casing
+ic2:gold_casing
+ic2:iron_casing
+ic2:lead_casing
+ic2:steel_casing
+ic2:tin_casing
+ic2:uranium_pellet
+ic2:uranium_235
+ic2:uranium_238
+ic2:plutonium
+ic2:mox_pellet
+ic2:tiny_uranium_235
+ic2:tiny_uranium_238
+ic2:tiny_plutonium
+ic2:legacy_uranium_pellet
+ic2:legacy_mox_pellet
+ic2:rtg_pellet
+ic2:depleted_uranium
+ic2:depleted_dual_uranium
+ic2:depleted_quad_uranium
+ic2:depleted_mox
+ic2:depleted_dual_mox
+ic2:depleted_quad_mox
+ic2:ashes
+ic2:iridium_ore
+ic2:iridium_shard
+ic2:matter
+ic2:resin
+ic2:slag
+ic2:iodine
+ic2:water_sheet
+ic2:lava_sheet
+ic2:rubber
+ic2:circuit
+ic2:advanced_circuit
+ic2:alloy
+ic2:iridium_plate
+ic2:coil
+ic2:electric_motor
+ic2:heat_conductor
+ic2:copper_boiler
+ic2:fuel_rod
+ic2:tin_can
+ic2:small_power_unit
+ic2:power_unit
+ic2:carbon_fibre
+ic2:carbon_mesh
+ic2:carbon_plate
+ic2:coal_ball
+ic2:compressed_coal_ball
+ic2:coal_chunk
+ic2:industrial_diamond
+ic2:plant_ball
+ic2:bio_chaff
+ic2:scrap
+ic2:scrap_box
+ic2:cf_powder
+ic2:raw_crystal_memory
+ic2:iron_shaft
+ic2:steel_shaft
+ic2:wood_rotor_blade
+ic2:iron_rotor_blade
+ic2:steel_rotor_blade
+ic2:carbon_rotor_blade
+ic2:steam_turbine_blade
+ic2:steam_turbine
+ic2:jetpack_attachment_plate
+ic2:coin
+ic2:bronze_rotor_blade
+ic2:bronze_shaft
+ic2:iron_block_cutting_blade
+ic2:steel_block_cutting_blade
+ic2:diamond_block_cutting_blade
+ic2:upgrade_kit
+ic2:crop_stick
+ic2:coffee_beans
+ic2:coffee_powder
+ic2:fertilizer
+ic2:grin_powder
+ic2:hops
+ic2:weed
+ic2:milk_wart
+ic2:oil_berry
+ic2:bobs_yer_uncle_ranks_berry
+ic2:terra_wart
+ic2:cropnalyzer
+ic2:cropnalyzer	charge=100000
+ic2:re_battery
+ic2:re_battery	charge=10000
+ic2:advanced_re_battery
+ic2:advanced_re_battery	charge=100000
+ic2:energy_crystal
+ic2:energy_crystal	charge=1000000
+ic2:lapotron_crystal
+ic2:lapotron_crystal	charge=10000000
+ic2:single_use_battery
+ic2:charging_re_battery
+ic2:charging_re_battery	charge=40000
+ic2:advanced_charging_re_battery
+ic2:advanced_charging_re_battery	charge=400000
+ic2:charging_energy_crystal
+ic2:charging_energy_crystal	charge=4000000
+ic2:charging_lapotron_crystal
+ic2:charging_lapotron_crystal	charge=40000000
+ic2:heat_storage
+ic2:tri_heat_storage
+ic2:hex_heat_storage
+ic2:plating
+ic2:heat_plating
+ic2:containment_plating
+ic2:heat_exchanger
+ic2:reactor_heat_exchanger
+ic2:component_heat_exchanger
+ic2:advanced_heat_exchanger
+ic2:heat_vent
+ic2:reactor_heat_vent
+ic2:overclocked_heat_vent
+ic2:component_heat_vent
+ic2:advanced_heat_vent
+ic2:neutron_reflector
+ic2:thick_neutron_reflector
+ic2:iridium_reflector
+ic2:rsh_condensator
+ic2:lzh_condensator
+ic2:uranium_fuel_rod
+ic2:dual_uranium_fuel_rod
+ic2:quad_uranium_fuel_rod
+ic2:mox_fuel_rod
+ic2:dual_mox_fuel_rod
+ic2:quad_mox_fuel_rod
+ic2:lithium_fuel_rod
+ic2:tfbp_blank
+ic2:tfbp_chilling
+ic2:tfbp_cultivation
+ic2:tfbp_desertification
+ic2:tfbp_flatification
+ic2:tfbp_irrigation
+ic2:tfbp_mushroom
+ic2:bronze_axe
+ic2:bronze_hoe
+ic2:bronze_pickaxe
+ic2:bronze_shovel
+ic2:bronze_sword
+ic2:cutter
+ic2:foam_sprayer
+ic2:foam_sprayer	tank=8000
+ic2:forge_hammer
+ic2:frequency_transmitter
+ic2:meter
+ic2:tool_box
+ic2:treetap
+ic2:wrench
+ic2:wrench_new
+ic2:crowbar
+ic2:containment_box
+ic2:weeding_trowel
+ic2:crop_seed_bag	seed=spruce_sapling
+ic2:crop_seed_bag	seed=egg_plant
+ic2:crop_seed_bag	seed=stagnium
+ic2:crop_seed_bag	seed=oak_sapling
+ic2:crop_seed_bag	seed=spidernip
+ic2:crop_seed_bag	seed=redwheat
+ic2:crop_seed_bag	seed=brown_mushroom
+ic2:crop_seed_bag	seed=dandelion
+ic2:crop_seed_bag	seed=beetroots
+ic2:crop_seed_bag	seed=acacia_sapling
+ic2:crop_seed_bag	seed=nether_wart
+ic2:crop_seed_bag	seed=milk_wart
+ic2:crop_seed_bag	seed=melon
+ic2:crop_seed_bag	seed=stickreed
+ic2:crop_seed_bag	seed=corpse_plant
+ic2:crop_seed_bag	seed=dark_oak_sapling
+ic2:crop_seed_bag	seed=diareed
+ic2:crop_seed_bag	seed=reed
+ic2:crop_seed_bag	seed=bobs_yer_uncle_ranks_berries
+ic2:crop_seed_bag	seed=cyprium
+ic2:crop_seed_bag	seed=cocoa
+ic2:crop_seed_bag	seed=ender_blossom
+ic2:crop_seed_bag	seed=blazereed
+ic2:crop_seed_bag	seed=shining
+ic2:crop_seed_bag	seed=birch_sapling
+ic2:crop_seed_bag	seed=corium
+ic2:crop_seed_bag	seed=jungle_sapling
+ic2:crop_seed_bag	seed=creeper_weed
+ic2:crop_seed_bag	seed=withereed
+ic2:crop_seed_bag	seed=slime_plant
+ic2:crop_seed_bag	seed=terra_wart
+ic2:crop_seed_bag	seed=venomilia
+ic2:crop_seed_bag	seed=flax
+ic2:crop_seed_bag	seed=potato
+ic2:crop_seed_bag	seed=eatingplant
+ic2:crop_seed_bag	seed=blackthorn
+ic2:crop_seed_bag	seed=weed
+ic2:crop_seed_bag	seed=wheat
+ic2:crop_seed_bag	seed=carrots
+ic2:crop_seed_bag	seed=ferru
+ic2:crop_seed_bag	seed=meat_rose
+ic2:crop_seed_bag	seed=plumbiscus
+ic2:crop_seed_bag	seed=aurelia
+ic2:crop_seed_bag	seed=oil_berries
+ic2:crop_seed_bag	seed=tulip
+ic2:crop_seed_bag	seed=cyazint
+ic2:crop_seed_bag	seed=coffee
+ic2:crop_seed_bag	seed=red_mushroom
+ic2:crop_seed_bag	seed=rose
+ic2:crop_seed_bag	seed=hops
+ic2:crop_seed_bag	seed=tearstalks
+ic2:crop_seed_bag	seed=pumpkin
+ic2:advanced_scanner
+ic2:advanced_scanner	charge=1000000
+ic2:chainsaw
+ic2:chainsaw	charge=30000
+ic2:diamond_drill
+ic2:diamond_drill	charge=30000
+ic2:drill
+ic2:drill	charge=30000
+ic2:electric_hoe
+ic2:electric_hoe	charge=10000
+ic2:electric_treetap
+ic2:electric_treetap	charge=10000
+ic2:electric_wrench
+ic2:electric_wrench	charge=12000
+ic2:iridium_drill
+ic2:iridium_drill	charge=300000
+ic2:mining_laser
+ic2:mining_laser	charge=300000
+ic2:nano_saber
+ic2:nano_saber	charge=160000
+ic2:obscurator
+ic2:obscurator	charge=100000
+ic2:scanner
+ic2:scanner	charge=100000
+ic2:wind_meter
+ic2:wind_meter	charge=10000
+ic2:painter
+ic2:painter_black
+ic2:painter_blue
+ic2:painter_brown
+ic2:painter_cyan
+ic2:painter_gray
+ic2:painter_green
+ic2:painter_light_blue
+ic2:painter_light_gray
+ic2:painter_lime
+ic2:painter_magenta
+ic2:painter_orange
+ic2:painter_pink
+ic2:painter_purple
+ic2:painter_red
+ic2:painter_white
+ic2:painter_yellow
+ic2:fluid_cell
+ic2:air_cell
+ic2:biogas_cell
+ic2:biomass_cell
+ic2:cf_cell
+ic2:coolant_cell
+ic2:creosote_cell
+ic2:distilled_water_cell
+ic2:heavy_water_cell
+ic2:hot_coolant_cell
+ic2:hot_water_cell
+ic2:hydrogen_cell
+ic2:milk_cell
+ic2:oxygen_cell
+ic2:pahoehoe_lava_cell
+ic2:steam_cell
+ic2:superheated_steam_cell
+ic2:uu_matter_cell
+ic2:weed_ex_cell
+ic2:lava_cell
+ic2:water_cell
+ic2:copper_cable
+ic2:insulated_copper_cable
+ic2:glass_cable
+ic2:gold_cable
+ic2:insulated_gold_cable
+ic2:double_insulated_gold_cable
+ic2:iron_cable
+ic2:insulated_iron_cable
+ic2:double_insulated_iron_cable
+ic2:triple_insulated_iron_cable
+ic2:tin_cable
+ic2:insulated_tin_cable
+ic2:detector_cable
+ic2:splitter_cable
+ic2:overclocker_upgrade
+ic2:transformer_upgrade
+ic2:energy_storage_upgrade
+ic2:redstone_inverter_upgrade
+ic2:ejector_upgrade
+ic2:advanced_ejector_upgrade
+ic2:pulling_upgrade
+ic2:advanced_pulling_upgrade
+ic2:fluid_ejector_upgrade
+ic2:fluid_pulling_upgrade
+ic2:remote_interface_upgrade
+ic2:filled_tin_can
+ic2:filled_fuel_can
+ic2:iodine_tablet
+ic2:crystal_memory
+ic2:rotor_wood
+ic2:rotor_bronze
+ic2:rotor_iron
+ic2:rotor_steel
+ic2:rotor_carbon
+ic2:dynamite
+ic2:dynamite_sticky
+ic2:remote
+ic2:bronze_pipe_tiny
+ic2:bronze_pipe_small
+ic2:bronze_pipe_medium
+ic2:bronze_pipe_large
+ic2:steel_pipe_tiny
+ic2:steel_pipe_small
+ic2:steel_pipe_medium
+ic2:steel_pipe_large
+ic2:pump_lv_cover
+ic2:pump_mv_cover
+ic2:coke

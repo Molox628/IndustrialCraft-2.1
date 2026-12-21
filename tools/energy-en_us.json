@@ -1,0 +1,8 @@
+{
+  "ic2.storage.mode.1": "Signal when nearly full",
+  "ic2.storage.mode.2": "Signal when partly filled",
+  "ic2.storage.mode.3": "Signal when not full",
+  "ic2.storage.mode.4": "Signal when empty",
+  "ic2.storage.mode.5": "Redstone disables output",
+  "ic2.storage.mode.6": "Redstone allows output only when nearly full"
+}

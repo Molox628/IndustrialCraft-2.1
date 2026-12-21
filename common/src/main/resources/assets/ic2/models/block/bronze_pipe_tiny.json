@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "end": "ic2:block/pipe_tiny",
+    "wall": "ic2:block/pipe_side",
+    "particle": "ic2:block/pipe_tiny"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        6
+      ],
+      "to": [
+        10,
+        10,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#end",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

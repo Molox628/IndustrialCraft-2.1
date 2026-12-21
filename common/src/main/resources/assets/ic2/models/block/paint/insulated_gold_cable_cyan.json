@@ -1,0 +1,7 @@
+{
+  "parent": "ic2:block/insulated_gold_cable",
+  "textures": {
+    "wire": "ic2:block/energy/gold_cable_1_cyan",
+    "particle": "ic2:block/energy/gold_cable_1_cyan"
+  }
+}

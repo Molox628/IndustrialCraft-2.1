@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/solar_generator_sides",
+    "south": "ic2:block/solar_generator_sides",
+    "east": "ic2:block/solar_generator_sides",
+    "west": "ic2:block/solar_generator_sides",
+    "up": "ic2:block/solar_generator_top",
+    "down": "ic2:block/solar_generator_bottom",
+    "particle": "ic2:block/solar_generator_sides"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

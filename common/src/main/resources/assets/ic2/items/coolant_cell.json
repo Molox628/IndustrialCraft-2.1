@@ -1,0 +1,21 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "ic2:item/fluid_cell"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "ic2:item/coolant_cell",
+        "tints": [
+          {
+            "type": "minecraft:constant",
+            "value": 16777215
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "ic2:block/luminator_shape_flat",
+  "textures": {
+    "all": "ic2:block/luminator_flat_active"
+  }
+}

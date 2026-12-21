@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ic2:rubber_wood"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:match_block",
+            "blocks": "ic2:rubber_wood",
+            "state": {
+              "resin": {
+                "min": "1"
+              }
+            }
+          },
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.16666666666666666
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ic2:resin"
+        }
+      ]
+    }
+  ]
+}

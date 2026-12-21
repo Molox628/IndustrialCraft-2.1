@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/reactor/reactor_redstone_port",
+    "north": "ic2:block/reactor/reactor_redstone_port",
+    "east": "ic2:block/reactor/reactor_redstone_port",
+    "south": "ic2:block/reactor/reactor_redstone_port",
+    "west": "ic2:block/reactor/reactor_redstone_port",
+    "up": "ic2:block/reactor/reactor_redstone_port",
+    "down": "ic2:block/reactor/reactor_redstone_port"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

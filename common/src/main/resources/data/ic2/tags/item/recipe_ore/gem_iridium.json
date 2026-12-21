@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:iridium_ore",
+    {
+      "id": "#c:gems/iridium",
+      "required": false
+    }
+  ]
+}

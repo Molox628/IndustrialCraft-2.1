@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        maven { url = 'https://maven.neoforged.net/releases/' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+// Gradle excludes these dotfiles implicitly even when sourceZip requests them.
+['**/.gitignore', '**/.gitattributes'].each { org.apache.tools.ant.DirectoryScanner.removeDefaultExclude(it) }
+rootProject.name = 'ic2.1'
+include 'api', 'common', 'fabric', 'neoforge'
+if (providers.gradleProperty('installed').isPresent()) {
+    project(':fabric').buildFileName = 'installed.gradle'
+    project(':neoforge').buildFileName = 'installed.gradle'
+}

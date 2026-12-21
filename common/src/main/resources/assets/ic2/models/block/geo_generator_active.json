@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/geo_generator_front_active",
+    "south": "ic2:block/geo_generator_leftrightback",
+    "east": "ic2:block/geo_generator_leftrightback",
+    "west": "ic2:block/geo_generator_leftrightback",
+    "up": "ic2:block/geo_generator_top",
+    "down": "ic2:block/geo_generator_bottom",
+    "particle": "ic2:block/geo_generator_front_active"
+  }
+}

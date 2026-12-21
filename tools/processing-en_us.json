@@ -1,0 +1,9 @@
+{
+  "gui.ic2.slot.drainInput": "Container to drain",
+  "gui.ic2.slot.fillInput": "Container to fill",
+  "gui.ic2.slot.recovery": "Remove stored upgrade",
+  "gui.ic2.processing.hardness": "Blade hardness %s / %s",
+  "gui.ic2.processing.hardness_free": "Blade hardness %s",
+  "gui.ic2.processing.missing_blade": "Install a cutting blade",
+  "gui.ic2.processing.heat_target": "Working temperature %s HU"
+}

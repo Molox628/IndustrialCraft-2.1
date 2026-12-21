@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/refractory_bricks",
+    "down": "ic2:block/refractory_bricks",
+    "up": "ic2:block/refractory_bricks",
+    "north": "ic2:block/coke_kiln",
+    "east": "ic2:block/refractory_bricks",
+    "south": "ic2:block/refractory_bricks",
+    "west": "ic2:block/refractory_bricks"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

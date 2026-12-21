@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/stirling_generator_front_active",
+    "south": "ic2:block/stirling_generator_back",
+    "east": "ic2:block/stirling_generator_leftright",
+    "west": "ic2:block/stirling_generator_leftright",
+    "up": "ic2:block/stirling_generator_top",
+    "down": "ic2:block/stirling_generator_bottom",
+    "particle": "ic2:block/stirling_generator_front_active"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:obsidian_dust",
+    {
+      "id": "#c:dusts/obsidian",
+      "required": false
+    }
+  ]
+}

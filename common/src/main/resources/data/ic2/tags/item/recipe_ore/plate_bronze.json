@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:bronze_plate",
+    {
+      "id": "#c:plates/bronze",
+      "required": false
+    }
+  ]
+}

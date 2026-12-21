@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/reactor/nuclear_reactor_sides",
+    "north": "ic2:block/reactor/nuclear_reactor_sides",
+    "east": "ic2:block/reactor/nuclear_reactor_sides",
+    "south": "ic2:block/reactor/nuclear_reactor_sides",
+    "west": "ic2:block/reactor/nuclear_reactor_sides",
+    "up": "ic2:block/reactor/nuclear_reactor_top",
+    "down": "ic2:block/reactor/nuclear_reactor_bottom"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

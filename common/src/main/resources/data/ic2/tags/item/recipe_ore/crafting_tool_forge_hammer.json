@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:forge_hammer",
+    {
+      "id": "#c:crafting_tool_forge_hammer",
+      "required": false
+    }
+  ]
+}

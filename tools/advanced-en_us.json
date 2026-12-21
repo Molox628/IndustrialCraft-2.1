@@ -1,0 +1,5 @@
+{
+  "gui.ic2.upgrade.filters": "Filters %s / 9",
+  "gui.ic2.upgrade.invalid": "Invalid filter",
+  "gui.ic2.upgrade.configure": "Configure %s"
+}

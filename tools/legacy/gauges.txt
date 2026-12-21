@@ -1,0 +1,14 @@
+generator
+batbox
+macerator
+electric_furnace
+extractor
+compressor
+recycler
+metal_former
+ore_washing_plant
+block_cutter
+centrifuge
+nuclear_reactor
+canner
+fermenter

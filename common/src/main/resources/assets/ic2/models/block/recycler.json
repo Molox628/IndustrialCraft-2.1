@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/recycler_top",
+    "down": "ic2:block/recycler_bottom",
+    "north": "ic2:block/recycler_front",
+    "west": "ic2:block/recycler_leftrightback",
+    "east": "ic2:block/recycler_leftrightback",
+    "south": "ic2:block/recycler_leftrightback",
+    "particle": "ic2:block/recycler_leftrightback"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ic2:iron_furnace"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "ic2:blocks/iron_furnace"
+}

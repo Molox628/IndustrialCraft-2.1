@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "ic2:block/tesla_coil_sides",
+    "end": "ic2:block/tesla_coil_bottomtop"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:tin_plate",
+    {
+      "id": "#c:plates/tin",
+      "required": false
+    }
+  ]
+}

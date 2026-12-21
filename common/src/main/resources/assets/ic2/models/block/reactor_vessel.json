@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/reactor/reactor_vessel",
+    "north": "ic2:block/reactor/reactor_vessel",
+    "east": "ic2:block/reactor/reactor_vessel",
+    "south": "ic2:block/reactor/reactor_vessel",
+    "west": "ic2:block/reactor/reactor_vessel",
+    "up": "ic2:block/reactor/reactor_vessel",
+    "down": "ic2:block/reactor/reactor_vessel"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

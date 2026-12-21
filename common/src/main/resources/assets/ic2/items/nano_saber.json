@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "ic2:saber_active",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "ic2:item/nano_saber_active"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "ic2:item/nano_saber"
+    }
+  }
+}

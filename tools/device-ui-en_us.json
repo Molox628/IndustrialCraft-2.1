@@ -1,0 +1,11 @@
+{
+  "gui.ic2.device.nonempty_safe": "Empty the safe before removing it",
+  "gui.ic2.device.terminal_range": "Range · %s blocks",
+  "gui.ic2.device.terminal_module": "Range upgrades · %s · Shift + click to remove",
+  "gui.ic2.device.chunk": "Chunk %1$s, %2$s · %3$s EU/t",
+  "gui.ic2.device.legacy": "Remove the old container",
+  "gui.ic2.device.electrolyzer_output": "Output tank · %s",
+  "gui.ic2.device.electrolyzer_recipe": "40 mB water · 32 EU/t · 200 t",
+  "gui.ic2.device.capacity": "%1$s / %2$s mB",
+  "gui.ic2.device.amount": "%s mB"
+}

@@ -1,0 +1,6 @@
+id	output	inputs	outputNbt
+ic2:423	ic2:rsh_condensator@0*1	["ic2:rsh_condensator@0*1{advDmg:19999}","minecraft:redstone@0*1"]	{advDmg:9999}
+ic2:424	ic2:lzh_condensator@0*1	["ic2:lzh_condensator@0*1{advDmg:99999}","minecraft:redstone@0*1"]	{advDmg:94999}
+ic2:425	ic2:lzh_condensator@0*1	["ic2:lzh_condensator@0*1{advDmg:99999}","minecraft:dye@4*1"]	{advDmg:59999}
+ic2:433	ic2:quantum_helmet@0*1	["ic2:quantum_helmet@0*1","minecraft:dye@1*1"]	{display:{color:11546150}}
+ic2:434	minecraft:iron_chestplate@0*1	["minecraft:iron_chestplate@0*1","ic2:jetpack_electric@0*1","ic2:crafting@37*1"]	{charge:0.0d,hasIC2Jetpack:1b}

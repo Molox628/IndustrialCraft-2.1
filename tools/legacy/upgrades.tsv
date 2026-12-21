@@ -1,0 +1,16 @@
+module	modules	neighbors	down	up	north	south	west	east	buffer
+ejector	1	63	0	0	0	0	0	1	0
+ejector	1	31	0	0	0	0	1	-1	0
+ejector	1	15	0	0	0	1	-1	-1	0
+ejector	1	7	0	0	1	-1	-1	-1	0
+ejector	1	3	0	1	-1	-1	-1	-1	0
+ejector	1	1	1	-1	-1	-1	-1	-1	0
+ejector	2	63	0	1	4	4	4	4	0
+ejector	3	63	0	0	0	0	1	16	0
+ejector	4	63	0	0	0	0	0	17	0
+ejector	5	63	0	0	0	0	0	17	0
+pulling	1	63	0	0	0	0	0	0	6
+pulling	2	63	13	13	13	13	13	13	24
+pulling	3	63	1	1	1	1	1	1	96
+pulling	4	63	0	0	0	0	0	0	102
+pulling	5	63	0	0	0	0	0	0	102

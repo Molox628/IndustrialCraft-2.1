@@ -1,0 +1,9 @@
+{
+  "gui.ic2.transport.cells": "Ёмкости с жидкостью",
+  "gui.ic2.transport.recovery": "Оставшиеся предметы",
+  "gui.ic2.transport.amount": "Количество: %s / %s мВ",
+  "gui.ic2.transport.capacity": "Вместимость: %s мВ",
+  "gui.ic2.transport.none": "Состояние неизвестно",
+  "gui.ic2.transport.gas": "Состояние: газ",
+  "gui.ic2.transport.liquid": "Состояние: жидкость"
+}

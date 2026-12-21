@@ -1,0 +1,6 @@
+{
+  "gui.ic2.trading_terminal.settings": "Настройки · ЛКМ + / ПКМ −",
+  "gui.ic2.trading_terminal.trader": "Торговец %s",
+  "tooltip.ic2.legacy.replacement": "Возможно, вам нужен %s",
+  "tooltip.ic2.legacy.pattern": "Левая сетка 3×3 · Shift + ПКМ закрепляет или снимает узор"
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:dense_tin_plate",
+    {
+      "id": "#c:plates/dense_tin",
+      "required": false
+    }
+  ]
+}

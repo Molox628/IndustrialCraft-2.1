@@ -1,0 +1,9 @@
+{
+  "values": [
+    "ic2:iridium_shard",
+    {
+      "id": "#c:nuggets/iridium",
+      "required": false
+    }
+  ]
+}

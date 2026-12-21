@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>IC² · Сравнение версий</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+ <div class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M15 3H25L18 13H27L9 30L13 18H5Z"/></svg></div>
+ <div class="brand"><strong>IndustrialCraft²</strong><span>Experimental 2.8.222 &nbsp; / &nbsp; <b id="build"></b></span></div>
+ <nav id="tabs" aria-label="Разделы"></nav>
+ <div class="toggle" id="ports" role="group" aria-label="Загрузчик"><button data-port="fabric">Fabric</button><button data-port="neoforge">NeoForge</button></div>
+</header>
+<noscript>Для поиска и сравнения включите JavaScript. Исходные результаты находятся в <a href="verification.md">протоколе</a>.</noscript>
+<div class="page">
+ <aside>
+  <section class="filters">
+   <div class="cap"><h2 id="listTitle">Окна</h2><output id="count"></output></div>
+   <div class="finder"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 6 6"/></svg><input type="search" autocomplete="off" id="q" placeholder="Поиск по названию или ID" aria-label="Поиск по названию или ID"></div>
+   <select id="filter" aria-label="Отбор и сортировка"></select>
+   <select id="mini" aria-label="Выбор записи"></select>
+  </section>
+  <div id="list" aria-label="Каталог"></div>
+ </aside>
+ <main id="main">
+  <div class="top">
+   <div><div class="sub" id="sub"></div><h1 id="title"></h1></div>
+   <div id="step"><button id="prev" aria-label="Предыдущая запись">←</button><button id="next" aria-label="Следующая запись">→</button></div>
+  </div>
+  <article id="view"></article>
+  <footer id="sources"></footer>
+ </main>
+</div>
+<script type="application/json" id="measurements">/*DATA*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>

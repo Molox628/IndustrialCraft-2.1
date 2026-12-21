@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "ic2:block/compressor_top",
+    "down": "ic2:block/compressor_bottom",
+    "north": "ic2:block/compressor_front_active",
+    "west": "ic2:block/compressor_leftrightback",
+    "east": "ic2:block/compressor_leftrightback",
+    "south": "ic2:block/compressor_leftrightback",
+    "particle": "ic2:block/compressor_leftrightback"
+  }
+}

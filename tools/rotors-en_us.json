@@ -1,0 +1,9 @@
+{
+  "rotor.ic2.missing": "Insert a rotor",
+  "rotor.ic2.blocked": "Insufficient rotor clearance",
+  "rotor.ic2.biome": "Requires a river or ocean",
+  "rotor.ic2.strong": "High winds accelerate rotor wear",
+  "rotor.ic2.overlap": "Overlapping rotor areas",
+  "rotor.ic2.river": "River",
+  "rotor.ic2.ocean": "Ocean"
+}

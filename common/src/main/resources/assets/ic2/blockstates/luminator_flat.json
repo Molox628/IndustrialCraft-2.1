@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "ic2:block/luminator_flat"
+    },
+    "facing=east,lit=false": {
+      "model": "ic2:block/luminator_flat",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "ic2:block/luminator_flat",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "ic2:block/luminator_flat",
+      "y": 270
+    },
+    "facing=up,lit=false": {
+      "model": "ic2:block/luminator_flat",
+      "x": 270
+    },
+    "facing=down,lit=false": {
+      "model": "ic2:block/luminator_flat",
+      "x": 90
+    },
+    "facing=north,lit=true": {
+      "model": "ic2:block/luminator_flat_active"
+    },
+    "facing=east,lit=true": {
+      "model": "ic2:block/luminator_flat_active",
+      "y": 90
+    },
+    "facing=south,lit=true": {
+      "model": "ic2:block/luminator_flat_active",
+      "y": 180
+    },
+    "facing=west,lit=true": {
+      "model": "ic2:block/luminator_flat_active",
+      "y": 270
+    },
+    "facing=up,lit=true": {
+      "model": "ic2:block/luminator_flat_active",
+      "x": 270
+    },
+    "facing=down,lit=true": {
+      "model": "ic2:block/luminator_flat_active",
+      "x": 90
+    }
+  }
+}

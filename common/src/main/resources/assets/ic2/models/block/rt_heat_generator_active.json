@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "ic2:block/rt_heat_generator_front_active",
+    "south": "ic2:block/rt_heat_generator_back_active",
+    "east": "ic2:block/rt_heat_generator_leftright",
+    "west": "ic2:block/rt_heat_generator_leftright",
+    "up": "ic2:block/rt_heat_generator_top_active",
+    "down": "ic2:block/rt_heat_generator_bottom",
+    "particle": "ic2:block/rt_heat_generator_front_active"
+  }
+}

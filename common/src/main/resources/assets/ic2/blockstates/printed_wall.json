@@ -1,0 +1,88 @@
+{
+  "variants": {
+    "surface=1": {
+      "model": "minecraft:block/stone"
+    },
+    "surface=2": {
+      "model": "minecraft:block/cobblestone"
+    },
+    "surface=3": {
+      "model": "minecraft:block/stone_bricks"
+    },
+    "surface=4": {
+      "model": "minecraft:block/bricks"
+    },
+    "surface=5": {
+      "model": "minecraft:block/oak_planks"
+    },
+    "surface=6": {
+      "model": "minecraft:block/spruce_planks"
+    },
+    "surface=7": {
+      "model": "minecraft:block/dirt"
+    },
+    "surface=8": {
+      "model": "minecraft:block/sandstone"
+    },
+    "surface=9": {
+      "model": "minecraft:block/quartz_block"
+    },
+    "surface=10": {
+      "model": "minecraft:block/polished_andesite"
+    },
+    "surface=11": {
+      "model": "minecraft:block/iron_block"
+    },
+    "surface=12": {
+      "model": "minecraft:block/deepslate"
+    },
+    "color=black,surface=0": {
+      "model": "ic2:block/wall_black"
+    },
+    "color=blue,surface=0": {
+      "model": "ic2:block/wall_blue"
+    },
+    "color=brown,surface=0": {
+      "model": "ic2:block/wall_brown"
+    },
+    "color=cyan,surface=0": {
+      "model": "ic2:block/wall_cyan"
+    },
+    "color=gray,surface=0": {
+      "model": "ic2:block/wall_gray"
+    },
+    "color=green,surface=0": {
+      "model": "ic2:block/wall_green"
+    },
+    "color=light_blue,surface=0": {
+      "model": "ic2:block/wall_light_blue"
+    },
+    "color=light_gray,surface=0": {
+      "model": "ic2:block/wall_light_gray"
+    },
+    "color=lime,surface=0": {
+      "model": "ic2:block/wall_lime"
+    },
+    "color=magenta,surface=0": {
+      "model": "ic2:block/wall_magenta"
+    },
+    "color=orange,surface=0": {
+      "model": "ic2:block/wall_orange"
+    },
+    "color=pink,surface=0": {
+      "model": "ic2:block/wall_pink"
+    },
+    "color=purple,surface=0": {
+      "model": "ic2:block/wall_purple"
+    },
+    "color=red,surface=0": {
+      "model": "ic2:block/wall_red"
+    },
+    "color=white,surface=0": {
+      "model": "ic2:block/wall_white"
+    },
+    "color=yellow,surface=0": {
+      "model": "ic2:block/wall_yellow"
+    }
+  }
+}

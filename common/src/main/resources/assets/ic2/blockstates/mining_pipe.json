@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "ic2:block/mining_pipe"
+    },
+    "tip=true": {
+      "model": "ic2:block/mining_pipe_tip"
+    }
+  }
+}

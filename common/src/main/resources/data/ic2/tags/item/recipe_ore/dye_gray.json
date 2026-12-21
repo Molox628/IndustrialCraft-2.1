@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:gray_dye",
+    {
+      "id": "#c:dyes/gray",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "ic2.painter.neutral": "Restores neutral cable connections",
+  "ic2.painter.left": "Paint left %s/%s",
+  "ic2.painter.refill.on": "Automatic refill enabled",
+  "ic2.painter.refill.off": "Automatic refill disabled",
+  "ic2.painter.hint": "Sneak and use in air to toggle automatic refill"
+}

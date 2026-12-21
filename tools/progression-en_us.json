@@ -1,0 +1,7 @@
+{
+  "ic2.debug.readout": "%s, %s",
+  "ic2.wind.readout": "Wind strength — %s",
+  "ic2.meter.readout": "Stored energy — %s EU",
+  "ic2.remote.linked": "Linked charges — %s",
+  "ic2.remote.foreign": "Linked to another remote"
+}

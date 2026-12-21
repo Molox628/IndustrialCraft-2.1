@@ -1,0 +1,6 @@
+{
+  "tooltip.ic2.cable_rating": "%s EU/t",
+  "tooltip.ic2.pipe_rate": "Transfer rate: %s mb/sec",
+  "tooltip.ic2.pipe_capacity": "Inner capacity: %s mb",
+  "tooltip.ic2.pump_cover": "Transfer rate: %s mb/sec (as attachment)"
+}

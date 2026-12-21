@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "ic2:block/machine",
+    "down": "ic2:block/industrial_workbench_bottom",
+    "up": "ic2:block/industrial_workbench_top",
+    "north": "ic2:block/industrial_workbench_front",
+    "east": "ic2:block/industrial_workbench_right",
+    "south": "ic2:block/industrial_workbench_back",
+    "west": "ic2:block/industrial_workbench_left"
+  },
+  "display": {
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        -45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

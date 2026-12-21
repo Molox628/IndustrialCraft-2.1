@@ -1,0 +1,10 @@
+{
+  "brew.ic2.status": "Порций %s · пшеница %s · хмель %s · стадия %s",
+  "item.ic2.booze_mug_beer_brew": "Сусло",
+  "item.ic2.booze_mug_beer_youngster": "Молодое пиво",
+  "item.ic2.booze_mug_beer_beer": "Пиво",
+  "item.ic2.booze_mug_beer_ale": "Эль",
+  "item.ic2.booze_mug_beer_dragon_blood": "Драконья кровь",
+  "item.ic2.booze_mug_beer_black_stuff": "Чёрное пойло",
+  "item.ic2.booze_mug_rum": "Ром"
+}
