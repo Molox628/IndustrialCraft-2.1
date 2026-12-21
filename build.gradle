@@ -8,7 +8,7 @@ def out = layout.buildDirectory.dir('libs')
 subprojects {
     apply plugin: 'java-library'
     group = 'ic2'
-    version = '2.8.222+26.4.17'
+    version = '2.8.222+26.4.18'
     java.toolchain.languageVersion = JavaLanguageVersion.of(25)
     repositories {
         mavenCentral()
