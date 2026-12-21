@@ -1,0 +1,25 @@
+name: Verify ic2.1
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Build both loaders and run tests without the legacy JAR
+        run: ./gradlew --no-daemon build
+      - name: Verify public tree and archives
+        run: python3 -B tools/check_publication.py --tracked
