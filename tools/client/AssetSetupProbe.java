@@ -18,13 +18,16 @@ import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.TitleScreen;
+import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.input.MouseButtonInfo;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 
-/** Title-screen audit. Only active in a disposable working directory bearing a per-launch token. */
+/** Import and fresh-world audit. Only active in a disposable directory bearing a per-launch token. */
 final class AssetSetupProbe {
     private static final String SCREEN = "ic2.port.client.AssetSetupScreen";
     private static final String PACK = "ic2/classic";
@@ -172,6 +175,24 @@ final class AssetSetupProbe {
         System.out.println("IC2_ASSETS_INTEGRATED recipes=" + recipes);
     }
 
+    private void inspectNewWorld(CreateWorldScreen screen) throws IOException {
+        var registry = screen.getUiState().getSettings().dataPackResources().fullRegistries().lookup()
+                .lookupOrThrow(Registries.RECIPE);
+        String prefix = "data/ic2/recipe/";
+        int checked = 0;
+        try (var zip = new ZipFile(pack.toFile())) {
+            for (var entry : zip.stream().filter(e -> e.getName().startsWith(prefix)).toList()) {
+                String path = entry.getName();
+                var id = Identifier.fromNamespaceAndPath("ic2",
+                        path.substring(prefix.length(), path.length() - ".json".length()));
+                check(registry.get(ResourceKey.create(Registries.RECIPE, id)).isPresent(), "missing recipe in fresh world: " + id);
+                checked++;
+            }
+        }
+        check(checked == 451, "incomplete fresh-world recipe set");
+        System.out.println("IC2_ASSETS_NEW_WORLD recipes=" + checked);
+    }
+
     private void inspect(Minecraft mc) throws Exception {
         guard();
         if (cached) check(Files.notExists(manual) && Files.notExists(fixture), "unexpected original during cache run");
@@ -298,6 +319,13 @@ final class AssetSetupProbe {
                 }
                 case 5 -> {
                     check(screen instanceof TitleScreen, "left title after import: " + screen.getClass().getName());
+                    // This path constructs its own repository before a level directory exists.
+                    step++;
+                    CreateWorldScreen.openFresh(mc, () -> mc.gui.setScreen(screen));
+                }
+                case 6 -> {
+                    if (!(screen instanceof CreateWorldScreen create)) return;
+                    inspectNewWorld(create);
                     System.out.println("IC2_CLIENT_PASS assets " + phase);
                     finished = true;
                     mc.stop();
